@@ -13,7 +13,7 @@ Assumed 2,500 m² parcel, 55% footprint, 70% residential, 75% net efficiency, 75
 | Option | GFA m² | FAR | Homes | Height m | Simple shadow m |
 |---|---:|---:|---:|---:|---:|
 | 4 storeys | 5,500 | 2.20 | 38 | 12.8 | 27.4 |
-| 8 storeys | 11,000 | 4.40 | 76 | 25.6 | 54.9 |
+| 8 storeys | 11,000 | 4.40 | 77 | 25.6 | 54.9 |
 | 14 storeys | 19,250 | 7.70 | 134 | 44.8 | 96.1 |
 | 24 storeys | 33,000 | 13.20 | 231 | 76.8 | 164.7 |
 
