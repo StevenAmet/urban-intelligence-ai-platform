@@ -104,7 +104,7 @@ def show(df,money=(),pct=(),height=None):
         if k in pct:display[k]=pd.to_numeric(display[k],errors='coerce').map(lambda x:f'{x:.1%}' if pd.notna(x) else '—')
     kwargs={'height':height} if height is not None else {}
     st.dataframe(display,column_config=cfg,hide_index=True,use_container_width=True,**kwargs)
-def esc(x):return html.escape(str(x),quote=True).replace('`','&#96;').replace('
+def esc(x):return html.escape(str(x),quote=True).replace(chr(96),'&#96;').replace(chr(36),'&#36;').replace(chr(92),'&#92;')
 def render_map(center,radius,plan=None,der=None,osm=None,nodes=None,catch=None):
     m=folium.Map(location=center,zoom_start=14,tiles='OpenStreetMap',control_scale=True)
     folium.Circle(center,radius=radius,color='#16a79a',fill=False,tooltip='Study circle (straight-line)').add_to(m)
