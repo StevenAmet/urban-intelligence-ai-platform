@@ -18,7 +18,7 @@ Choose a curated case or custom public-place coordinates. Run live research to r
 
 | Module | Capability |
 |---|---|
-| Opportunity report | Evidence retrieval, three development options, trade-offs and explicit verification requirements |
+| Opportunity report | Evidence retrieval, record-linked opportunity watch, three development options, trade-offs and explicit verification requirements |
 | Planning intelligence | National planning points, received/decision date filter, source status, street/description search, themes, storey mentions, raw appeal fields |
 | Spatial map | Planning points, Dublin register features, selected OSM transit/amenities and tagged building levels |
 | Street redesign | Interactive width budget, cross-section and overflow checks |
@@ -36,6 +36,7 @@ Dublin: City Quay / former City Arts Centre, O’Connell Street, Parnell Street,
 - `sources.py`: bounded public requests and explicit failure handling; no fabricated live records.
 - `cases.py`: approximate research centres and hypothetical transport nodes.
 - `research.py`: source-grounded evidence and local keyword retrieval.
+- `opportunities.py`: record-linked research leads and verification requirements.
 - `engine.py`: reproducible geometry and scenario models.
 - `explanations.py`: shared learning tooltips and exported glossary.
 - `app.py`: Streamlit orchestration, maps, filters and exports.

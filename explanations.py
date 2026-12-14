@@ -97,3 +97,34 @@ HELP={
  'Recommendation confidence':'No numerical approval or feasibility score is generated. Missing surveys, zoning, constraints and consultation remain explicit evidence gaps.',
 }
 def explain(key):return HELP.get(key,'Illustrative research field. Verify the source, units and assumptions before drawing conclusions.')
+
+HELP.update({
+ 'Research lead':'A rule-based research flag from a public record or mapped feature. Not a verified opportunity, vacancy finding or approval prediction.',
+ 'Location / reference':'Published address or approximate mapped feature and record reference. Verify exact legal site boundaries.',
+ 'Observed evidence':'What the retrieved data actually says; distinguishes source fields from hypotheses.',
+ 'Possible intervention':'A concept to investigate, not an instruction to develop or demolish.',
+ 'Checks before proceeding':'Specific evidence required before deciding whether the concept is feasible.',
+ 'Source':'Public evidence origin or official reference page.',
+ 'Source URL':'Provider endpoint or data source retrieved; consult the catalogue for licensing and limitations.',
+ 'Retrieved UTC':'Time the data was fetched; cached responses keep their original timestamp.',
+ 'Provider last edit / resource modified':'Provider metadata date, distinct from retrieval time and individual record update.',
+ 'Returned records':'Number of rows after radial filtering and deduplication; not total population of records.',
+ 'Possibly truncated':'Provider candidate cap or response limit may have omitted records. Narrow the date range or radius.',
+ 'Detail':'Provider error or qualification. Failed retrieval does not mean zero records.',
+ 'Indicator':'Observable or calculated research measure, with interpretation in the same row.',
+ 'Interpretation':'Meaning and limits of the displayed indicator.',
+ 'Value':'Calculated number or source status; missing data is not zero.',
+ 'Concept':'Illustrative development pathway, not a confirmed project.',
+ 'Rationale':'Reason to investigate the concept, subject to evidence and trade-offs.',
+ 'Evidence needed / next step':'Surveys, policy checks and evaluation required before deciding.',
+ 'Trade-offs':'Potential disadvantages or uncertainty requiring comparison with alternatives.',
+ 'Width m':'Allocated width across the whole street for the stated use.',
+ 'Straight line km':'Great-circle distance between schematic nodes, before detour adjustment.',
+ 'Assumed route km':'Straight-line distance multiplied by the chosen detour factor.',
+ 'Moving minutes':'Assumed route distance / moving speed × 60; excludes waiting, dwell and access.',
+ 'Intermediate dwell minutes':'Intermediate stopping time only; endpoints excluded.',
+ 'Average wait minutes':'Half the assumed headway for random arrivals; zero for walking.',
+ 'Access / egress minutes':'Total assumed entry, exit and interchange time outside moving segments.',
+ 'Assumed baseline minutes':'User-entered comparator for the same endpoints; not observed journey time.',
+ 'Path':'Schematic node sequence, not a navigable or official alignment.'
+})

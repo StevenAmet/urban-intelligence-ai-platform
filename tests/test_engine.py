@@ -38,3 +38,11 @@ def test_evidence():
     e=select_evidence('Dublin','height',case='City Quay / former City Arts Centre')
     assert {'ART14','ART24','DUB'}<={x['id'] for x in e}
     assert all(x['place']!='Dublin' for x in select_evidence('Cork','height'))
+
+def test_opportunity_watch():
+    from opportunities import scan
+    fixture={'features':[{'attributes':{'PlanningAuthority':'Dublin City Council','ApplicationNumber':'T1','DevelopmentAddress':'Test Quay','DevelopmentDescription':'24-storey development','Decision':'GRANT','AppealDecision':'REFUSE'},'geometry':{'x':-6.26,'y':53.35}}]}
+    rows=scan(parse_planning(fixture,53.35,-6.26,1000),None,None)
+    assert rows.iloc[0]['Research lead']=='Height / massing review'
+    assert 'REFUSE' in rows.iloc[0]['Observed evidence']
+    assert scan(None,None,None).empty

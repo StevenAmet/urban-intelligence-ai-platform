@@ -43,6 +43,8 @@ The agent selects the local plan, theme-relevant source material and applicable 
 
 For example, the former City Arts Centre case presents contextual reuse/infill, compact mixed-use and a slender landmark alternative. RTÉ reported that the 14-storey scheme granted by the council in July 2025 was subsequently refused on appeal in July 2026; the 24-storey proposal was also reported refused in July 2026. A prior council grant is therefore not evidence of current permission. Read the full appeal orders and inspector reports, check later applications, survey the exact site, and compare design performance and public benefit. The app does not predict approval.
 
+The Record-linked opportunity watch adds specific public-record leads: register-led site review, height/massing text flags, reuse and regeneration applications, infrastructure/public-realm proposals, refusal/appeal review and mapped transit connections. Each separates observed evidence, possible intervention and checks. It is a bounded screening tool, not a verified list of available sites or an automated ranking.
+
 ## 5. Planning intelligence and maps
 
 Filter the returned planning table by street/address/description, theme and numeric storey mention. Theme classification uses keyword rules, not official classifications. A numeric mention of 14 storeys might describe an existing building, an adjacent proposal or demolition. Inspect the description and original drawings before interpreting it as proposed height. Reported residential units may be gross, revised, missing or not net additional; the app deliberately does not convert them into a forecast of homes delivered.

@@ -12,6 +12,7 @@ from research import EVIDENCE,select_evidence
 from engine import distance_m,street,compare_massing,transport,catchment,indicators,proposals
 from sources import planning,derelict,osm_context,academic
 from explanations import HELP,explain
+from opportunities import scan
 
 st.set_page_config(page_title='Urban Intelligence & City Development',layout='wide')
 ROOT=Path(__file__).resolve().parent
@@ -64,7 +65,7 @@ with st.sidebar:
     get_osm=st.checkbox('Retrieve mapped context (OSM)',False,help=explain('Retrieve mapped context (OSM)'))
     run=st.button('Run live research',type='primary',use_container_width=True,help=explain('Run live research'))
     st.button('Clear retrieved data',on_click=reset_live,use_container_width=True)
-    st.caption('No external API calls until requested. Cached responses up to 30 minutes. Provider availability and data currency vary.')
+    st.caption('No server-side research API calls until requested. Cached responses up to 30 minutes. Provider availability and data currency vary.')
 city,lat,lon,radius,topic=(st.session_state[k] for k in ('city','lat','lon','radius','topic'))
 case=st.session_state.case
 case_exact=(city,lat,lon)==(CASES[case][0],CASES[case][1],CASES[case][2])
@@ -154,6 +155,7 @@ query=''
 evidence=select_evidence(city,topic,case=case if case_exact else '')
 options=proposals(topic)
 ind=indicators(plan,der,osm,live['meta'])
+leads=scan(plan,der,osm)
 status=[]
 for kind in ['Planning','Derelict','OSM']:
     state='Retrieved' if kind in live['frames'] else 'Failed' if kind in live['errors'] else 'Not requested / unsupported'
@@ -164,6 +166,17 @@ with tabs[0]:
     st.markdown('### Evidence → opportunities → alternatives → verification')
     st.write('The research agent combines the selected theme, local policy references, returned spatial indicators and relevant international precedents. The concepts below are hypotheses to investigate, not findings of dereliction or recommendations to grant planning permission.')
     show(ind)
+    st.markdown('### Record-linked opportunity watch')
+    if leads.empty:st.info('No record-linked leads available from the retrieved sources. The conceptual options remain available; this is not evidence of no opportunities.')
+    else:
+        show(leads,height=350)
+        idx=st.selectbox('Inspect a research lead',list(leads.index),format_func=lambda i:f"{leads.loc[i,'Research lead']} | {leads.loc[i,'Location / reference'][:90]}",help=explain('Research lead'))
+        lead=leads.loc[idx]
+        st.markdown('**Observed evidence:** '+lead['Observed evidence'])
+        st.markdown('**Possible intervention:** '+lead['Possible intervention'])
+        st.markdown('**Verification:** '+lead['Checks before proceeding'])
+        st.markdown(f"[Source]({lead['Source']})")
+    st.caption('Rule-based screening of up to 25 register and 25 planning leads plus nearest mapped transit. Not an exhaustive inventory, ranking or verified feasibility finding.')
     st.markdown('### Three development pathways')
     for i,r in options.iterrows():
         with st.expander(f"{i+1:02d} | {r['Concept']}",expanded=True):
@@ -340,13 +353,13 @@ with tabs[7]:
         def clean(v):return str(v).replace('|','\\|').replace('\n',' ').replace('\r',' ')
         cols=list(df.columns)
         return '\n'.join(['| '+' | '.join(map(clean,cols))+' |','| '+' | '.join(['---']*len(cols))+' |']+['| '+' | '.join(clean(v) for v in row)+' |' for row in df.itertuples(index=False,name=None)])
-    report=['# Urban development research dossier',name,'Independent preliminary concept research — not a statutory planning, engineering or investment assessment.',brief,'## Source coverage',mdtable(status),'## Spatial indicators',mdtable(ind),'## Concepts and trade-offs',mdtable(options),'## Street cross-section assumptions',mdtable(street_table),'Width budget fits: '+str(street_result['Fits width']),'## Illustrative massing',mdtable(mass) if not mass.empty else 'No height options selected.','## Transport concept',route,concept['note'],mdtable(pd.DataFrame(tr.items(),columns=['Indicator','Value'])),'## Assumptions',mdtable(assumptions),'## Evidence and transferability']
+    report=['# Urban development research dossier',name,'Independent preliminary concept research — not a statutory planning, engineering or investment assessment.',brief,'## Source coverage',mdtable(status),'## Spatial indicators',mdtable(ind),'## Record-linked opportunity watch',mdtable(leads) if not leads.empty else 'No record-linked leads retrieved.','## Concepts and trade-offs',mdtable(options),'## Street cross-section assumptions',mdtable(street_table),'Width budget fits: '+str(street_result['Fits width']),'## Illustrative massing',mdtable(mass) if not mass.empty else 'No height options selected.','## Transport concept',route,concept['note'],mdtable(pd.DataFrame(tr.items(),columns=['Indicator','Value'])),'## Assumptions',mdtable(assumptions),'## Evidence and transferability']
     for e in evidence:report.extend([f"### [{e['id']}] {e['title']}",e['finding'],e['transfer'],'Limitations: '+e['limit'],e['url']])
     report.extend(['## Verification required','Verify statutory zoning, legal status, parcel boundaries, heritage, occupancy, actual heights/widths, accessibility, traffic, infrastructure, utilities, flood/geotechnical risk, archaeology, community impacts and whole-life costs. No planning approval probability, actual journey-time saving, housing delivery or economic return is inferred.'])
     st.download_button('Download Markdown research report','\n\n'.join(report),'urban_research_dossier.md','text/markdown',use_container_width=True)
     buf=io.BytesIO()
     with pd.ExcelWriter(buf,engine='xlsxwriter',engine_kwargs={'options':{'strings_to_formulas':False,'strings_to_urls':False}}) as w:
-        sheets={'Assumptions':assumptions,'Source coverage':status,'Spatial indicators':ind,'Concept options':options,'Street widths':street_table,'Massing options':mass,'Transport links':edges,'Transport summary':pd.DataFrame(tr.items(),columns=['Indicator','Value']),'Evidence':srcs,'Metric guide':pd.DataFrame(HELP.items(),columns=['Field','Explanation'])}
+        sheets={'Assumptions':assumptions,'Source coverage':status,'Spatial indicators':ind,'Concept options':options,'Opportunity watch':leads,'Street widths':street_table,'Massing options':mass,'Transport links':edges,'Transport summary':pd.DataFrame(tr.items(),columns=['Indicator','Value']),'Evidence':srcs,'Metric guide':pd.DataFrame(HELP.items(),columns=['Field','Explanation'])}
         for k,v in [('Planning records',plan),('Dublin register',der),('OSM context',osm)]:
             if v is not None:sheets[k]=v
         for k,df in sheets.items():
