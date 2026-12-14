@@ -76,7 +76,9 @@ def parse_planning(result,lat,lon,radius):
         desc=text(a.get('DevelopmentDescription'))
         rows.append([text(a.get(k)) for k in ['PlanningAuthority','ApplicationNumber','DevelopmentAddress','DevelopmentDescription','ApplicationStatus','ApplicationType','Decision']]+[date_value(a.get(k)) for k in ['ReceivedDate','DecisionDate','GrantDate']]+[text(a.get('AppealStatus')),text(a.get('AppealDecision')),date_value(a.get('AppealDecisionDate')),a.get('NumResidentialUnits'),date_value(a.get('ETL_DATE')),safe_link(a.get('LinkAppDetails')),y,x,round(dist),classify(desc),storeys(desc)])
     df=pd.DataFrame(rows,columns=PLAN_COLS)
-    if not df.empty:df=df.drop_duplicates(subset=['Authority','Reference']).reset_index(drop=True)
+    if not df.empty:
+        identified=df.Reference.ne('')
+        df=pd.concat([df[identified].drop_duplicates(subset=['Authority','Reference']),df[~identified]]).sort_index().reset_index(drop=True)
     return df
 def derelict(lat,lon,radius):
     package=fetch(DERELICT,{'id':'derelict-site-register'})
@@ -119,7 +121,7 @@ def osm_context(lat,lon,radius):
     nwr["shop"~"^(supermarket|convenience)$"](around:{r},{lat},{lon});
     nwr["leisure"="park"](around:{r},{lat},{lon});
     nwr["building:levels"](around:{r},{lat},{lon});
-    );out center tags 2500;'''
+    );out tags center 2500;'''
     obj=fetch(OSM,{'data':q},timeout=35)
     rows=[]
     for e in obj.get('elements',[]):
