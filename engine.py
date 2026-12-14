@@ -1,5 +1,6 @@
 """Transparent geometry and scenario models. Not engineering or statutory assessments."""
 import math
+from decimal import Decimal, ROUND_FLOOR
 import pandas as pd
 import networkx as nx
 
@@ -16,8 +17,12 @@ def street(width,foot,cycle,green,loading,bus):
     return {'Remaining roadway m':remain,'Allocated non-general-road m':allocated,'Fits width':remain>=-1e-8,'Footway share':2*foot/width,'Walking cycling greening share':2*(foot+cycle+green)/width},pd.DataFrame(rows,columns=['Use','Width m'])
 def massing(site,coverage,floors,residential,efficiency,unit_size,floor_height,open_space,sun_angle):
     if min(site,unit_size,floor_height,sun_angle)<=0 or not 0<=coverage<=1 or not 0<=residential<=1 or not 0<=efficiency<=1 or not 0<=open_space<=1 or floors<1 or sun_angle>=90:raise ValueError('Invalid massing assumptions.')
-    footprint=site*coverage;gfa=footprint*floors;net=gfa*residential*efficiency;height=floors*floor_height
-    return {'Footprint m²':footprint,'Gross floor area m²':gfa,'Floor area ratio':gfa/site,'Residential net m²':net,'Illustrative homes':math.floor(net/unit_size),'Homes per ha':math.floor(net/unit_size)/(site/10000),'Height m':height,'Unbuilt ground m²':site-footprint,'Target open space m²':site*open_space,'Ground area screen':site-footprint>=site*open_space,'Illustrative shadow m':height/math.tan(math.radians(sun_angle))}
+    # Decimal inputs avoid rounding an exact whole dwelling (e.g. 77) down to 76.
+    D=lambda x:Decimal(str(x))
+    footprint_d=D(site)*D(coverage);gfa_d=footprint_d*D(floors);net_d=gfa_d*D(residential)*D(efficiency)
+    homes=int((net_d/D(unit_size)).to_integral_value(rounding=ROUND_FLOOR))
+    footprint=float(footprint_d);gfa=float(gfa_d);net=float(net_d);height=float(D(floors)*D(floor_height))
+    return {'Footprint m²':footprint,'Gross floor area m²':gfa,'Floor area ratio':gfa/site,'Residential net m²':net,'Illustrative homes':homes,'Homes per ha':homes/(site/10000),'Height m':height,'Unbuilt ground m²':site-footprint,'Target open space m²':site*open_space,'Ground area screen':site-footprint>=site*open_space,'Illustrative shadow m':height/math.tan(math.radians(sun_angle))}
 def compare_massing(site,coverage,residential,efficiency,unit_size,floor_height,open_space,sun_angle,floors):
     return pd.DataFrame([{'Option':f'{n} storeys',**massing(site,coverage,n,residential,efficiency,unit_size,floor_height,open_space,sun_angle)} for n in sorted(set(floors))])
 def transport(nodes,speed,headway,dwell,detour,access,baseline,kind):
