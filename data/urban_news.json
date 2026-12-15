@@ -1,27 +1,1013 @@
 {
   "version": 1,
-  "last_attempt": null,
-  "last_success": null,
-  "sources": [],
+  "last_attempt": "2026-12-15T16:52:27+00:00",
+  "last_success": "2026-12-15T16:52:27+00:00",
+  "sources": [
+    {
+      "source": "National vacancy & reuse",
+      "status": "Retrieved",
+      "matches": 32
+    },
+    {
+      "source": "National planning",
+      "status": "Retrieved",
+      "matches": 34
+    },
+    {
+      "source": "National housing & commercial",
+      "status": "Retrieved",
+      "matches": 34
+    },
+    {
+      "source": "National transport & streets",
+      "status": "Retrieved",
+      "matches": 48
+    },
+    {
+      "source": "Dublin & eastern counties",
+      "status": "Retrieved",
+      "matches": 30
+    },
+    {
+      "source": "Southern counties",
+      "status": "Retrieved",
+      "matches": 32
+    },
+    {
+      "source": "Western & midland counties",
+      "status": "Retrieved",
+      "matches": 25
+    },
+    {
+      "source": "Northern counties",
+      "status": "Retrieved",
+      "matches": 16
+    },
+    {
+      "source": "Irish Examiner Ireland",
+      "status": "Unavailable",
+      "detail": "ValueError: Unexpected RSS format",
+      "matches": 0
+    },
+    {
+      "source": "Irish Examiner Business",
+      "status": "Unavailable",
+      "detail": "ValueError: Unexpected RSS format",
+      "matches": 0
+    }
+  ],
   "items": [
     {
-      "title": "Planning approval for Cleeves Riverside Quarter's second phase",
-      "publisher": "Limerick City and County Council",
-      "published": "2026-12-10",
-      "url": "https://www.limerick.ie/council/newsroom/news/planning-approval-secured-for-major-new-riverside-neighbourhood-at-cleeves",
+      "id": "f082064f32c42eb62772",
+      "title": "New DART Depot and extension of DART+ to Kilcock: Railway Order Application Lodged",
+      "publisher": "Irish Rail",
+      "published": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOQ0JLV2FGWTRzYTl3OVdEX2swMTNvWkNwa0tlTjRLWWVoc0JsQVZyWUctbHFDNFpZa0VmUUJaYVo0R1dJT0dvYXdWX2xwLUZvZ0J1VmxMYXRDQXFjZkJUS25OaEpwOGpTcnlvaA?oc=5",
+      "locations": [
+        "Kildare"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "b99aaf1d3dbcfb688f00",
+      "title": "Galway train station opening date confirmed after €70 million redevelopment",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNU4zMDF1dExvcHFSdEhUYms2eERGVHFiX1dMVWZCNjVUNFhsdVd5YVFCb0xPOE01eUVlZ1JrRVN3OVdFTzVSV2E5TV9sNU5nRm9Rb0h5RlI0YnlMSWF2TGYzWFdDdXpnT2R3cVdldDFNaGFKZVN3cUF5YW9GSDlwdGozTFhqV2RoRkZ1dVRnbw?oc=5",
+      "locations": [
+        "Galway"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "b1ecbaf8458665830400",
+      "title": "New 95-bedroom Galway nursing home gets planning permission",
+      "publisher": "Connacht Tribune",
+      "published": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Fck14YkdzNy1uMEhZNGpZdmxQUnBtWkd2ckZRSktiVUJkV09TLWsyMzlvOTM0V3R4YjR3RzNPZ3dwMS1vQkNiTTNJcVVoSUQ3dnFrOW9BUVpGSUdzV1lUMlFRNl9PZkVsa3VjeERBWDJncVllTXc?oc=5",
+      "locations": [
+        "Galway"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "adefcaa381c2ef2a4354",
+      "title": "Galway train station opening date confirmed after €70 million redevelopment",
+      "publisher": "Connacht Tribune",
+      "published": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVm1LT2NvckoxNzYtS0ViMWRiUXh3aGlqZmhTZnVfRUdIbHRQd2tTSFFZckx6VGVidTRpVGtqY1hadEZiblZEdjVDX2VSNE1TdGtfa0xoVWZkUUhoSDhaVVRKc1JRU3laQlF6T2NzbzZQdXllNVVfNFdfTXgwMzFoTU5QZw?oc=5",
+      "locations": [
+        "Galway"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "8feb4aab0e0bbb3ac648",
+      "title": "Plans approved for two new social homes on derelict site in Tipperary town",
+      "publisher": "Irish Independent",
+      "published": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUUhoSEpwX2x2VVFFZ0xueGliZlpCcUlMWXIybmpIYldQWlRxNWFoRHpiNDN4WkxfeUJ5cEducEJReWJ5S212U3N2akwxSFRnYzVYY2g2SjVLcmxUNzFsOUE4ZVk1NkxfYlJJMklaNVprNTJkM095bWRRYXNWUjExMVJvMkhMZUJ4SllscE1jY0d0ZWl2YnBUZFVNc1J1blR1SDI3aXpnZVpfeDlCZldjeHZ3TUxHQzNGaGJ3aG1XY0VydU9nTERnS0VQLWc1MVpk?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Dereliction & reuse",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "7fa64b5e006def403d3c",
+      "title": "The hidden infrastructure challenges facing Belfast's residential development sector",
+      "publisher": "Belfast News Letter",
+      "published": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWGlCbWUxRFNXMEM2UXdUbmlqc1p1X1NJSjdrVXZzQnV0dnFUQkZTdFlmbC1hSUVoUlhIZldWNFJPa0k2SkZfNGpIdjFYUzIza2UtcE9DajNrb2xoMDFMMnAxUG40dDBlZC1OVzdFRHBxcnZwUVpBXzU5Wmo0b2ZpNldyX0lRNWJ0cktLOE5pX21FaHU3S0w5dHFvcjlDUUxRV1pWQ1didXZqa0E1RHR4M1ZtUkdlaXktU0hqYmZsLXAwd2NsWnZhZEhOdw?oc=5",
+      "locations": [
+        "Antrim"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "38bb64893b58437c31f8",
+      "title": "Council rules that fencing around green space can be kept for two years – despite having no planning permission",
+      "publisher": "Irish Independent",
+      "published": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQaUpja3AwUUk1V0tLQzFTQm14NG9ZUzR1amcwVWlmSzZMRkhvWHNGb0dqa1F6RktiUFQ3N0tHV250eWdkSk00RFlYMFQ4YlkwbnNPSkVqOGtOUkx3ZUF1OG16eTA3Tm85aUdCbXNERnVjRWt4c09mM05kNFlNaU1RN3AySHc0dUJCaUVGUWladFc5TlBpWEdhWmxPZk9ST0NyQ2piSzZBQnBMVV80LXpZR0Y1OVA4MkNIS3ZjejBBVmtidU93VTVPdnpKRnBEaW84MmphSTcxc1p4d3dSRkx0X3k2R1NYVFU2OGZoMW1oWkpNTndSNUVseHlRdkRxc29SWE93?oc=5",
+      "locations": [],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "2085c730360427bf3eed",
+      "title": "Lorcan Sirr: Ireland’s derelict buildings are slipping through the cracks of a broken system",
+      "publisher": "The Irish Times",
+      "published": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQWdLNWU2c2JPVFlWQ3VHMDcxTkNHNGdlYVVldVNXZS00cXg1a1AycjFpeThsTU1tZjRJMVVCU2lJWjRwek5wNHp3aU84Xy13NUl2bUx1aXg0N3hLeHBNNG9rVVdSSkdEWEFkazFqRnVwaHotWkUyQ3ZqdXVXZV9mdEpvOXpqTjFnWVJvcHpuNV94M2dHcVJxRmlwWUFBY2Z6UFVrWTM0c21Ea1JET09ONlFfbVY3QW9KSWpQd1FFdXdQQ3pMOHN5a2VxemJSRmQxdDBz?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "09a274444f9ce49c6d33",
+      "title": "Planning permission secured for next phase of Cleeves Riverside Quarter",
+      "publisher": "Limerick Post",
+      "published": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYkctTVVCLXhZMVZDUnJnNlJpWF9mdjJ0VFNfZXhFaWxDS0JFSWNpVFk5M2pxRXgtWE5fYWpkZmE4eUhleUp1VElhSlpLWGxEaGhzdUZOTjFNblZmZjU5RzNnUGlHajdIOTJWQWhpaXMwTUc3M2JHYlZHUXFubEpBODFtbjlXeE5vTkVhRF9lNEhuWXVjTnhvMnRvZlRfUWstcWdNcC14WUFxbUlLR050eQ?oc=5",
       "locations": [
         "Limerick"
       ],
       "topics": [
-        "Planning & development",
-        "Property & regeneration",
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "f6f6a5370fe1fa0c2245",
+      "title": "Bohemians to remain in Dalymount Park until October 2027 as redevelopment delayed further",
+      "publisher": "BreakingNews.ie",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNnQ4RmNqVTU1ZXBabmtTWVdGd3NvN3RVekxNMmFCTEQzQlJEaDhFSU5MNlhxWTZoYUNLT3dRNG1hY0E3dExtdnhPa2JKQlBTdURGZVFOakgzWng2VVpTZ1R5aXFaN1hqUmphaWdQRXpyVUVBcG14YUhnRzNOZER6cDN3QXFQbDE1a08wZDR5X0k0YXFGWXEyZW1vcHpSVzNjcG1URzVEMjRjaGFINjR1TDBIVnk2NW1lQXRaSlZWb1NKS3FBYmwwM01vUDZUYTE2S21wTXhsbw?oc=5",
+      "locations": [],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "f4e257b48843824d764a",
+      "title": "Ireland Adds €60M To Housing Land Fund, Ardstone Signs Deal",
+      "publisher": "Bisnow",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcjZXNDN5Nkt6bjBkbENkUy0wcmwzTktrZnZGNFdZMWxoa3ZrQzJ0TC1lZGpvUHhaY0N2RmxDdWtUR2JTempsWExXdFE5bE96a19BRk92NTZGZDlmN0t1ZmxWdldQWXk3ZHFLZjdOWlVzaHpPZmtVU2Y5X1d5TTdyWC1Jbmc4eWVPUVNwOWM2YnZfZlB0cVVaQU1ydE5Oalk4b2JRUUJjS243QUQwcTdwSzM4bEFNcGp5VzA2dC0wYVI0V0VyMlc0eFVn?oc=5",
+      "locations": [],
+      "topics": [
         "Housing & mixed use"
       ],
-      "summary": "The council welcomed the appeal body's permission for phase two of the former industrial site. It also reported ongoing conservation works at the Flaxmill.",
-      "idea": "Build on the industrial heritage: retain distinctive structures, connect the neighbourhood to the river and combine housing with everyday services and public space. Check the permitted plans before suggesting changes.",
-      "checks": "Read the approved drawings and conditions; verify flood resilience, heritage works and delivery phasing.",
-      "id": "reviewed-0",
-      "kind": "Reviewed source"
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "df039f5247f33ce83062",
+      "title": "Historic €16m Walsh Park redevelopment marks new era for Waterford GAA",
+      "publisher": "waterford-news.ie",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMUhHY08zeGJQUTFSdUNkLTdIODlEeVpOUlBBeExheFRTSTNCaHVTWl9XR0syeUhETEkzc29aYU9NbE5ZNnFnS21iVW9LcGhJbDg2UTFiV1E3Y3V5a3gxTURHem85S3V3M2lsX2p2U1lIVWNEdG5MOG44a3cwQnlBTlJKNkZ0amY0a0gwT2hxWXFwMEdHV2ZYeTJtVnJ5LTVmdGRrOTB3cnQtUDZZT1pIekpZMmVZcEpTS045eW9mTWZLd3ZxelFV?oc=5",
+      "locations": [
+        "Waterford"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "dd64e0192239f95bdfce",
+      "title": "Letters to the Editor, December 14th: On housing solutions, arduous Dart and rail journeys and healthcare euphemisms",
+      "publisher": "The Irish Times",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNT2M2WVRYc1Q5eTVweGlaYlFWY0FwYWM2azVab05VTkdHYjM3QzVPM2RCZmlibGVKUTBTaUpEdUNibVc1UlRJQk0xX3d0TUlpeEhPZy1wN0Ixc00xTVpobnhIUV9NYVZCeXlEOW00VTFMVEEyeHEyTnFndVFLNmt1cXE5T0VZanJodzMxYUUtZmd0LUVCTWRXdU1JdDNGNmF1eTAtS1V4Ul9IVTY1ZjhkZ2RxUmJ3QkFEY1dEZktkOUNMZnYycDN5b3NnTzBNcVNCUTZMUXUyeU1Zb1RveEtjNUZORndHS0VmRTBOS2gtM2l5NVJfdUlJbg?oc=5",
+      "locations": [],
+      "topics": [
+        "Housing & mixed use",
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "d529eff60482969c9d86",
+      "title": "Planning Permissions For New Homes In Wexford Increase By 20%",
+      "publisher": "South East Radio",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdjE5U0ZTcmxFX0QzZzlFbmxrNjlzOWt2UGVnczdLMWpsUGkxM3U2Nko1T1RfOEJ3MndoWS1kWVNxckgybnRpQVJYYjVGZF84U1JjY08tS2xmUUI0QldkV0kyQkY3ejJ1Zms3dHI5WFVxN2ZGRm44a2FWWWt5NDR3bVpUZ2I3SG5jYlg5WW8tWU5HZDMxUzhvNWZKY3lobUFLVG9sMVphVQ?oc=5",
+      "locations": [
+        "Wexford"
+      ],
+      "topics": [
+        "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "cd5892c2bcca12c77c9f",
+      "title": "The July opens 105-unit serviced apartment property in Dublin",
+      "publisher": "Serviced Apartment News",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT2NRNkI1d3lvdFN1YkVDZGhVT1FZTEpYdDZLVTBuWjNGbU1JOEwtZzhEOTZNMXNUamxRVE9aN0hPX0hEYU1PbEhwR1lDa0ZnY1lZSVZiaGZMd3ktYVNjRlZWd1hOZVdIcXRad2dyMWM4UGF0dnRRSkJVeDFpWnN1T2FHeGZ1WVVR?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "cb4ec04fb1f4df29d3fb",
+      "title": "Residents of Clare village push back against plans to turn derelict hotel into mixed-use development",
+      "publisher": "Irish Independent",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTmV1VXJ2MEctemVtVlRVY3pqeERRTVY5aF9DdVhDaTJkUVhVYmxwNEpIcUNRVHVpcnpSa3Etc2FjUk0yOTA2N2RhZHExeVBrLTRLcGNkSF83Z2p3SkIyeFU2TW1maUlRekZyd3Q0MW5fdjMwQWZ2V2NPODAyY3NrRHl3UnJFNmU5ZURvWXJNbU9BYmg5Vnk2X0R6TDJVaTJId3BmU01kMzd6cTdVcWxhd0tsc3FKY1BPQi0tWWdWUG1nd1BGT0dmb0xnNklKTnc0c2Rvcnk3SDZhb0p1OXZvczNnTWxMeGRKd1ZTczZR?oc=5",
+      "locations": [
+        "Clare"
+      ],
+      "topics": [
+        "Dereliction & reuse",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "c7b99988ade9000dad96",
+      "title": "Wicklow waterfront site once earmarked for 118 apartments put on market for €2.5m",
+      "publisher": "Irish Independent",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSHZmUUM0bTBaVHNaMHB4RElXX0FaNmlFRFBhLXQ1NHVPYzUzMU80b3NwdWlacDJiQlFRX3p1WHBSZWVOeVg4YVFxUlg3YWx3ZHZGSnZYbXRQaGFFaFBKanphbXJqWHEyQ0FkVTc4T1dBbURkTlVidGZfVGl0UHZqVFdLUUg3dlFuMW1MNHlfREJCcUh5bldGbnNoX19hbV81QkRPN21ueUlpMEZFeG00VnN4WkZaWVFUSTgybkZTT2VoVG9ISzNITTVWbkJUcEdNLTQyZUtn?oc=5",
+      "locations": [
+        "Wicklow"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "c4c4d2741b37388bebd9",
+      "title": "Something unusual is happening with investment in Ireland’s commercial real estate market",
+      "publisher": "The Irish Times",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdGZpVWJ4ZUtjcjlYdGlobDdsWHFIOFAxb2hXcFlhYktYSEoxNk9FVmhPMEdtMm1wOEhIT2VHejlaZ1lIa3RMOEY1SWxZNU9hM0NNXzdMb3lLVGlvNERxN3RRWThmbTV0SlBJNEhkbWxrT2d0T1ZUWGZ0WExYaHk3cVdCSk1DOHJUN2haX3JjdU5VZTlla2xUV1ZqQzF5QmxvUW1SdXdBcGdnQk14cEsxUGYteWoyZW9DNDFDbWxJV1BrNUxRR3oyUHNEcHlsTlVZdkg1Q2NFeEdROXdUalcwcm9VQWloTEw3bkRMMA?oc=5",
+      "locations": [],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "b8b53e8532848e230e98",
+      "title": "Derelict Laois school bought by council set to become community centre",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR3VDcEpfSUFMOC1RWTIwTUlJblNSdWduSTlfWmEzRUxOOFVHaDRzeWUwOE1yUTJSaXZOTWpVU29jNnYwSmFOTnFvUXBCT3l5MDdqZC1INkNCa29jck05SlpuQkpKUjZRSUFPTGpJZjZjeVVOQ2lnaTM1UzJyTjUyd2Zld1M5VHVGdmdxbmp0dHFDa3ZMSWtjS3hFTTZhN1hLZno3TU41TjB0SmRRcWxqYVRtYklUaHM1d2tCUzRReko1OVRT?oc=5",
+      "locations": [
+        "Laois"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "93b4f606a795740b4d1d",
+      "title": "Luas Lucan Tram Route Consultation Opens: 16 km, 18 Stops - News and Statistics",
+      "publisher": "IndexBox",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYnpfQjhId2ZHYk41TURJNWxRWlZHMHF1SFdXWVRqQTBmYTRzY3VRbGM4MjA0ai1zWDRRdE1FYS1vS0FqODdyYkVzX0txZXhpQTJmLTlxOGRsWUJvb3BGVkZIYzlVV0E4NFVYdmEySzRCUUQ4c3NTRzFIWnB0ZEYwUVRjYXhmclRlVXNpcw?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "8a9e7a27e885ef7128ee",
+      "title": "South Donegal GAA club ‘delighted’ to get facility planning permission",
+      "publisher": "Donegal Live",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaU1BTDZZWWNKTklCTDFLWWhFRjJwbFhnM1RLQS1QbEFaUkFmUTZ0QWlYMzA2Sy1IdS13REEyc2xsWkZfOUFPVzFyb1ZjQW9UNDhBTkZCZkpmREZBX3d5a2xlbzg0T1dGOHpWUjI0NGZrWFQ1bWwwSDhJbWNtQVhzbXM3Q0N4N1d5T1dZMnpyN2hRZjB1MTFxQzNCZXRMOG1oZ3RNS1RiUUp3ZzZN?oc=5",
+      "locations": [
+        "Donegal"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "84169daeb59da529fa88",
+      "title": "Apollo House 10 years on: How a vacant office block became a lightning rod for Ireland’s housing crisis",
+      "publisher": "Irish Independent",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbWxQZE9xLVB4OXNLSFZQS1JQS1NxYXEtMWZST1Q3UW1TcU1EekhhTjh0TldTd28zSmo5VW9sdUQ5eXFBWTZ3dW1mWUlLUzljVTl5S1RpTmdhdHkyTTBtWnlNbW5FVkRULUxueWxGUWFYMld2TlRlQlh1a3Fpd2pGcG9lLVhQS3hQOGVCTGs3QW96eTlvSlpIMDVoUTl0WkhrVVpqNnNmSzF5N0FKb2ZSX1ctbFJYU0JWcFlxUnVvaEx5cUJabW5qc3VfUHo0RURUTU5NVXRDblNub0kxN2RQSTVzYXZSbXlhY3FNVA?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse",
+        "Housing & mixed use",
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "6e0ef21181931d330ede",
+      "title": "Bohemians to remain in Dalymount Park until October 2027 as redevelopment delayed further",
+      "publisher": "The Irish Times",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVzlTcnhQVUVhY0kweVRaNlppeG5EbzRyNnJ6NWJLZjNpdWVaeHVrSzVpcENOSTZidzJVOVpLcDhSZGFLd3RVOGF4aTRoRnMtczh2ZFdvNUVQNmNUNTluMDZ2MUxqS1NFNlIyMXNUeUFXVDc2YlVTTTRFdmVPc0NReWlQcVlDMVNDRTlqUURUZ2JGWExOeVhBWXFJWUotVWNoN3ZNa1U1SFlHTnppN2VIRW52V0k2WnlVRHhFVkd4VzZsa004Zm9YSzlrdE1mOEIxWUZsczA4TEs?oc=5",
+      "locations": [],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "6907dfb904a6c7661187",
+      "title": "Choice Housing to invest £8.5m in Belfast HQ redevelopment on May Street",
+      "publisher": "LoveBelfast",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSDVRb3lWejFpeUtyeVhWUGtBNmZOT1E5OHc3NW5KYWZoQ0RGTEs1YTJqanVobEExOW9CelhwRGxOX1cyLXNWeGt5WTh6bnJMNXNJclhfV0psYVdVNE5sM3BGNjVaLVVReDdBMlUxSFJfUm1jWnQ2US1XOU9Xd3ZVV0JjREVqd1ROb3c?oc=5",
+      "locations": [
+        "Antrim"
+      ],
+      "topics": [
+        "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "43d9698433dfe4a99dcc",
+      "title": "Planning permission granted for 6 homes at Catherine Street",
+      "publisher": "Newry.ie",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORWJjOWV6XzhHVl9CdFVZWWNBaTRLZHlUaUp5UUswemZVLThFODFNWXctQ2k5Z0tfX04zaWRCTDg3c2FQcTRfcnVVLURaakVvMzRzeXZZMktpSEx5Z2NLNFY1NklrSjczb0xSUUx4WWZna0xqanNqSVRaMS1wMUQ2emNRc3NOVEE?oc=5",
+      "locations": [],
+      "topics": [
+        "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "42d5198581546c87a2f5",
+      "title": "Planning Permission granted to rebuild Bessbrook businesses destroyed in 2023 fire",
+      "publisher": "Newry.ie",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTlR3R1V6NGhFbXVpOVFNV2hHQkFmcEt4OW02akIwWVZnVnlHZXp5RXUyRjRJUVd6ZDBtNHdJOURsclo0MHp0RW1QV3dIQTJpdnJGSHEtYTZ4YVQxWkthbWVCYUd1TG01SG5qbTM0RktmMVBLcjFJbHlMalBRTFhXU1Q3WDBxeVFST0o3Z0lJV2N1Qm05NmlMQV9USUFPZUEtb2d5alFR?oc=5",
+      "locations": [],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "425b8d3d8506ba955007",
+      "title": "South Donegal GAA club ‘delighted’ to get facility planning permission",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaXlFNVNzS2pDdDZKeEVnZnc1ckpoakh1ajFXcXp6TC02WHBEX0JDSjNHcTJoa1RpYVdfMUl0aXVWR1BDN1ZPU1hWcW9IZjlMbGVCY1lnT092OFBvUkxkN3ZaZlFtbFQ2MEdPMFlfU2ZOdHliOURxM2ZQc0hMVVN0MXVkcHRNVHdGTExTeHhwQVIxMDJfMVlGNUpoSTNlcTYtOGNHbGJCWFRrc2lfQXdSZjJYYTVzRXRITU5pcnpoUElNNTU4dUc4?oc=5",
+      "locations": [
+        "Donegal"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "3d50d36d5f2705f6b1de",
+      "title": "Bohemians to stay at Dalymount Park for 2027 as redevelopment is delayed again",
+      "publisher": "SportsJOE.ie",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUkFZYnVWU2hLVEEtM1NFT09rZG9FTU5oV0F0ZVYyQ01uNFM2di1mQ240OG9Cc1lpUWFBRU54ai11dEtjNWZtUllLX3RzaVlEY2RmVnJud0FhRzV0MmE4UEdod240M3VKMkxxNUtLSm96eWVGY3hpZG84Szk0bVhRY3JDYkZhdzBKQzl4RmZKblMxU0JG?oc=5",
+      "locations": [],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "3c50e3e79da154ac30ae",
+      "title": "Eight new homes delivered in this Kildare town",
+      "publisher": "Kildare Live",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVGV2YkFJRERUT05mRl9JOXhLeE5JRncxNVZmaGR6QXpBMkhFQlVNUmQ0WmFqZGdnaWNndzVZTGJkSTRTMHBhcUstM09acDdfaVIwYXBTOTdyR3dHckhOTS1Hbk9uSmplNHdMZGVTangzeV9mbWFFcFRlRVJrUThKVTlPTG9wbjZXQUY2dHJnS3NOdWs?oc=5",
+      "locations": [
+        "Kildare"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "3b760ba6d79f1d748115",
+      "title": "Choice Housing investing £8.5m in redevelopment of Belfast city centre office headquarters",
+      "publisher": "The Irish News",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZ29zMkwzeEluWjQwU3l2YWFOQ3FOWEdscktiRHJIUlQ3VzlwSWFuS3lDS1JmQ2xQS2Z4SzVsT1FWeDBpM1dlTlVqZEM0SWk2TTZQMHljYWRBNWNQQ3kwWW9jNEFVakdIVFdLMXNmWkFWT3JnSVdvNVdwZ2xfYXV3NVVyWVdsc0ZTVGxFTlZPTjc4ekY5cnhzZmtuOGk3VjkwNV9xSExnRWg2clFKVDJGZm9LcVVpR1d6OTQzRFd2ekNyaU03Zkp5T0Ita2FSMTA3M2FoLWlsQ0hMaTFidXkzSzc5Rm5hbWNBVndnNg?oc=5",
+      "locations": [
+        "Antrim"
+      ],
+      "topics": [
+        "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "1bc0d547430597bbe9d0",
+      "title": "‘Great to see progress being made’ on the Lucan Luas",
+      "publisher": "Echo.ie",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4NnNTR3AwUXJLZFBsMEVXNkJ3UXgwR3lYZm1PM2RwTTZUc1hOR1dUdVE3bC0wLUhrWG1qenNXZkdKZzRLSGVwUXBzczNid2FxVmhoY2otcnY4aXFsYUY4eDR6RnlpWHdhTlAxUUZRNjI1NEhMUXNEOGppbw?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "1b667b2d9be29e1ff2c9",
+      "title": "Choice Housing Announces £8.5m Belfast HQ Redevelopment",
+      "publisher": "Business Eye",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWJ2SU5IcGRiaE1RNXVDaUhDYjVMTHMwVEV1OEZLcnAybkZiSktnRDVCdUJ0bFVVZGpZN2pnUFdpWkYwSmtyNDhucGptZTM3bkQ5aVhNUHBoRkphbzBoVVFKd0RUb0lLclVrUHl1anlSOW91bDZvSG5qT213MnBndzFka3RCZ09aYmM4LUY0WWNBb3pZ?oc=5",
+      "locations": [
+        "Antrim"
+      ],
+      "topics": [
+        "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "090c929f126d9b1689d6",
+      "title": "NTA update predicts Cork Luas construction to start in 2031 or 2032",
+      "publisher": "Irish Examiner",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11RXRpeXdfdTVQSi15RmtTZlBZdVJPZnlCaHlvY1EtZUxZamVOOFRyWUlKdWprbFozd09zMGJCU3kzYnZGc25vdi04Mi1scmRSdzViMzNaaTl0bjhQbWhGbl9qbFdxV0pIdG1KYVdIeHJTcTA?oc=5",
+      "locations": [
+        "Cork"
+      ],
+      "topics": [
+        "Transport & public spaces",
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "e415e76769bc9939364c",
+      "title": "New inspections planned ahead of derelict property tax",
+      "publisher": "RTE.ie",
+      "published": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY29uRE9QeWJQdEVxNnNfbFhIbWRYQ1daOGJNU1lGQkpVdEd5M0hhckRYcGNzTXhuTk1jc2lxMjBRbTRlWGxjZTBvTVZmdDRpYWhkUnd0SUw4V1ZwZmNkanRqZEhtWkFpTHVyWEVOUHBjSnlRSmNXTktLc1A4dzFBTHl3R1ktbGs?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "d58f86661271a074db7b",
+      "title": "Social value of restoring derelict properties would outweigh the monetary cost, says new SCSI report",
+      "publisher": "Midwest Radio",
+      "published": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ0VIYWtpOENUTHpjQ2ltVlZkb0kteDBqTFFUYUVfZFNFSmxsQ3MwS1ZwRWZ5MmFicGpabnM3X3RaYTNCdjllLWtGUGw4TGJaV0tnb3h6bUJ4RFJ6QXBXODBXaFFKTVJ1bFZmdEgwd1NqS1N6RFNfcDNIZnJraDFmcjZ0MzZrbmhTcGhrRVktdkowa0YwX0k4MGxVSjlkaDBOdUxnS0FFdEJGWnJMdkZfTERR?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "cef39e904b57e85d2469",
+      "title": "State spends €2.8m on MetroLink PR in four years despite no ground being broken",
+      "publisher": "Irish Independent",
+      "published": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaGNlNjQzd2poajlCbWxmVjJURzlrbEFCWHpINDR1ZHlUWTR0Uk9QV01qMTBwbDVEVXZ5QldDQm5LUEFmaHdrVXp3Q2xQZlg5ekhIZ0JaM09rbjM4dFlJVTVCRFJxN0hjLWtXVEpWcnpaVlRJeS0xNWNwVEdyVS1YLU9jOFB4VEhXS1lSTEpDTFZ3Sm1mWE9CdUlmVGp2Vi1Zc0x4U3ZVa0ZuZDdCaUxPUWhvZjU3dnpsbzJpSm5FYXJZaUFEa0JQbnJCNl9DZHZCQTR4NElUR1g3dw?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "beec6ec2bbe2362c924c",
+      "title": "North Tipperary town could see more than 200 new homes following long-awaited wastewater upgrade",
+      "publisher": "Irish Independent",
+      "published": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPT0pQUTVYelI0RTZ3V3oybXl5U01Bd1k1TTdySVRxQ25xVDgyZXdrTnhsWTV0MGpyejFfRnNfeTZTUzRtV0NBdXFIbVNYLUNDWnpIeGZaRW9KNkdyMW9PTVlodUt2dTlkdC1WbU9fdWpPRnNKZklXTnVSTFFzcUpxbV9ZY3JnM1JoWkhtRjBZelRta2Nab1BCeUhOYzE1aHEwOURTanczZWI4bGlfYXRZUXo5RzNnVzloVDVRemRoXzBGc2pYTFFaSVFLbVF4MlU1dGdMc1pxS29HTW1Ka04zMmhDSURMU1FWOTR4S3V3?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "84364cba9d69b4faad4b",
+      "title": "Thurles And Co. Tipperary Set For Major Crackdown On Derelict Properties In 2027.",
+      "publisher": "Thurles Information",
+      "published": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSElEZXRTUWZ3MVJPeFc3VmkzbmU2aDlDR1ZraFZ0dnVKWnAxZm9BLVhUMS1TTDEwWXZpQmNfQ3Y4YkRmUGNhbnZjd1BGMDJQZWM1VWd2akNZZVVNVnlqQUNraFRDNzVFcUdTZ2ZIRlVObTlJVnlxbGpXc3hEZ0RYeURwdlZqSkJvU0daZjdGM0o3Y0tCbnVOZjNrbjVKNkEtMElTbWEwSllHZ1N6eHVPUUFVTFkxVnkwLXhhcTQyTU5PR2xMSmQyTEx5cw?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "6d74cd80cbf45f6c7b38",
+      "title": "Rise in number of homes granted planning permission in Louth",
+      "publisher": "Louth Live",
+      "published": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOamtOazU0Q0xQRGRTREc0TVRiaElVeC16RXZBUzVSTWZiVVFZZDRIYUhnNWRaNkhMS0ZCQ0ZmcWtnMzVwOFM0STF6Wm9ucGJFNXpORGtqS0pxWS1hUG5vQk96QzM5SVAwQkRPQmk1bnlVV2xQQlJXdm5KWmVyZmN4SEZISEVOcl9qZ21TdXpkcU1MUk9USXFTLTZvVkRpMWV5aHBWc2RKMA?oc=5",
+      "locations": [
+        "Louth"
+      ],
+      "topics": [
+        "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "56c893898d11279bd3a9",
+      "title": "Street-by-street inspections will take place in 107 towns and cities under new derelict property tax plan",
+      "publisher": "Irish Independent",
+      "published": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOLWpnbWg0anlaaHFvb2pWM2VuZV9ITENsbTNkZGNhWEhlZEpMVGVIQlVfQko5Q0NhRHNmc0ppY2JuOGFnOTFrZFNYRDlnMUs1eklTdHNTdTZwR3Q1MEp2czJpd0p2UjUzWUxCQWU5MV94enlac1UzR3FFa2Vhc1h3Z0ZRQ2lSVzNFOTZFNXVJZExseWxqcGR3dEkybFBjcjFsUlkyQjZrME53SFE4WHdDdnY1QlYySnpHaWV0OFc4VTczVl9PaU5kcFl1dDA5NldMRGJqd2RZbWNmbjlfaXpGYWp6dVpDcXhRVTZ3SUNLNEF3VzZHNmwtYjBPNVdXUQ?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "d3cb5ca834210e3e2844",
+      "title": "Just 48 new homes granted planning permission in Roscommon in third quarter",
+      "publisher": "Roscommon People",
+      "published": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeWpMYlRTMUpjaXVCQ2t1TGVhbFFEakdLM193RVRLYVp1VUQtMEJhVVNwMnZ6QzlrMzkzeXREbTlJUkV4eFk4dy1DT19MNzJKYkRSY096eDh5RjdCX3NPaUhqTFEwOWFieEZvekFXWEJYb19scGRMWkJfek5lZ25BMjQ0M3hWbWVTQUd1cTdBTnhOM3BWV0F2RldIVi1lYVQxd0ZjeHd3?oc=5",
+      "locations": [
+        "Roscommon"
+      ],
+      "topics": [
+        "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "cdbaf71ee6a4849992e0",
+      "title": "The Lucan Luas is a microcosm of everything wrong with Ireland’s infrastructure",
+      "publisher": "The Irish Times",
+      "published": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTFlLU3ZpLUxWUWJtQVpJdEJKNml3M1RsTnlMbURXaFpPSVpUdVpQSkRhWXVpdWdNZU9paUwxd29IcURPdWo2N0c0R0hGdV9DTllhY3gzZzRudEJzWXpTejRNanhoc1VoNjE2aHBDMmpWaHA0QUJCZUZXT3BCZ1FuR2pQSmc2am5LMkxyb0FoT09TcGFOZDBqbEh0c1NodG9QdTN5UGx2THlWVTZHSmJRdGVqTjVrOUtJRzI5QnR1SGNCQW8?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "bbbe5ace30e06d9ec9a0",
+      "title": "Vacant commercial premises and above-shop space can be turned into new homes, too",
+      "publisher": "The Irish Times",
+      "published": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYnQwTHAybjU4MkREZG9Ub0x3X1VaamhzU0lwZ2ZCWmVLOWtSbThEeFJMY1A0WWpNVUg4QW1qRS1YRXlvUFBGVGF3QWcwTlA4b0ZpWUNXb2ZmcUMxemp0WTdGUlI2WnI2NV95TEZXaVpLbndYbW5lTUpVR0RoNXhNSnJnY29hMlFVR2hMVUtBaUJIQzV2Yng4YS01WENMUGw0T1B1c0loNEZQSWpUR0VfU0Ntb3VELUhrb2JWd3o4aTFLRHFibXNfQkVDOE5rVU9t?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "9a0b7c6226769db7b998",
+      "title": "Wicklow heritage centre restoration gets fresh boost as councillors back redevelopment push",
+      "publisher": "Irish Independent",
+      "published": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPS1dnTjAtb1NYRW11QW12RkRrUkZVeHJ5blNmZDZWejZRdFVSZUhyUkk2Nl9valFPd2djVmI4VHFXQmc3TDF2NkxPYXFFRW05Rm5KVUEzNEpVTW0tZEgtT3V1M3JZNW9RREpBZ3N6YzRKU0Yzdm9vd0h1MkU5NEw3NWU5RHpYSmJrUUdqZHBicEpDZlBiSWdLWTVBdVhuTnFBX3huN243Yi13dmhWcVlCNmp2dndmV09hNDJYMzRxUHRCT3F5a3VQLXM3ZmhaZnpiOGZfa3ppNW1YeHQyVDI0eGZoeE8?oc=5",
+      "locations": [
+        "Wicklow"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "90471da714c439bf1815",
+      "title": "Town regeneration plans raise hopes for new community space in Leitrim",
+      "publisher": "Leitrim Observer",
+      "published": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2RGT0VHMEp5RUgwdVllbTBDOTE4VG9Ya3ZveThlUkFLcmFsOHczTzk5SlhYdjlHdkhVZnV5WG9FXzV1S253WEo3X1ZIX0oxNWJrTmJFSXdxcDFLZnhsbHlkV19INEVHaXFBZDZ5UTJ1d1ZmVW5ZTnJfOUZWMUtJMzZBN1pGM2pKcWlxZG9wYWRvWC0tbmgyN2twcVQwTjE2M1NhNTdrUVRmd1NJU0h0YnB2R1dZV3kyRGp4NXNn?oc=5",
+      "locations": [
+        "Leitrim"
+      ],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "7659f73115b3be8e98cb",
+      "title": "Town regeneration plans raise hopes for new community space in Leitrim",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNjZvU3NpeWNTUGpYX1FJMjk0OUdmVUdsNnZBMXhTRXlLbndMWDhYT0Q5LXJFbFVkeXBfdE9yOTRWRVhvclZMYnAyVmZnUTBGU2QxcTM0QWlQRWltc3FSelhLQ2ZfT1MzQzlnQ2tJNGNNblAydXhld2M3SU9GeEtfNGN3eHpkSXZpbHVZOElURWl0ZWNnMEtIaGRJMUdXUWtNaWJFZWdiRXpjOXI2THFfOEhqc3Q0TmI4SmtmelFIQjVDSWg0a1pDV2h3?oc=5",
+      "locations": [
+        "Leitrim"
+      ],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "47f3f61a3570e400e69d",
+      "title": "Go-ahead given for Tullow street office redevelopment",
+      "publisher": "KCLR 96FM",
+      "published": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdkpGRFgwSFB0bVJSc0hkTzRGdkdYbEtTNm9yZTBlZWVfNnRhcFZ6Y0VQaXlxRkJrM0RWRUxwSWtjVnAxRURzUnZNaEVOOEdsRHNpZU9zODkxZU1CXzM3Qzk3ak9nRjJ5WEZwYXJkdXloMGF6TW92R21kQ1hEVkU1cA?oc=5",
+      "locations": [
+        "Carlow"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "443acc5ab7fbfc24fc55",
+      "title": "TII launches Luas Lucan public consultation",
+      "publisher": "Dublin Gazette Newspapers",
+      "published": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMk9rRjU0R19BeG1ZOG1ZeWZwRERHQXEwOE16QTdHblJJdUMxaEUyS0YyM3NmUlQyd1FMeVZMN1g4UXJqM1FIdmVQMlBicGIwOGVaVmZqWlIyWk14NXZ3Y294WmdGYW1OVmtyRmtxbVdnR1NtTVFmTjlUZnpYb2M4Z1RucGpTbXhzNDJUSDlUMXRzM3M?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "344b6084711b03bc538b",
+      "title": "Beau Greaves stuns eighth seed James Wade at World Darts Championship",
+      "publisher": "The Irish Times",
+      "published": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMHlDVGZUbU12RkNZcVowNXlwal9MXzc1V0trRkw3TjNuSENUU2lpTzZmT0JfbWhxNXpIcFZlWVJMSjRONzlYSGQ2eXBDX21VbjB0YUxBN0I0eDVVa19xa2JEb250VE5rZXhjM200VXVQV2dxSXp3bW1OVFZFXzBSdDhCYlAtTEo3NHJtYkEzNjZXX0IzOXBoZWVPOWpkbXBlR3hIeTVSLXd3SWRlSkdCcjdEVnM?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "da618307d144c50c7be1",
+      "title": "757 homes approved for Kildare border area in €145.4m development",
+      "publisher": "Kildare Live",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTkhlQnRLWTNIdnJlU1puNUdZSE9WeXVLdDRNYm1icjdFck0xZUlScmtrMjBHdGptQndMaWRiOGltSVB5WnlmNEFGUTdUSWdHZElFSFlMejZ1VmVTeDkweXpqVHlhTThIM2Y3cGZMZGtxTWlaMEdqM2VpY3VlUHNUb3BKWHFvTnRjSEJJVDF4SDJuMngwSjVnZ2VodlV6TWtDQWU4N3MzcDRlcksxTGc?oc=5",
+      "locations": [
+        "Kildare"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "c90bea855d7a6022fc2f",
+      "title": "Minister of State Timmy Dooley officially opens €17 million Ennis Public Realm Regeneration Scheme",
+      "publisher": "Clare County Council",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQVRpdHRmZlc0TjMxQVlEcmlhWlNnWVdhQ2drblRnZjMzQkkxMVBNeFJjWlAwUHFhaHRha0ZxaENSMEY3S1Z3SS1nLTVoX29vaHNJQjdyRU9VS2Qtb1laYVdjNDdlaHozWWozeklsci1ZbWE2NzZRczJVMVBYR0lZa2ZqS1dVRnFfM0R3UHZDNjNCQnMtczdEOXlQQnE3dW53ZFJTREFzekk1emROU001TVJhQkc5QzdBLVRmRFlOMFl1QlYxbWhLb1BrbzNsd2ZmMDcxcE50MlM0NmIwOHdReVBlQQ?oc=5",
+      "locations": [
+        "Clare"
+      ],
+      "topics": [
+        "Transport & public spaces",
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "c062aea30235076228cf",
+      "title": "Tipperary social homes held up after development fell into receivership",
+      "publisher": "Irish Independent",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONWVGYVZLUUpydmVCTl80UTlaTzZFYjFFNEs2NUN2ZzhoNVlmaVJrNXNlUjR5ZHdKSG9PdHBSendtT2E0REx0YkZCN2xhUkxhMnRqSGhXMFhPLTYwY0U1dmxxVEtRMXVDeDd5MjlmdlRSWmY1cVIyZVFPNlM2dFhDTWhsdmlrZ0duUGI5N1dqczJyNnY0NlcxanAzYUNsTkVZWG1ITnhjVFFMZm0tWWRGUmNoNnl0Z3lBT0RJekRHWXVDQThsVUtKWlNVcGo?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "bc59c08332c013a70947",
+      "title": "Planning permission appealed for contentious housing estate in Laois",
+      "publisher": "Laois Live",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdFJ0SXl6MTVsQ0Q5alpjNTNDT3g0d1V2el9uQkt2SjhPWXZyRW1uQzlnakJOZnhVUkFTZmNJY3p6QVB0MTNxQnV0QmhoQnlaZGFqSFJQYlBVTjRzaW1icmdZdTNHWXFLdzhrWno1NVNBUnd4THdnV291NW5VZHptRlFYU0tLWjI2MGVNM3hzaUYwMWdDeENLSmdXMTFMX1Y2OFpYUFFtd0dUVEZGSmpGeV9OaDFHdXRoRWtVREt4THRTaGVW?oc=5",
+      "locations": [
+        "Laois"
+      ],
+      "topics": [
+        "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "bb192467e2fd94d91470",
+      "title": "Sky Sports Darts Presenter Reveals She Could Have Represented Ireland In Athletics",
+      "publisher": "Balls.ie",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTFBmbmFrRlRvRXlfcndibVZXWER1NS01WXpMY1RWcUpsWDlHclV6SlFpdEktcElNRWJBZTcxN2loUDVHVV8yZEtrRWgweXpNNGp3Q0JETk53TWNGakRKLXpUNG5va1ZsdXpxRHVlbmpMWE81eUtFSnF4YUdSc3A5QVlTOUhELTk3UktKLXdDang5TmxhbHZVZTZoWVJRWTYza3ZKcGZXempXajV2RU5ieE1fRGNZZw?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "b6e6ca4ff64f2bc7be11",
+      "title": "Galway councils fail to collect single cent in derelict site levies",
+      "publisher": "Connacht Tribune",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQnZ4N2RFdnlJYk5oZVRzNHFJd05qWEdtWVN0QmtwMFJSbDJBcjhQa2o3UVYxZ1pxeDlncFZaeDF4cUZLRDM1WnBlUDVLWXYzeG9iZlJNdUx3RkE5UGhibnlncExXcWR3anlVc2I2QkhZeGNKMXNXZU5Kb20yU2RKYlpHRVQxQ0V0aFd1bmpQWEUyQVFDYlhaTDVET0RCTWpCYzM5dXhGdE9uY1FlTkxscQ?oc=5",
+      "locations": [
+        "Galway"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "af8184de1d1f9f27c96a",
+      "title": "‘Squashed’ passengers fainting on trains & Luas weeks before shock fare hikes",
+      "publisher": "The Irish Sun",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX1dTZnNEUW52ZWtyYnVKYk9WYVVwRU9kTVlpcHlYNHpQRk53c3JhdGhJeDFxcEZYaG5fQndST2VfZWtfaDFhQ1piNjh6M2R3STFwcnpCdlBlM0dINl9FSmp2eU5tTUIxYk0tZGhXc2hGOEQ3akdCZzQ3TThKZWxfSlFlSW1aNVI5Njk1TC1yUlA?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "abcfd830d4cb1cdf591a",
+      "title": "Taoiseach tells HSE to ‘get on with it’ as derelict old Wexford Hospital row deepens",
+      "publisher": "Irish Independent",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaEFFNWpMRmh2dUIxV1BKXzQ4SHFtV2xQV1lDVjBWQ3M3aEljUXh0QkVCUjRFaGxnU05qOGdYdVQtaGtDRnRxY2I2X3ZEb3R5c2pWSElhTUNyQTFaR2tXNjBqb3pVVWFjUzU1aDFPRjlJb3k3ODFGZkcxTGRvN1dKSW83dnNCSGtpbWItWDRLUEJncjJfTWNza05aVkJ3bEMwUnduYlcwZXVXMlFTemNfY3lzdHVzems4RDFvMTFFYXEtVjhSTTV6NU5kNmFRQy1DVmphM0d1ckQ?oc=5",
+      "locations": [
+        "Wexford"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "929c923a52924392e667",
+      "title": "Dublin pub hopes MetroLink station will carry its name",
+      "publisher": "https://www.irishsun.com/",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObzRhSkh0UkZnTHU4em1UXzJVSzYwMmNxN09QemFBd09BYVBGdF9JSUNjZXd3U0FoY3RvOWRTRnJ6UlN5b1U2bFh2R3EwUVVuaUJVckE1emhRYzRJb1ZEckVsNGFiUTdJTWxhU0hHNmRZRHpiTjEtTnRzbFgzMURSTmxjNXZxVTZQSnMzQ0hDc0R6X0xZbVF6VWhB?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "7a78dadf5eb907336af7",
+      "title": "Sod turned at Waterford’s Walsh Park in next phase of redevelopment",
+      "publisher": "Irish Independent",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVGM5RUMtZFRiSkFuUGdTb2hKcnhudlhIOUdMYXYtb3owMkc1U29jekdHdWRPeEtSMEFkZDhId3VvQW5NMHU2cElKNWk4ZjZpZ3hCLVFhaXNGdk5jOEVIQy0xeVdWa1FjZTdaeHJaeXg1UkVLU2RnTklGWXlpZkNuSWNtWjhWdkp2eHdwLTJFdVczVDhlWUNWVGdqZGQ3VWxISDNWak8xcEJ6TlVhblNjSk1mWGg1V1l0QlVHR2lyUmVrWkk5Ymc?oc=5",
+      "locations": [
+        "Waterford"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "7485e5cd4dc32384e004",
+      "title": "Night Luas returns for festive period with late-night tram service across Christmas",
+      "publisher": "Irish Mirror",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ1FCYkVtcHViUnZ1U3puZUNWX3RFSzUzTVZ3enJBcU1aWkU0dHYzYnRVU2RTVmxPM0cyVGIzUzdWYl9WcVVqYUZuYlo5NHlxNGJkb1FLaTZCU0NPU3BObjJsdzFneWRSX2ZpTEc3bXdsVWVBY0hiLVFLXy1CTVRXX2pHWTF2bS1Vb09LemNCRlNxZjhlV1HSAZsBQVVfeXFMTUs2YVJ4SThNZjl4enE2OG1vY044cFAyR3VEU2pzLVJiaHlGMWZiVThydEhLbUNwTlFfZHFOUzNaSEhoUW5qcVQ1NFdMOENkUXcxU01TMHVTTU44bXluT293WE1mdUNNNGlnYWVxLVE4Y1ZMd2FfZVJpRXQxb1NXbjB6QkhjNUcwY2NuTWlhWEl1RWZ4TWVYV0steFE?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "70f810c3f8a0be49cbc6",
+      "title": "Green light for housing development in Cavan Town",
+      "publisher": "Northern Sound",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeEJWTE0tT2FBTWZzSl9XYU5hVDlBOG12RTlVaGk0S1c4RG1wUV9zendDT3ZNb2dQTDhucWtkeVJUNDl0UXNPdThLNl9KOUl5TUZWbnhWbjBBaUhRaE54aXZVU1ZvMlJLc1VQV1RHc1NYYzBvcmhLVERobHNodHpWMEpDNkdVcVJHVHVmWVdjOFZ5REpn?oc=5",
+      "locations": [
+        "Cavan"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "5534ea4965d4d5761a5b",
+      "title": "Applications open for cost rental two-bed apartments for €1,400 in Hansfield",
+      "publisher": "Irish Mirror",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82WWdzbmtRMG1WeUlpVUVlbWl4aEYwQTI0OGRmUjVpOHlEbWJRTXpkeWtqS2dLdjZ3SW55eTMyNnF1RjZVcC1yWWF3SE1SYmhGeUI5RjJHT1gzMi1RY2pvX2p3NDZmUUxUUzFPdDYzemx4dkp5ZjRyR1lJdWltRVHSAYQBQVVfeXFMUFVRcXdhSHZzR25XbEVJQXJGWkRoeFlIbWxfeTlzOXRhNVIzdnk3bUl2elFUZ3VZSXRWYjdmTHQ2Q3BvU3llMENlVmYyb19tQlAybENwVVJISUp0XzFjRWwwZWczVjNWcGlqYVpDNVh4b2NsSzVZM0NicVpRbVUwWnowNTVJ?oc=5",
+      "locations": [],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "532cec9ad8a7b0d5e341",
+      "title": "Two Darts Stalwarts Will Fly Ireland Flag At Ally Pally For The First Time After Nationality Switch",
+      "publisher": "Balls.ie",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRThBeGQ2bG1OYjJRRHppLXQ3Y3ZIT2xXaUswVXJfc29zVXBtNV82eE9NeWkzSGdJcTcwWURROXUtVFN4bEZxNjVhc0I3b01UaXpBQ2Z0VDlfVXhJLUJvV0RNdlpDYUpZTXZWN041c056U19iOGlQZ182b2JDUGItLVcwU0dhMldkbi1V?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "5048cd1a771bd3ddfa21",
+      "title": "Man who smashed Luas windows during Dublin riots jailed for two years and nine months",
+      "publisher": "Irish Mirror",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdUdZVmZHSjVNbmxsVXhQUFpfd2l2Wi13eFNWNFJ3cFoyZS1qeXFsUWY3cHhnNXF6TG9kVElDbTJEY3NUMDB4MEk0UWFoWktrQmZNZ2oxUDZseE1hdlNaSVFXZ1pVLW9BS3ZhdFZ1bjhwNGlnSHU1V2tydkVKYjBRbFROSTN5dm_SAYwBQVVfeXFMT0pEeW54SVNUSV8xRDhBbXlPVUxfb0NIMHQtSzJlZU1RSnFsaFlIOHFPOTJ1NWhabGJuWW1mNUJpUEs2SnV3cE1fZ0JVTjRTNUtYR0hmM0FJb3VsbjFjSXRZdnIxVlVxZzhtZkg4Z0ZnX0FWMFZrN0tnUEpLdm9fMVBJQ3ZVNnNoYk1FOGc?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "4ed20c00b5eeb0a6b8cd",
+      "title": "Luke Littler in cruise control as he coasts to victory in World Darts Championship opener",
+      "publisher": "The Irish Times",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdThGQUsxWFowYXlyOTU2U2szaXBhWllpY0haUVhWYnVyT2lPNVpCNnN0NUZfZkVJSUwydUJrVWh3cTZtcG9zSGRhbmtfUTZEZ29rY3Q4SjVwdjVfajNfaDBoNnlyRVZaUWRJZW5iM1g1aHViOUM0cUh2ZDVFenF6aTU3dld6TkpsQXp2ZnhXWkFFc1B6Y2RMZ0FhQlV4TzhoYmhLUXI3bXc3bWY1NEpKVDF0X1dCMFQwa3pLTFQxdTZCdi11d2JBU0NNbFhpMG8?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "464fc930fc759aa10fc4",
+      "title": "‘You can’t Airbnb it at all. You can live in it or rent it’ - Mayo Vacant Home Grant",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcXp2b1BPUXcwTmdEclRjUmE0Z0xSa3lYaDNsZUlsMmNMZEtINlNxM3BmQkQ3Qk5IczBGR1RkcS1uNE5EYnh6Ti1rc3NYNFFHc3hkOEJOVmRBLVlXd0tyWlFETHR2QVpOMGlOVnp5NkhfUmI2RVlHMzIzOTkwc1g1SFhOVFlXbXhLaFp1emNFNVlQQUdlc1ZiaQ?oc=5",
+      "locations": [
+        "Mayo"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "40b092b5cd3c3bfe1989",
+      "title": "Revamp of derelict Wicklow landmark moves ahead as contractor appointed to build 53 social homes",
+      "publisher": "Irish Independent",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM1Y2dkZuRDBEeEJzS3BtTDhOY1gyMWdxVXlXZkVaQnRIS3Q2ZjdDLWJDSnRON1A3RXVUQUs2Y3UxVGluS3RYSEt6dGdsM0JORmIzNmdNbTZGYnVxaW82bFZCdEFFMlVvaU5VQm9NaFM3Z2hKRXhkSVJDWlZyZEFSSlp3cGx3QjNBSGJCd08ybnVtNEJzbHhCZ3NNcmxEb1BGOEJWOXBzS1VkR1BLUXl5UGdBUUtUbmE5ZDRMd2o4SmZ1LWw4UVhYUFBGVEZyekZWTE5HUWtyNFB4U2M1M3BhNnhqeXZhNkphTHBZ?oc=5",
+      "locations": [
+        "Wicklow"
+      ],
+      "topics": [
+        "Dereliction & reuse",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "2cc34e6a2f65c4bb1aab",
+      "title": "Co Down builder Séamus Mooney, 75, started a hilltop bungalow before getting full planning permission and",
+      "publisher": "The Times of India",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxQTDI0NGl5Y0dlc2NLeFFuZU01V0h2dXVpT0lRaU1NYXV1YngzUHJDNHhvNHQ4ZDZ5akRJN2pDUnFvMU03b2FQcElBREVQemxOVEItY3htSzVST2VCLU9xclBhWVdhemszZ2F3SVBMNU1GNEZhZnNlMzBFQmMycEdTc3plX2E1bWxkMU1vMGZaZHV6ejVVYU5OajFYUXd0N1dQajIyUnZkMjBiVXk3eG9XT2JDRFZoOUxNaXg5X2JLOWMzbDMyWnViYVN4UG4wMnV3ZExxZFN5bkFjX0dwM1Q5Q2dndkVsbTVFSFVMZllESjMzMVJlSHFnRWJhVXg2SEJlSmFEdFdLS0puclZyMHN4SWtENWE2VmY2VEhTRHk1bWhPc2hWREhJUFZaN3hSN0QtNjVNc2ZTSDlWSmVPRlFXVk4wVHNfUGdHbHBjd012R3NEbXRMODhsaTdySUhHM3Y5RFNlbFJ6U1VqTnd3Yzhud3dhN0xyQnhyWUdrWTNOZzRWWEhlMHpEYXVn0gGPA0FVX3lxTFBpZEROQ19CeWhLRzlwS2Z3Qmp2TUZXMTJ1TFBLTEtMQkRxZVkyelgyVVlaZ2c1c1Z3bTZGMlRHaWNOUXRzSktpMW1jcHpOS1ZqakRtU2pLQVdQc0lzd1ZXWVlmY3dtYjVMeTl6aWhxNUI3QzU3WGRMS3YzdDRFU0pFaGE1R3BLRXhKZmhFVnJNaVlGLTZ0M1JwaE1TdHFBOHNsQ3lPNW9FRFlMdFZMdzBjUmpVZ1RhZDBPaC10OWMybGxCLWZhaEJUMXVHd0NobGw0NXl5LW5wVTR5RW8yempHbzgtVG1YcGFUdmJMOTFuc1Bmem1Jcm9TRG1XUVRzSTA3VjM5Z3UxYXlwMEdiMnA5dENGdm1PZW50V2Z2dUl0S0pHeFpWOWNnemc3TGRfRHdqSVlaTzlrNzFaeHFVaXh5R0hIckk0Q1NlOVlNSnMzYVZnS3AzTU16TnlSdHVXd1R1V1VhRFNvMW1jT2JGYWI1T3JEZFJDdlNKZzUwUUZiXzQwQndkODY0QXhBUEI4NA?oc=5",
+      "locations": [
+        "Down"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "107768e9e4139ecc8c46",
+      "title": "Late night Luas, bus services return for Christmas period",
+      "publisher": "RTE.ie",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JRlFJeFBkRmVSUGFVMGhFM3NiaU5VbjZYQXdfcWdvUV81Rmp3Y3NFYWstcklyc2p1ekdjLV9XS3hkeDlxWjdidS02RWxZdFdTVXV4dVQyZUdPc3hPVHdHTFJGT29DczVOV2lxSDcwdnpsN1ZFSVlF?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "0b3fe3e1de8f12281053",
+      "title": "Planning permission appealed for contentious housing estate in Laois",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMFJndWltQ3oyRzlkM1I5T1NhWUUweEVBQ05GOVJ2WmRLZTh0Sl82cGZfbEpYekpCNG1maVBsQlE5T3ZwYlAtMmdNaG4wX2dUSlRJdURnY0Q3alR1aWp5OEdoRXZQbV92c2V1NXYwbk1VdkFiRFZKSWswb3dXTUIwV1Q2MDdTM01xblZFaUZHNV9ZLWZtbTdXdkMtQ2pZcm9USGZSNmRkcDB4RHpmVnhSTTBKZjBKRmNGRVJfOXRUUTBqQQ?oc=5",
+      "locations": [
+        "Laois"
+      ],
+      "topics": [
+        "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
     },
     {
       "title": "Proposed grants for converting vacant Dublin city-centre buildings",
@@ -42,6 +1028,239 @@
       "kind": "Reviewed source"
     },
     {
+      "title": "Planning approval for Cleeves Riverside Quarter's second phase",
+      "publisher": "Limerick City and County Council",
+      "published": "2026-12-10",
+      "url": "https://www.limerick.ie/council/newsroom/news/planning-approval-secured-for-major-new-riverside-neighbourhood-at-cleeves",
+      "locations": [
+        "Limerick"
+      ],
+      "topics": [
+        "Planning & development",
+        "Property & regeneration",
+        "Housing & mixed use"
+      ],
+      "summary": "The council welcomed the appeal body's permission for phase two of the former industrial site. It also reported ongoing conservation works at the Flaxmill.",
+      "idea": "Build on the industrial heritage: retain distinctive structures, connect the neighbourhood to the river and combine housing with everyday services and public space. Check the permitted plans before suggesting changes.",
+      "checks": "Read the approved drawings and conditions; verify flood resilience, heritage works and delivery phasing.",
+      "id": "reviewed-0",
+      "kind": "Reviewed source"
+    },
+    {
+      "id": "ccec71f962d135caee67",
+      "title": "Planning permission sought for new childcare facility in Carlow Town",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOekxTRWJzci0yWlFpSmtaRXdYN2NjLUF5X21qODV3SnhqTkVJUFZWT2MxNnkycldGQ3NmVlBSOHBRZG5Cd2tLWDdlN2cwWERXUXl0ZkIxSFQzWW5Gd1ZSUzBNSW14V1BIZlZwQjZ5ZU1wbjNMUlo4eGhjcW1zMm1wMG15VktsMTh0OGlFcG5rd1NHUU5nLVZFNkpVQS1GRTJKS3NRS3prb3JwbUdfZEQ3SVlEVi1UZFlTTTVVVURnaDVPSUFLVEE?oc=5",
+      "locations": [
+        "Carlow"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "c53e919636ceb88fc2aa",
+      "title": "MetroLink station at Glasnevin",
+      "publisher": "The Irish Times",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0V4SWxRRXZGQzZnSzZkWjZEMXlsRmU3SnZxUFpRN3UxZTNmMDhiXzV4ajU2a1dOWWR0Mnlvb0c0UGZIbnVMbVFfc1JEbjM5S25WTVF5MmpSaUV2VXFjbGhPSDUtMEJ2WWdoWVB4RDQ3bS1xdTJhRFQzUWltSUh5Q2FkQ05XUEhyZDdSVUVn?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "c50fde62a3187e489a2b",
+      "title": "Man (23) who smashed Luas windows during Dublin riots jailed for nearly three years",
+      "publisher": "The Irish Times",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNEo4Szk1Uk1oV09lOGxaTDFDR2xpLWliRjNxY2l3MDlIUHU4NFM4SkJqemRfLVFjV2Vkb05GQ1Q1WC1EMW4wRWJrNVNBc25xRzRFQkFJcDNOaFY0TzVBQUJ6RGwyTzJicE1WaUp5Q3FhOFh4VGlGZXJ0MHZJb0JGOWNKaUJFcDBJbGFGVms1NWFkblhPdHpYU2kxc1Nib2Rya0lDTkVKNjN6REpRTTM1a1hNN1Y3Zjd2MFFDaFZuTWtSVWhDMVpVbEVpMkplZ2UyVFRr?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "c41a1c63e025dab2567d",
+      "title": "The market cannot fix the urban blight of vacant buildings",
+      "publisher": "The Irish Times",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZGpGVm9HSDZTZ2otYWl2bnlldkpabU9OdGtRa3lMRkptblktWmt0eTlBUVJjS2M3OFBVYUlFQ2FQNTNDeEVGdloyUGRwSHdZM0pDOEQtcjJ1MW9NdGgzbC1hX2dGQ1lyTFo3Mk5Scm1TNUticzFzb3ByU1RqM3Nzd2VrekRmWi15NmZVVy1Wa0xlV0E5ZlVrVXpHeGhldElwZDdYaGhTazU1ZHhV?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "b0a1639ceaf28270f508",
+      "title": "World Darts Championship 2027: Irish Contenders Ranked",
+      "publisher": "BoyleSports",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOHN3aU8welBLSlhBX0pwREwtQk9NbWthdXc5MTk5dDBnRG9ERlpwdE5EeWRlVzNocEN0M2Z3UFRkcUcxVm1PdW1rT1F6MWh5WEIwcmxWeUM5bDZmSWZmT0tBVmRjTDBtTW5iTlVuY0swTm85RlExY25VdXEzWlBaSFhLcTNqd0NPUjFtOGNTV3NZVmhFVXBxdUdPR0tvanFva0E?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "98e52167d75aaab90196",
+      "title": "Darts preview: The Irish six and Littler's treble quest",
+      "publisher": "RTE.ie",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRHVvZVFQaWNKdDczVVduWGY5M0FuLWQ2dzczU1o4eERhTkRBTThPUXZpRnBYNWhJOEhQbnF2ME1Ham1nQkIyMUtHT2ljUHNtcEJIam9mYjlEOEhjcmxQbWV2MFFKMklhWnBBeWg5QmtCVFcySkZYeDdpYTgxY1FhbG5NbUtSZmk1RklmMFFzRFdsMFViZTFBZFdkallsbnhqd1B4b0JZUWtYMXQ3b0E?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "91222b063e31ad49e9f5",
+      "title": "World Darts Championship 2027: Who are the Irish contenders and is Luke Littler nailed on to win again?",
+      "publisher": "The Irish Times",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTkRrZmpWem5xYmxNeFpyN1pmc05MTmpSUUFESFhXNGlrWUwxRDlVekZaUnNLb3B6RkkzQkxWRnFjVk10M0hrbGVSWWlDTVE1UHFXbUU0azBMZFNObjI4N2tuNnBxd3R4dGxkYS0tZ21UVVEzN0NNc1p5YjhocXhmb1QzTTRVX2pra3VMZHJBZ2RkR1hkbkJBUVFrMkQ1VVlJcHJyZHgxeUlkR1hwcUVQU3ZkMG5uYVk?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "80385be5821ebfa8848f",
+      "title": "Town centre property in Tipperary hits the market for just under €200k",
+      "publisher": "Tipperary Live",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX08wai1zWTR4dEwzeTFINzRubkJZcV9aNGlBd2JGZGl1VXJTc0taT3BWUnpGZXVIZndieExTNHVTRUlJc0hLODd2UUZMVFNuQWpadm1CQ3QzRXpjUGVLVlJvdG94QlJaNi03bUU2QlhuSWVLZUtnQjNpQU8tVGpIZHNIM1pnM0tHRFlROWE5MkN3WnhadW9WaUdkbFdhN2dCajRwMWZhNk9NOVpqNU9KV0lwSkdnOXdORFdPMEE5MA?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "74b944ade507e406a30e",
+      "title": "New Grant To Provide More Homes In Dublin City Centre",
+      "publisher": "98FM",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNFpobUxDVVdOZmIzcmxQbS1MS0JFSGlOTnF5ZmY4M0QybGpNZjUzR2hhNFl2aXVjNGZ1ZjdSN25veUNTNndmTHFITElOTXo0MXBwazlJbWZvRFVWeHQwYmREdTd0c3VFMDEtWVFFcFJSS0lxN3VfdXhFeXVKN3NPT2pTUEdvWEFxbkk1OUZmTk0?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "73e1f8390a217d3fe737",
+      "title": "New Year’s raffle to boost €200,000 Strokestown playground redevelopment",
+      "publisher": "Roscommon People",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLVVsY0VPZlpBc2d3dExDcUdrTm9lUVFZck9aeDlzNk05UEhoMXNtemNSLUlGVUx1ZDJDblhhYkx2dWo3OEtqQXB4bUs2WlNFanBZU01ZY1Y2aVRxb3ZxNHVHWm9QTG5CdFlkdWJCZW5pSlBpTzJMUFA0ODVqZTlzdWZqS2QzMFVtczJvOE1SY3VDTDZCdHNQNTJLbUltQjg?oc=5",
+      "locations": [],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "683263b62edc0b138872",
+      "title": "Planning permission deadlines for Columb Barracks accommodation revealed",
+      "publisher": "Westmeath Examiner",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVlpadlA4SE12Z3gzZXZ6eUJUWEM3dGhZU0wyR0d5UW9wMGVqczNQLVd2c28zbGdRMzVDc3pZejFYRDZBVlFzcUFneHFGRkFzb1N0elJMVHlvdzdlMlY2ZWN4VnFjOTU2Q2dwdENuVXhhR1ZzaFd6UThLVTZ1OS11ZkUyd0cxUEF4dHFHNTZVZEJlYmh3Z1EySzVhRTN0U2lNRUhZYWZOa2ZMbjhoSkF2TkFFNmhER3JC?oc=5",
+      "locations": [],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "6753c6193ac34dada654",
+      "title": "Man who smashed Luas windows during Dublin riots jailed for two years and nine months",
+      "publisher": "Irish Independent",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbnQwVDI5bk9lRVJLUHNIYmU1X0dNRVhnZjQtSlp3TUs3YXI1STByVjFzZ1E2RXFmc2xPU0JsSkxKR3pUVXBZQ3JlLURXS3VEOUdUdFlIVUxpbmxkNnpNN2NFaFlsYTgzQzdkS1RLV3dtbG4yS1JIRWp1WnI2eUlXSFlJdGtMNi1RRDFPVmQ0NDJmck8yVE83MFctYk0tWXNiSkd0RWxjZGVzYVNKVnRNUVZrYjlvMlQ1dU0yUFdzNVZxMllqd25pTUNMX1hIUE9TSjNoaWlWMWRzeDN6MnVpdw?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "4df1e02dc61d820d5238",
+      "title": "112% jump in number of homes in Kerry granted planning permission in twelve months",
+      "publisher": "Radio Kerry",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSlNPTzdTUlVZOU5QbThCMVg3SXhjYy1paTlhWnY4Z2taaWd5VnhmeW03elByTF9fckhXekNadnhObkxHcExRaTZCYmdSdGIzMXBlbTdzRExyQjMyRkJnSm9hSEJjOVRJQXBhcUhxYi1qT1NreWFabmJxOHpSbm9WNU02SGdqNjdtMFhHTjJLMV8wOFljMDI1S0ZmWGk3U3NsUzRKQm1nQ3lkM1B1Qm9WaENkUkszUGJPSEtZ?oc=5",
+      "locations": [
+        "Kerry"
+      ],
+      "topics": [
+        "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "45faeb1593cc4955abc8",
+      "title": "Developers to get grants covering 25% of cost of converting vacant buildings in Dublin",
+      "publisher": "The Irish Times",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaXNoaGhUanQwZDgtR3dKN1ZvSnVQSTZCSWNMbmpUWkV4eC1KVDFLNGhRR1lweVYzbTBteTFldUwyNTlMNjdQTU9hWURvakc0YTQ4allnWkV2ZzRUYnRJYnN2OW5lTDlBdWIxVzllSmR6ZjNzTVNPRE1ZLXk5QlJZZGdfUzgwMENHajIzWXAwZnVGZERGdkxFYXZkVDF4MmxDYlZfV2N5RnlsV2dlZkRsYzNnTXhMM2U0Yk9rdS1VSGUydV9ZeWpMQ3E5QmUxM2RCa1dKejVR?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "36cdf1395c2c7a19e275",
+      "title": "Can MetroLink be considered a national project?",
+      "publisher": "IrishCycle.com",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbmVuNFdIbEJhTmVIalYwbjQ2WlEzOHVzUDZnbjFqNmZ3TmNCa2UzbnZnaloySVUyVTdQVTZjZ2ZteFhUdlRlcVZqSjhMd2J1dXpoVmRMU0l0TlIydVc5ZExrZUZudW9HSExieUNLTE51WFE3VHk5ekpSbnVqZkhnYi1YWWVFdUsz?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "1fc50d37de6f19ab643a",
+      "title": "Planning granted for Castlebar housing development despite access concerns",
+      "publisher": "The Mayo News",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVldteEJIOVdqbDJrN1UtWExhel95S0p2bnhUNXJoaDgtc3NmQlpYWnhocnpBd0I4SG9JbGFYaDhDckpJN0Y2aVFMLVFLZFdIdnYzdVhMX2lkQzhNSmdla1YxV1JuUkQ5WXBhMmdYNlNmUWdfMWFIMDNUZDlPYTBYVDRwTHZjOHdGaEFzOFgyRGo3ZmVFMDFjVXRxdlZZeE8wWDFVYkdVMGFmaG5SN0VzOQ?oc=5",
+      "locations": [
+        "Mayo"
+      ],
+      "topics": [
+        "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "title": "Real Cost of Renovation report examines 12 vacant and derelict buildings",
       "publisher": "Society of Chartered Surveyors Ireland",
       "published": "2026-12-09",
@@ -56,6 +1275,1470 @@
       "checks": "Review the case-study cost assumptions and local building surveys. Do not extrapolate the results to every building.",
       "id": "reviewed-2",
       "kind": "Reviewed source"
+    },
+    {
+      "id": "f36dd67dc856416d2ab4",
+      "title": "Plans for three new apartment blocks proposed for town in Tipperary",
+      "publisher": "Tipperary Live",
+      "published": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNk42cHNoZWhUeUZ0b3ZOTFBMdU5rR1JjNE9EX214a0l0OWVYd01icnh6Q0gzTmVKMENNcktNaXdMMk9wdnJTQjBCSnBXRjNfdmp6Q3FDT0Z4QzhwNk5aT19KRmJGYjlBUWpNUXliUzE1U2F6YnFEdTdSOEE5ZC1iZlZpUEpNU0NfUWhOM1R2VTFGNDJ1Q09MRmVOYjRMc1lOaVg0d2psRDVJNHlHYTBfZmtOYW1jeGxZ?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "e853729c5dc85d0780ec",
+      "title": "Unlocking Ireland's Empty Buildings: Turning Vacancy into Viable Homes",
+      "publisher": "Building & Architect of the Year Awards",
+      "published": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMENUQm50WUZCa3ZVUXJKbU42dFhVOW1uOUtNY2pZWDd6czYtVkdYa2pXNmJXSndtREJiN0x1UTZYNjRKVjVwRUl3aU5SNmw1T05QUlN5MUdmRFVWZVZmR1dyQ2lhRjU1WXdHUU9kMzN5YXBGZ1VtSUVfaXVBWDY0QV9nYzRyYXMxMEpMMWZyLUcwdks4dVE5bUNEeHRxWkdqVFJqUjlnOV84QQ?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "e2f4f96e9d9685963e8e",
+      "title": "Luas adds €240m a year to Irish economy, study finds",
+      "publisher": "Dublin People",
+      "published": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYTQ3cG5POTNtSHhpUEd3UEFXYzFYdnZ4ejlUcUQ2SHcwamMyS1YyNU1mYW5MVXE4N0o5bU5UUW9TOXlXRXhCaS03R3hXYjJFSFRvQjJTZnp6QTZQRFdsVTFrREw1ekhsOFQ0eHhSaTNTNWdsUGVwLThvSlI1VHpYMWF4ZTBlUjlZVFZQU3dxUENucXZLRUI5Qzk3NkU2VjF5NXRmZC1OejQtU1dYaFHSAa4BQVVfeXFMUGE0N3BuTzkzbUh4aVBHd1BBV2MxWHZ2eHo5VHFENkh3MGpjMktWMjVNZmFuTFVxODdKOW1OVFFvUzl5V0V4QmktN0d4V2IyRUhUb0IyU2Z6ekE2UERXbFUxa0RMNXpIbDhUNHh4UmkzUzVnbFBlcC04b0pSNVR6WDFheGUwZVI5WVRWUFN3cVBDbnF2S0VCOUM5NzZFNlYxeTV0ZmQtTno0LVNXWGhR?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "dcd14ecc334ae0f022a3",
+      "title": "The Irish Times view on vacant properties: time to tackle the blight on our streets",
+      "publisher": "The Irish Times",
+      "published": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdUsycTZ5OEIzVnpWMl9qZXdjanhNWklVbUNvM0ZGTURCNEYtRnJjeXBDWEh0STM0X0dVRE1UdEV5dmZSd1lLTGQwS3dTd1FoU2ZSd01LZmpzYnczdjc2QklVbUtVWFNlaUhNVjJ6anlDeFcwczNOWVJHa0lucVp0WTFrYmVha1JpRE1IbnJnVWtQeGpZUTRLVzJzTm1pRlN5WExDRC1uT1lyLWFDMkxaZEd0RnUxRURUcmh5bF9jcUJDSmY5Qm9INHZPWWMyS2JOVWhrRlBzTQ?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "bc4be9ca625727099df7",
+      "title": "Sandymount martello tower sold after lying vacant for decades",
+      "publisher": "Irish Mirror",
+      "published": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSlhxNXdodTg4Vms1eEVYeUtGa3d0MkY0SXRkVC1vNFQ2RWpuYUxBWGI3aDBTckZsNzRJLVlXWkQzWm5NSzNNbVpPTGVVRVFsTmJXWUM5NFozajRLcEo5TXFnOVhYWlZTSDJrZURtTkNZenhQSXJhSVFmSkNZT1VtcHdpb9IBiAFBVV95cUxOaDJvc0RfV2xITGY5cHpnenNNankzXzRBUWxkcEdnRlBtZVhGMXFDUTVCU3JUOXNhWW1oX2JZQU16bktxV1lPNkR6VG56R09nR0gyRWdjWEQzRHExTVVZTktYWDJNSi16WVpDb05wZ0dwOV9DZ2dmd0Zld2lLMEdsZDd6NW5OM1o4?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "b7620a97ab5f7d47f8b0",
+      "title": "Fainting on trains and Luas ‘commonplace' due to overcrowding, transport committee hears",
+      "publisher": "The Journal",
+      "published": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWkxMT3JxWnA1TXpSeUxiSGtkeG5jVnRvMWZlaGlrNktZUjM0OVlKOGk1RWExeU0yS2E0MVY0VFdmY3pmcE5zT3A4TTBTSExVZ0tXTUtfV0pKem1nTXQxSmZmSVdLcEN3N0UtSlBRN0RxejVWajI1Q29LdWk5MEVhZ0lwOW5OejVDTUt5dVlhTHAzTno0MlFxcEpMb0VvUWlLUmlrcTloQ3VwN1FkZ3NQbXNSRXhKQVY2dk1wQ0pVYw?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "a8bdf4a160fd6bf8b07d",
+      "title": "Calls to rejuvenate town with almost 60 vacant and derelict buildings",
+      "publisher": "RTE.ie",
+      "published": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4dllVWHlibThUTEtrTGRyS2NyYjZ2c2F6TXl0X3lBWWJEa0tDQWxudFlzYzNzVUZPbFBtMDhKUUJPaklKT3JCT0dBVnJzcGRRT2hZd1UyQl9abWp1ZmRxZVM3NDBnQkpoOEVtWmNXYw?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "a8484d7257ab9e56284f",
+      "title": "Call to act on “once-in-a-lifetime” chance to build greenway alongside Navan railway.",
+      "publisher": "IrishCycle.com",
+      "published": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVFpvblI4bHVGbm9aV3pXb2hhVk9Vajd6NU5JR2FGWEk0UVVLd0VJNDZGMW0xMkdxVFhxUVlrUzdFODZXcy13MER3Ukk3N1Nsb1BlZHMwRy16Nzd0LVhjWnduYnIxenJ2MG9zd1RMQ1ZxcUJ2UGVOS0JENEZUeFJfd2ROam1WRF95TDBEcHA3NFM5c1M3cmZhNWZLSnJaVy1maGs4LVJzX2ZRb3hKbGQ3SXdfeldIS29p?oc=5",
+      "locations": [
+        "Meath"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "a5f684942c7d6f2af8f5",
+      "title": "Firm behind Dublin Docklands redevelopment to develop Limerick masterplan",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQVgxZlRndUNhempZemRBNlVobGZxZFd2emZBUzJtWGNjanlQTDhENk92am1LTFhkajFpOGc4aUxMNVdRUWpieGNIaUdVREJIcjJLaHpudWJleUtmZW83VWdVbzhOYWVVYXNaSWpRc05lR1JhN2dMLTRFS1BkalNxZDhoeHVLcjRwbkl3YXNNZmJXMXJCMWhqeHJTXzF3cExVVV9lRHpZVmtQTk85clhlZXY1TnpFdXI5RjYtMmJWOGxTMlpYemZuTTV5cDA?oc=5",
+      "locations": [
+        "Dublin",
+        "Limerick"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "89826f82ca01cc44ea30",
+      "title": "Planning permissions for new homes increase by almost 16%",
+      "publisher": "Roscommon People",
+      "published": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUC1qSVllVG1TMWUwSzc0aUpUMG9UdEU4REdESnBZVGNFZUtoWWZpUUdHNlltR0hZb1l6Rl94azZQZ1NIeW1haGh2UVR6T285LWY2VklzMjJXSWE0bzFnRk94dV80bjhodmd0WnBVRWVlMTNWR1JpTDRDYnlBZDBuVDAzRUdpdXlsOGE3bw?oc=5",
+      "locations": [],
+      "topics": [
+        "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "7d1c00e2fe0e41f802e0",
+      "title": "Turning derelict buildings into homes sounds simple until you see the bill",
+      "publisher": "Business Post",
+      "published": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSzRxSFgyR2pSQjltd2h6TGFCN1p3Z1VnNU9sdTVfUzRac3ZjY3NILXRCTDdTRVBKdENYend5NENORFQzZ1NkQ2lnYzZ6bU1Fem9zNDZTZ1NjRlRwSndIS0YwU0h0WE53UVRNSUlmX3poUE5mUWpRc3IwTmNDZW9WNEVDN3pORkdiQzR6YUNQb1YxTV80MHF6cWM2WUpnVURPLWpZU2NCdnZoZHA4NzV1dTY4LUVuNDdUYlpnSjVmUlNiWHpZ?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "7ceb64327cae4902f4eb",
+      "title": "Surveyors call for grants to help with vacant homes",
+      "publisher": "RTE.ie",
+      "published": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rc0pMek1xZzZsWEJJellJX0FPaEFzX2haZmtJNU1WcmxfMkJ5VGUtUWNGVXFLeU1nNUdCajVUMXJRMHcwSUIzUFJBZ0Y1NDhFaWY0MGhoQUNtVTBrUmh3NmZmcXdsUQ?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "790db202f1efc691cc83",
+      "title": "Major Tipperary employer granted planning permission for new warehouse",
+      "publisher": "Irish Independent",
+      "published": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa0FVUjdkbEh5YUYwdnNwNFp1bkc4d0VZakpCNkFQQUhyNk8tSFRqUHgybnFDYm1GMDQ2cElIZllCNG9sa28wUWNDN3FrVURMQ09OaGJQalpwdnVGVG5BaU5zYUV4UnRtV3hhalJwOFpxMnFiaEFXSzV5cWI0eUVrcm5OQXhIVXY0Ui13YVVsRXhzcTlNdmVvWDhnTmxWT2kxcjRhbkFkZlczUHR2ckdPREtPQjJWQTJzRHlhRlpXTkYtWHJpYUwyNWVNVQ?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "59e5e8d329a1ceb3ca4b",
+      "title": "Derelict town-centre eyesore in Wicklow set for revamp as asbestos removal begins",
+      "publisher": "Irish Independent",
+      "published": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTWhQSzMyRGduZmpudDBFMkZfbTJhZXdqOTlrSHVYMFZfODVESHdTZU5OcFpkLXR0czR1Y1pKXzZzcmM1OGg0a3dZaHdsTGpVWFBscHJ3c085NmJORWIxSDZMd3dPQnpHSUNZXzIyaGhzSW5oM1ZrOFRTQ3pObnk0RGpremhQR0JrTXF4T0NkNXdkbFN5elVhV0l5U3BpbXR5VXMybGtwamhRVnVwcjlNd2pNOTZYYmNtdW5aSnlwa0RiRlktek5nVk9uYUgwTGM4VXNCT1hrYw?oc=5",
+      "locations": [
+        "Wicklow"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "527e344291709ad51b14",
+      "title": "Banks’ reluctance to offer bridging loans leaves derelict buildings idle despite grants, SCSI warns",
+      "publisher": "Irish Independent",
+      "published": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOaGNTXzM0Xy1SWHpjUUl0SGZlRk9KcDBLOXMzMzhzbGVfWFhVc0lkQ25aTEJDelIzaHFYaWR2VDNUS0IxU0ExTVdsWUlWbmlQVVE5VDM4ZngxOTlXRTBJeGUtTXdTVzNBNXQxMDIyRnZZUHRMV3VaNVF1aEVKNHFyQVZVUTdZbl9sS1ZWOE1tMVpVZXM1TkItVGRZUFU5dW0yN09Dd2ZscnFIM2Y3WjNkZWVBTGwweUZkbUtPbGlSek50NkdMVGRYRTgxcDFobm1jQ3l1c2RtSjFnZV9kUmlFN1ZWOUpjQi1iT0hVWVdlZU1NaVNpc180aA?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "46fb2795942a8d158ff5",
+      "title": "LUC completes €1.5m landscape regeneration in Galway",
+      "publisher": "Pro Landscaper",
+      "published": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaHRqTU5scjUxRWRDc01PT3IzTF9TeHQ1a3VGc2xQS3kxdl9KeGZZVWx3X1VGakN6T0FpckxmUzdzUkNkYUFDSlVLT3h4aVk3YTlITmttUVJCV2VJZEJYY24tVXQ5ZEtEZ09jYVpzRnVxWG93UVhCZFpnWkd4RENKeFZfeTFVMnlvYzcwX0RLVHVEb0tnX0duZXNWTG5lMlU5cU5VQw?oc=5",
+      "locations": [
+        "Galway"
+      ],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "359b6da8082f96db9022",
+      "title": "Derek McGrath’s Core Capital closes in on €20m deal for Ballsbridge office block",
+      "publisher": "The Irish Times",
+      "published": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYy1VbnZyQ1ZXcXRRbHJOcFFvMVBHcDZqX1Z4LXNDWnh6RDVDWEtOdnpwSHNNTTh2c3NGUFhJcEM5TmhVYWJOZmFIWlRwYWlaZEdiTHpCRHBtLUpPdkxzY1E2cGdteEQ0Yk5NN19uS3V0UWtnc3hOMDhLdXdJY3ZrcW4xcEtYazhkMlR3TWh4SUo4Sm1wa2YwenBReExib2s0YzRRZWpjd3dzVERLNjBUTGdvVUt3aS1nUzZYbTFwaUswTTZxTWVaYTlVckVPYl9vTHc?oc=5",
+      "locations": [],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "21f6c6969c76596d6a89",
+      "title": "The Lucan Luas will be different. Ireland is entering an era of rapid railway expansion",
+      "publisher": "The Irish Times",
+      "published": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRUl1U3E3TjBBTC1sZnlvclZPZnZ0RlRpVG11LTByOEhKYXE1X09MamdhUHVfRzVoN3BFaTVKcUpnb1ZvVEpVTFJMTGdrU1RDMmpzei01TVgtcVNteWFPaThWTkVNajB1aDRScDIxa2o0LW5PQ08wQ1VnSXdXUVJJR3RFTlNwaG1lVW1iSHRtbGNwMVQ1eGVfMy1iYk0yZzNaRU5pRmRYLUZDaEpQRGhPbGlhQzEzMnJsWFUydDZIY1BRZVpaNV9F?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "12f659b5bbd4c2f39b50",
+      "title": "Cost of converting vacant buildings into homes outstrips sale values, study finds",
+      "publisher": "The Irish Times",
+      "published": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbjhLUmoyX2YyRkZMRG5FaThBOHppTWhMOG1ZZks2QVBLbmhoOVBlaEoyMEpHSmJuUmhsanU0U3ZCdU1odmFjVEprWmcwaDNzcUxEWllkNGJTNTl6RTh0bmloTkVMbEtUUlhwN3Q1WmlVNFhRNE0zUFFxQU1zRFo2dHl3WnZiX3JETVA2aFFveW5HOUhXNTUtTmxISU9HMkxXM3hjZTdBNnpGMVJhTzQwRW5LaFpBN09hSVI2NDdaZUxnN3JiSENB?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "febd1fc136a48170c6b2",
+      "title": "High Court quashes planning permission for 586 homes on former Bray Golf Club lands",
+      "publisher": "Irish Independent",
+      "published": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaGh3UkZoNWNLcDBpVnRYY1VwazRDU3FxNnRvRzk1akRDeTR2b1hEV01zbmJzWGozZmxxc3dlczRhR0RjdkpKdkwtYmpCWkJUbjZlY3hIY25RMU9oWDVQd25FSFlXbFprQ2lvTjdQRXFRRFp5VDdGYVJiYUtCcHBibjd0SDdzeVJRY0NEdVlaZlNiazJ2TzFyRFhMWERDMGFTTjBsUi1mb196YjZRbU9iSVZvU1pLdUc4STE3cFpfZ09Sdk4xN3pacy1mTXBCOE5GdXZXS1dfSXRBQQ?oc=5",
+      "locations": [
+        "Wicklow"
+      ],
+      "topics": [
+        "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "d84638c9cb974d295511",
+      "title": "Spacious family homes and new apartments to replace long-derelict Cork convent",
+      "publisher": "Cork Beo",
+      "published": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMkpybnJRRmJFTDloRGstN09qTmpVdTZlX3UzNm9aR1FrcE45SFJONWZIUGsyckZlWGlHUzRXLXd3NTF1SXhlQzlXcDZ4bGcyeWU3bV90WENldFV6QTdFRVYyVmFMbDZGVnF5N0E0QUkzV1FtWnp0bEk5bEt4SzNpT29QOFRhRWhwVnV1V9IBkgFBVV95cUxPU3JkXzFMNDd3eUMybm5YY0V3aVlGZlNrUFlnTHczWFVmX25zMG8tWDdpQ2oyZFBvSENXbTRUWmZRMUZBS3UzR0I1NE5ZY3ZUWEdyaVNZWGN6X2o0MElYTTJCUDVQOFhtQ1RFaXgtTHEyWmNOdDl0S1phaEVXTGdhMHFtRUlSeXQ1YjYxRjBxVDZLUQ?oc=5",
+      "locations": [
+        "Cork"
+      ],
+      "topics": [
+        "Dereliction & reuse",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "b5d34a591d4815c707e5",
+      "title": "Mayo islands to receive high speed broadband following planning approval",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWkNyemNsck1JTFlZU3lmaXZwNlFva0tkTTZvS3pJY2tId1dBbDFJYVNOUEJCdzVyN2xkSzEybXhvdXpKRWxnMzFsWVhHbG05MU9seEEzYVh4X1Z2cmhaa3ZNYlFvZ1haZzFEcDRaVUdScnlBTDA2cWJobEF0YXk5alowS1QwM0pvQWdYTnhrcHI2YVR4QjJHbkZBMHZFUXFBTFlzTy01N1pPSDVlaWRKOE5vbWxRdWtQMjNXbFUyZnA?oc=5",
+      "locations": [
+        "Mayo"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "aa6a474ae2b7d6908b4e",
+      "title": "Number of homes granted planning permission in Dublin down more than 25%",
+      "publisher": "The Journal",
+      "published": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmJUMDhSR0NFeWxLRmh1dGFKemFhdEZrLTQwczg4QXU4YzZ1OXFIVGVrT0lnd0dVUzVRX3NJLXQxNGFOSEJZZjBDdS1fMkZ0U0EwQ29oQ19HRzVqLVAwRDF6Z2tvczVZbDI1ZVlScmdOZTZZblNjYzV4b1NGclpmTUdfSVM3M3U1MjhXQTI5M1FVRzhvVmJvM3RYY0ZQWktrNFh4VWY2anlZMVFQTFNWR3dNTXo3OE0?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "a9cc5c2ea9b9af7b244e",
+      "title": "Tipperary pub owners seek planning permission to retain apartment built without consent",
+      "publisher": "Irish Independent",
+      "published": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNekZBVE9JUU9lakpmWlV5dE5tR1NxNG90VmNJQ3lzVGtpRjBpZ3NnaWhyalpGREh2Rm40VENfNkRzTk91NXk5R2JJdExmWFphMHdqTTNHejFpMERSLWVDTG5YYjRwOWhCcjlISV94RjFPRDdfWjJFeUQ1ZmZBTnNUM1dkMlNFb0V6Y0hVZlExV2lXck5oS3lBb0lxVXQ3aFQtanhPNnk4eUJWQ01hRDJhWjVFbmtQdEJjc2llbFVMR2NCY2k3clIwUGNwZ3g5UThEMGNGZWswTzBTaTZfRElobkxR?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "98e4cb8ee99f7e720560",
+      "title": "Planning permission sought for extension to Tipperary shop",
+      "publisher": "Tipperary Live",
+      "published": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUG9iRjZWa3JqUnJsX3EwX3VmNVFadGVXb0NiaWtKYW5rN0dZNGVXTGRSVjV2dkx1TmpwTGhWZHlMWlMyX2xWbDg5QmpIa0xFdVVxaUY4RWI1em1fVF9JQlJveUZDZ2IxLXdSbWpPd2E3S3JCMTZyQUN5NFFnbXZYOHhWWEhSeV85MDF6WUJ3cWZlZkhvcTFoeEpFN2doS1Q4cWc?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "88cdebde02ec63c9fbc3",
+      "title": "Profits at Metrolink consultancy firm surge 68% to €8.8m",
+      "publisher": "RTE.ie",
+      "published": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TaGlTOGlsc1dKRnRoYjhjUTg5X0RaSlZjVG5wamxnZzJ5V21EQnEyZ1NhZVB4ZFlOTkdVRjVJS1NZYjdfQTk0aVlHWVI2ZUp2U21sdk9HbW9kVjVJcGZzbTB0QVFBNFdMLWU1Zmh3UHRJSXlWNzJIZ2dWNnFqdw?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "70fe1220b81cbe6f9453",
+      "title": "Planning Permission application submitted for former Frontier Cinema",
+      "publisher": "Newry.ie",
+      "published": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcEN4czRESnBRR1dKblpkR0FuTk4teWU3c3VobmlxMTdqX09weGE3enJJRm5SdWxhRTJQaUlXRThWT093M3ZyTlBtd2h5RVhUZFBkQzlmLVdkZFFITnNWQjRieEdpZ1lpeDhlRkZvbWUzQU4zLW5lMzhpRlZrRHB1V2kyOUNzVktQSVVPejg3aU1GWDZ2MEMwWVQ2SDY2RkhndElPVEJ3?oc=5",
+      "locations": [],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "613b85e7301780d755c5",
+      "title": "Applications open for new phase of cost rental homes in Adamstown with a 3-bed for €1,792",
+      "publisher": "Irish Mirror",
+      "published": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50VGV3VUZsZTUteWhpZ2lVOU5TQVFqbE43ODhtQXBBMXEwQlBvVGI4eWNXME1oY214TGF4WDBkTTVNNDhILXFMNHh4Y0lJN3N6cmdPVXVjOE42Y0k3NllxLTZqMUpweURRakFjcWtNTlBHX3JNNnN3MEYyMzBid9IBgwFBVV95cUxNNE92NXpmcDd4aWdMd1QzQlA1blNWWW53UXVvZDc4T3B6cnNpU19LNmhnV0VJS0wxMjhacUFfbnlsMVFPcm1iVHBQb01QZjBXVWhxQ0d5ZVhkWTFnWkhRSFRJOVp5cE9Zd2M0dkJUS1VCMzY5bjk0OUZ1WnJJbWliY1JSdw?oc=5",
+      "locations": [],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "608e6555f1ccec65739c",
+      "title": "Co Down pensioner who was ordered to demolish home built without planning approval escapes with £500 fine",
+      "publisher": "The Irish News",
+      "published": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOeUZjVXRmLWtQUVA0OEhOX19aYmRNMGpZYkNtTVUwYnlsNlVMZmd6Zmdib3g2Sm9BQmFUQTZRU3VxRjVscF9GaHEtcHQyZVdOSWdCaV9taVdyNVdlX0lsOFZRc3U3LUhnMXJuUHpudzU2T1JZUG02WkRBRTM2a2J6V19rb2VlenUyQnNGSG4wczc3b0pGdVlia1lyaUYxWURYRnlkLU85aXp3ZVhOaHZ1blhlZWJsQlExbDlmM3RCWlJGOVdPeHVRR01DY2VqRTBKQXpoN2dFMkV3UXY4V0x6NVdCcV81VjRyQ2dnV1dYVlIzcG5XMmpoaUljY21FVFpyUHc?oc=5",
+      "locations": [
+        "Down"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "4f9aa3d63c84600e0e16",
+      "title": "Number of homes granted planning permission in Dublin down more than 25%, CSO finds",
+      "publisher": "The Irish Times",
+      "published": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaW9ybEplWWFPTjh2SWxNTURuU3RzQmhrTFFMMGdfOEFHY3lGbUkzakpmWmJqb1JYTldUNnNkWXZmSHF0dFZiczVLbkd5S0lTcUxTejdQcXM1S2ZZSENQaHZBRG5Gc09ZSGNZNFV1a2F3YkVVQ0I2anktU0ljcmlxSHNLT2JYY2wyQkZoQVFFTFhvc2RiTVBrSm9pYmg1QkNnNVVSMFIwYlQ5V0hYZEhtUDdhRDROR1hZY0Q0RVdUYmprQ0ZpRF9aZQ?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "4ed0d4489a13185d42e9",
+      "title": "Green light for age-friendly housing behind old post office in Laois",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX0pRRzkzM3lxaFVRZU9nZGlGdjduNWVwTWhLLW9HT0pjTWprM0lnQm40eGZVeXpnUXJCcGZJdkljRS1SQU9Bci1rZHBRY28wX3c2clA3WEEwdG9KdFY2WDM0YXdkQ2NLUjZHWFliVjFLREpxWDlLR2FUYmdwOG9ULUlfcXVnRXVJR05kc0JTeUg2aExLU1hKbEdGclJId1dxaFdCUDZXeFBuVV9Kb1pBNEp5eFZRZ25hZ0pJQWxrZl9sZw?oc=5",
+      "locations": [
+        "Laois"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "4e4910b0a89023a7218c",
+      "title": "‘Badly needed’ shop granted planning permission in Tipperary village",
+      "publisher": "Tipperary Live",
+      "published": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOekQxZDRKQ0V0VVZtTnJWc3JZaGkxeFZQZ2xHQnNkSDE4T3hsUExId2VTVlU2bVYzQ2NnUEdPWHlGd2ZtNHoxOEJpeWhKNlZFaWF6MlRlUUx3Y1dxVWtqc2pJVllEd1ZIUGtEZmgzTEMtb09wOGdnRXdHY1pHZ0hCNS16U3RPLUVaZnVUY1JEVTZQVmhHbjFRdGtueHA5WURMSFpydENpVnUxQXVrSm5hVk5GQzNqUQ?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "09d97e34574b25ab2502",
+      "title": "Planning permission approvals in Cork see more than 50% drop",
+      "publisher": "Irish Examiner",
+      "published": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UWnhyZ2Y2c05PQm5wYzNFN29ZYjUxVmZRRk4wZy1rVlpMQWpKSlVvcnl2cEpjX2JvaXNCdXRKSXhQS05ia25fbHFXU1p6Z1hsSmNual9EVlNtdmE5VUhVQWszZGgwMy1odnRrNjM0RzFmbXRjbGc?oc=5",
+      "locations": [
+        "Cork"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "0081e525ff9f56b6a826",
+      "title": "Dublin apartment approvals plunged by a third over the last three months",
+      "publisher": "Irish Independent",
+      "published": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSWF6bk90OUM1WmsyZTVSbjVabFJZSW95VmZ0d0hyQXhoVW9QdTNXaDdKSWdEeVpHX0pEbVRmU2RFMnJCbXp6OXVuZk1zTm9DUTR3eDAxQzQ1YXpVaTNRakV6TFlTSG9HLUppUF9TeWlSbVBBVC1PRmRHTnZFaVhxWlhiUG85d0Z0SEt2LUJaUUc5S0JzTlQ5bWZuTW91aHVZSlJ3QzFjZzFGclFic2hGbG9WSzVBMF9sbEFtRnZ3WXB1SWg2SGdmRWJYNU9BdGlueU1vMWlJRQ?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "ee76b8d5b5a469c5c071",
+      "title": "New Lucan Luas route 'desperately needed' with completion date 20 years after original timeline",
+      "publisher": "Irish Mirror",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoQkVaeXVvMGU1SUM2bEl1ZGVwc3czOWw1TUJTQnNTelhjOXVpZVpCR25EVzlTWm5jUHNkS0VKdXk4aUw2MmgydnRRTG4wVWNOVkJlZkp2cWpid0Y0c1NJaU82TE5Jdk1ycUw4aGljUUxNVlRiQjhPWng4ZjFGUdIBgwFBVV95cUxOZXpMb2VYY3g4R1VWRk5vejVCQUhRYV9jT1IyRXZqTHFaSzUzbHFUeG9GUlRRMXZKbkdtRjM2YzdGTndCc09mV3p0R2FOVjBkbmg0U2JFcVJ2VFVLMmNUSHJ5WURDZWpOZXN5elhyUnRjN2M0WWs3am9nQ19JbXQtMmE1Zw?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "da4ba7a35b080c6aee4a",
+      "title": "Commuters face delays across ENTIRE DART network & national rail routes amid signal issues in afternoon chaos",
+      "publisher": "The Irish Sun",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeWVseE5FSGVaNTBrSVlXams5ZHBtY2tDNWgxZVhnajc3V2J5NlRZTkZ2dWNYTFE2TmZVUWdwR0NHUE1rejAtMFR3eWgxY0Z4YVJEVTlaUXVsME9HTWN0N0M2QmFoY3VXNmRGQm1xV0tjVFNwODhhQ0ZZOWdubnc1RQ?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "d6a2a381dbd178185a9c",
+      "title": "Preferred Lucan Luas route revealed 26 years after first proposed",
+      "publisher": "The Irish Times",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRHpYdXBEeUV5T3FmQWpYaGotVzY1WjVJbzZrbHhQQ2hrYV8wajlUb19XZzJkcFpQNklCRi01bVJmRUFDT2Q4M1VQQmdZdVZkaUQ2VXJPaml3QldXVnFFTF96TVRvUHg5VFpWVjc5T3ZvX21Sd2ZPNm1PY2lEZVhLWkVKN2hEd3VJOXZyc0ZzTldzUkdTaVY3MFFUdVREQzJMcXA1YXNkbEQ4UWdyUjR3WlhwaW4?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "cae8b9ac6f918e4aa709",
+      "title": "Consultation begins on Luas extension to Lucan that could add 18 more stops on new 16km line",
+      "publisher": "Irish Independent",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYUhnMC1aaHlrWlRxMTRYdTNVekI0WEQ0MDVwNjllU1JYSFIyQkJSWllSc2Q4VGJQNHpiR2o3dWhtMUZwek92TFF5cXR3M2dDS2J4Tk1YWFVlSVNIY3RtUDNKNHh0NHctREduNXBhWmh0MmVleDJwVGtIYzRIdnhrTVFYM2ZWSmQ0VUlkb0ZzbVZEWTZLZE9zeVVPZVRjcVkyUWlyVmh0UkNFelRxeG5YcHdWY3YyWkxtLXBhMklSdDRlSzlzdk83VG9LdWdlT293TXRMdHp6NmEtcUpPaGEwNW1Gc0U?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "cab731c6f376149410f3",
+      "title": "Luas Lucan: Proposed 16km, 18-stop light-rail line between west Dublin and city unveiled",
+      "publisher": "The Journal",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vQ3Z4OFhVRktEMUVOenFaSTJNZVV4VXV2TnRJaG1ocUZVMEJEem1hLUJhbnVMQUNLaGFRZi1FWWFIMnNPYnJWUFRMMjdKbVhXMGlRMm5YQ25KckgtMmk0NjhMYnRqbTNRSHRrelhGbUhNUllJVGIyY3ByX2g?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "a6b161106376b2ab9a8a",
+      "title": "Masterplan finalised for regeneration of Ballaghaderreen Plots",
+      "publisher": "Roscommon People",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMHcybDdIYVc0NURSQ1BKcVVSYmhVX2NxX0tVZUZqUjE2dnZaeTV5QXh2eGhnNWtldVFXanFXLVRWaXJHdGN4WXZBQnBjVUZmLW04Ui1sV2ZqSG02YnRzLTFSM1VsajYxZDFaVU0tclZTZmFPYVRETldYTVRXaFBZaTZKRm1ubk1taUctcXJmUVR4VF9S?oc=5",
+      "locations": [],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "986f451eba647f7bfdf2",
+      "title": "New route for Lucan Luas to bypass Ballyfermot and run to St Stephen’s Green",
+      "publisher": "IrishCycle.com",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMG43VTJzdVczQ1dmSkotNnR6azViTXlBS1dwX19nWjRlc2F6ZWFNOGIxTFZxeGpGRkRwRlgxQVRNWkg2MEpma0d1RXhjRHZyeVNKQUh1VDZXSUpENk9YTDZIbDhLYmJxZWR3VzdfbG5FS3VHQl80eFVYaEcwbWlfcHAwNmRxZ0xVRVk5NGczZ0liOHlXbGtYWUNZNGJmQ3pVSTNDSnVnNlZqU2lpb3ZF?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "915bece296418da06bf3",
+      "title": "Carlow petrol station seeks planning permission for upgrades",
+      "publisher": "Carlow Live",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQME5YNFd0YTFHQlhyR3FzUnRmeXY4aTFkVlhTcHdWZi03dTBrX3JzZF9YM2VfYktMMGhpaFpPd01mRXRnVmp4TVU4WUZQdlJPUDREMFVhQlJiWUpvTlk0Y3RpQmVfTGZYVkRKS3Z4ZVlEZDZKdnNxNFgzV1pZRzFYOE9iR1FvOUw3QmdPS0YtNVdhUUdhNlpWdnN1ZmdhbjZ4LUJVSHU1Zw?oc=5",
+      "locations": [
+        "Carlow"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "7f52a753ebe271a2502f",
+      "title": "The Irish Times view on the Luas to Lucan: slow tram coming",
+      "publisher": "The Irish Times",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkw1alc2Rkp6U291Wmt6UmRYYUN5ME5xRi0ybk1JYWpsMTdhcFFiUnFUbnZMUFdheHk2YllJdU9uMHlEVFhiOW5sdFpXdm03QTZ3VkQtODNrUzBVOFlWVnJ2UVNVVV9BM0tCVE93SGQtbE9CMlliV2Z2ZWR4Rm5OMk8yZ3h6MUYyU3N0WmlKYlU3SE9vNU5oNEUtTWZfNXZ5d0J6MWNaNHAzMVdNSkJ6UXJXMDNHVDg?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "75c1c0f33ec088b1104f",
+      "title": "Letters to the Editor, December 7th: On HSE debacle, solar panels and backpacks on the Luas",
+      "publisher": "The Irish Times",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQa1BFbW5XWlZlLUxKSDdnNVpEcmhFNmZiWjUxSGFfNVh0cXlkMFZpLWF4bUt5blE0NnNLQTl1WEhSaWFkSmMyWC0zaWFVemVEZENSbERxcVdNMkh4RjExVzR1V2M5SHU5bmVTT1paN09mN2lPR1FVQ0RxVHdQLXlsc01lb3I0cG1KZmZuNHROdHZjcnczRTdCLWlLcVlHMjZHQ3RhZlFfRzl1VVJBT3R4ZjlRaGZzODhITFZMdFkzaW9DT0JnVVFXZ3ExenFydVllR25XNjZkV0dsb28?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "6581d6a3d6fe86b74abc",
+      "title": "Tipperary solar farm granted planning permission despite objections over loss of agricultural land",
+      "publisher": "Irish Independent",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUzgzYWVsWXVOTVY4LXZLdU1zYmFJTmtvczV0ejM0dEJaTEpMTkdQZWVvWmhWMXpQNkpCS0Jxb3NHSmp1bmxKZ3U3TXIyR1NnaHo1UGp0alZLOUF0a3M5V3cwOEtTTldiYWVZbWUyd2laR3o3eFRMNWwwU2VsS3loNnNYRDFvOVpHNzlYSThPZGUyN3RISDhZZFlYRTMxQkdCZlNaSl9Kb3RUbzhZRzQ2VVhNSnpEVWpmSXFUM0VsbzBHanNVWUt4MmV3UlF6cFJZR3lGYnlXYzhfb1h0QWtpRnVZZ2VqLUNSS3F0NmVMN1U?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "536a552700930ab8e85e",
+      "title": "Landmark Dublin pub The Brian Boru to close in January ahead of demolition for MetroLink",
+      "publisher": "The Journal",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR0NnT1dNcmVEUUM3VEpIWHRiejI4OUNMRmpGNUZDRy1wamNxVjI5LWlZbk1BUFczX2FmOHdPMG9iNHJkbHpacmh2a0hnVE1YVnRGc0R3dEJjdE13dU9YdHdla0xLS25iQzdYY3Fzdm95THlpNTlYYUY3NEZNRHFUYVFiMmw3alRHQ3otZWZhLURleGJLRk5QTTBNaEUwdEt3by1nRW4xRlI0ejBE?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "41508e32d017f6a26e62",
+      "title": "Public consultation opens on Luas Lucan route",
+      "publisher": "RTE.ie",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMUZGOWc1QnZEOEZwM0dfSXk0QTNsM0otNXRWSTdqNE5hRG9sZzlmR284YXZpTGxhQk9UOE1MWkpQSzRuQkhoVWpPZXV4dlZsMFB0UjVoMjgtYzQ0MWdzRWRiREVibDk2QnZsN1VidkVsMnVla1RzZDR0WlNMUTduRG1vbWc4SXpnZkpRSkdBdkI3eTlGTjQ2RlF6NA?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "32c178d0aa9c23b610b4",
+      "title": "‘It’s just devastating’ – 200-year-old Dublin pub announces closure to make way for MetroLink station",
+      "publisher": "Irish Independent",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTU15aFE3aG9GWEJManJLS21wdHRFT3h0YnJvemt6RWRHSG02WGpXaWwzZXFtLVlRUUY5OG1Obm4zc3NCak5aUDNpY2dXbW14dms2TUxscEp5SXdfdFlfQm1reUxuNDF4WG5iLVFFVFZMSVF2dzJCLUFOMTBjd2oxcm9iUVBsaEs3QlRjOWhWMV91Y3VDbVBmY3k1eXZIbDNMbFZ1VElya29DY3BRN0pYc0JhMkZVSW5QTWtsVzB5M0RFcnR4NUZFZmVzN3pRX1k1dFhKd0dNRHMyY0dTSFJ2VW1DM0tvc01DZ0E?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "2f22c7ca8e691e1f3105",
+      "title": "Major update on new Luas Lucan line as proposed route officially unveiled",
+      "publisher": "Irish Mirror",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaDVYWnQwbWVLRktveVFFT2ZLQkpGODBUWXZiWUtMOUNqa3RZd0xsanh5cXkxR0dfbzRuOVBSdEFjOTM1QnpVM3N6ZzhiZjdXenJmWlYwc0NYa1JMaTgyUHM4VEkxQW5uU3prUjBzeXFPUUVEZFZ3MHdlaGxBdkRheWZzLTNuQdIBiwFBVV95cUxQVFV5N1FzRzBscUNKaUpEbXEzX25Wdm5sV2I2M2d6Zm1uVGFaYXlCNGNrQlZwVjJRSHh6YUNjVDdpRTAwUmUwMHlZenktZklsLTlFN1pyeGVzbV9Ua0dhbEhtTl9naFFZNUlxZFdKZkRwT3VRTTJpT2Fhd1VKTlpLTlE3VjZ4NnVaSWVB?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "042b6022a47a99cde1f1",
+      "title": "Ardstone buys Dublin site for 334 apartments with backing from new housing fund",
+      "publisher": "The Irish Times",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObjZTQ1ZaMWs0VGp1Y2liellZZndHbHAtZFVDNFZ0V3QxQ1hzZEpEVkJueW4tN2ZVejVzLXhHbmttbWZDLXdQdHdVR3FiWFJmaUtZcC1JUjlHaEdvS3hEV0tvY1h5RVhMNjJhX1dJdks5ZnBiRmVKQVo4OURXbVB4a29CbWViZENmV0hCMk42MEd5VDVKYXBXOGs2Mmtzb01wMzBhZUFDamxmdkVyMDdBZ0FVU2FiTnVVQVk3cFgzWVo5OXBMZ0E?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "0347a16d62a03bf7bd88",
+      "title": "The Luas Could Finally Be Coming To Lucan",
+      "publisher": "98FM",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVHNveFhZTTJibXhrTjZxRzVQdXV3NHM2eHp2MjVNbUxacWVBYkU3ZHJ0MmM3cU8wbkttZUpfUkx2Y0NoOWJXdXdCZlo5RWhCYmlzUElzTzNaOWtQcUxrc1I3QmxHb0NoTnBZVk1FNlRLNTc2T2Q4QkxKcVQ0ZHgySA?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "f1663c5bf2d78a106913",
+      "title": "Dublin’s most impressive derelict mansion is for sale. Why not move a mayor into it?",
+      "publisher": "The Irish Times",
+      "published": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ1U3T2hzanlaeDBaU0dsRTBmQXZUb0M3SmtaVXNJdEdqcmpVZFl3ZjFTTWxJdUNoWjBFY01FWGlQQlpzLThjR01GYi1STEZ0a2lXeVVoR3FCUlYtRklXdXk1MG8xckR5blI5Z3lKZW8td1NqSjA5RzJGRVVlLVByOG42RmllMHNQU1dGUzE4ZElQNzlFbnJLbEF5N2NOT0g4UnpUUWVMc3NpSW54OE5seE9JX0Zhb2Q0Y0tILWRrTzZYQTJDX2F3?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "e5f9ab1dc5c4226b4945",
+      "title": "Letterkenny’s Cathedral Quarter: Regeneration and torusim potential",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaFU3cXFZZ0dQNHZoZFNLdExEMXgxMnFLZV81Wm9ZSGREdFd5Sk9CZzJPWFhwWGpTRThkOHJES25CLU8xU1ZiZldRVXBka2dMNlZiVWpxY01WVmszVUFXck85UEIyT0JaQV9sTnRhYmhOenh6d3NwamMwXzF4SmdkaWhsMm1sdEtKYldWVUhBeWx1WHNDMkNlRlk1ZmNVbGRicHJ1bl9ySzVRc1J5T2djbU5iQUJ1dDJESHFQTU5nMHZDLVk?oc=5",
+      "locations": [
+        "Donegal"
+      ],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "d0fb10bc3b4eb989cd7c",
+      "title": "‘Crazy madness’ Laois councillor criticises inaction on housing land",
+      "publisher": "Laois Live",
+      "published": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ1FDQVRsNVplLXRwa1lkQ09rc0hwbXFCYXNlWG9uT2NTTVF6d0RDa3ZEMDRtQnlzR3VDYWdUamNSWEhHR0cxVWtiYWJmckZGZEhwbDdvVEVMclYtWEdkUFV0d1gxWU92eDVIdkZHSnJaR3A1cW5wSVpENGJSTFQ2Z1FrSDZEei1wQ3I2eDRMc3JIWlpGMUtxcFVqcWRxQnBLMEJLNDZSN0NqV1BIdXVpakIzVkVwUENmeGZHUnhR?oc=5",
+      "locations": [
+        "Laois"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "9b07f031186f332ddc08",
+      "title": "‘Absurd’ plan to cap delivery of new homes ditched after backlash",
+      "publisher": "Irish Independent",
+      "published": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYjlDQVFLZEQzc1VmamVKWFRRTDVYSnVEenpYYVE3dTQxTVBtOW1iZldKSklHUHpUNFBmMy1ZS1hrbHZiWWdCd1lrdmJ1MVBpVWlCZUhfckdSZUdqQVpzc3pHbk1wdm93US0zTVhhdElCTWItbmJsY0w2T2NHUVpUcTR6QXpyM3ZBRW5jUG55bzNkaXFONUpDYXptamdxUUljMktoTUEyd3c0a1oxWFlocW9IcEQ3ckxweGc?oc=5",
+      "locations": [],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "90b6cc893583eb73fa38",
+      "title": "Cork town’s €14.8m Town Hall redevelopment project expected to reinvigorate area",
+      "publisher": "Irish Independent",
+      "published": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWW1wT1dZU1lNRTNZcmlkdTF4aHB2c25KbXBhc3pZOTlkbnFuVDNuVTNHTnN2WEFVOElCQVRBaTlORVRkamRRQXJ5V0RMYjRjSnZBWFJ0SU1uZnppNEJxaGp4SjA3REk1QXNDcXp0YmZ2WVlQWGhrM2s0bU9iMElnZmFDeXU2eTFVdy1LeGlGaTRPODlFaVJQb19YZm5ja2xPajF6cEZGQjlJUEd1cXlEUHYtaURTZkM4UkZnZTZoZHJTa0QtRGx6X0RrMWZsVU0?oc=5",
+      "locations": [
+        "Cork"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "594b7e76b65283396777",
+      "title": "Major Lismore water infrastructure project secures planning permission",
+      "publisher": "Irish Independent",
+      "published": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNmxZUTBZMXhlV25wSTJlN0ZBNG9vZW5wbTROd3lCeFhaNHdYNlNlTl9RWjlEVXhFR3NpazVVSFlMUVJXNUU4NTBEVWNvTFhxakhvUDZyX2lwaW5yVXU2V1BnTnFoYUNrdGtOZjg4MzhOWUYxaHVTeDZDalljbjl3RkI0eWw2ZV9rOEs0N3RzTjc4bGM3Ni14Rm5DNm5fdFM5SDBYQWk0VXhQSGtoTWtseHNsN0VLYmF4MW5OdjFUeVBDdGtJcHVCNU5vMA?oc=5",
+      "locations": [
+        "Waterford"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "2d1ee43972e8aa0496c2",
+      "title": "Millionaire art collector renews bid to turn vacant Dalkey gallery into private home",
+      "publisher": "Irish Independent",
+      "published": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTEJrY29xN0tJc0kyaG5QdVZfc0ZjZW00R1FMcmZaUEhSNWZqRmRNUFQzek5tOGliVTY0U3l4N2c4enJ5c1BNcWpvR3g5dUw0Z214cmhmR0NYakk2blJ2ME1sZG1VbEcyWVdRZlc2SmRYN1VXbFVRRGhFNG96THVSZXJlZ2JjUm1vZk9CZnJxZVprRFl3RGdTWHdsN3g1VXo1bVJmT0RpV3N1MmFYZzJmRU9pdUNrdzNFRHVKMHBnN0Z3V0FVc2xIT1hDS2tYTm9xdTROa09n?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "96a7699897cb59108bbb",
+      "title": "Plans lodged for 52 new homes at Mount Avenue in Dundalk",
+      "publisher": "Louth Live",
+      "published": "2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPanhWeVV1UjYtR3hWTlZUcEVzT0tvZlFZMzQyOXNKaW1BandZNmdqQ2RVaExRTHBiOTRFNm00b0g1US1UaUFoN0EtcU9SQVBtNjFhZmRrekExdjBBMVdrdUJ5SnNfeGpsTnFoUFVRSjdVM3BXN0lBTFdXb1Z3WFU4WG9pMHlJTE1UczdWY1R0eXpuelYtTmhRSUZtdFBZU2tkclE?oc=5",
+      "locations": [
+        "Louth"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "2743e18628a4a684381e",
+      "title": "Plans Revealed for Major Redevelopment in Dublin 8",
+      "publisher": "The Liberty",
+      "published": "2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTS1vbFoybU9qZ1h1QkR0aFNtQ2pPNlNsUDRub2Z3Zy1xWmROTHo0d3cxdXEzeGU5aHJ5MWs3Y0ZXeExZT3JKbmVqN3ViSnJOenZTX0haTzVOYnZCQ0YyOVU2OWE3YnZpN0ZyOHlyZjJuQk45TEVXODM0SDdOV3VBRmtkYzU1emlkYVNPNGlrZy1mdw?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "0d41cb85eca8da18cd41",
+      "title": "Planning permission granted at Tipperary Boston Scientific campus in Clonmel",
+      "publisher": "Tipperary Live",
+      "published": "2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcmR3bktlck5jTVBmbXNwVjNNSlNOdGZxY0JKVTFwQVduRjFvY0t5MmRMZ1BGS1VWV1pvTFhfZElqWnIzV2FQUkJRa2IwWTNCUHRRSENDNHFaZXpLSkdSdXlfQnB2U3dLelJEdVJQaGZObk53cXYwMFBDblEyYnVqWTM5QWFPdHJjQVdBZGR3OVpWajBlenRHeXJfM01pZ2ZTZzg2TVM0N0xRVXBiT3luTE04WGszdTh4Q3pyUUZUVmRKQkpM?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "fe74ba06e75e2347b10e",
+      "title": "Bank of Ireland funding to help deliver 75 apartments in Firhouse",
+      "publisher": "Echo.ie",
+      "published": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYXlmTGlTYWk2a1RfTHRXdDUzM0RhdXlqVDRscWk5MEVNajB1YWk0di1nZU03SDh6U1pHWU1JLWVheUFidW1PM2ZfeTdwQzRqMEdRdG01TEM5c1lsNjg1cVI3bzVaYy1SeFEwXzZodmVkaWkxaWtmdkVGVmVtbTVnWGZKb1JwcmRMTzFUY1hDVQ?oc=5",
+      "locations": [],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "f69a75e4daaa1f080c5b",
+      "title": "‘Unfortunately nobody is applying for it’ – Sligo County Council gives stark update on ‘vacant above the shop’ grant",
+      "publisher": "Irish Independent",
+      "published": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSjZfU203a29yU0RWTmZRSG5IdUxxRm52QTNWZ0JuWWhXOFVNNHJvamxMc0pKVjdBY2pkOFFlMEJHLXlNM200bE1raVR3T2NfbTVuYVVMZFlDSlJXLTFSbUExSU8xY2FydmU3NjVfQUFyU1NldHpZWnBFaVR5cjljbENQZjZMeF9TSlNHeS16Wnp0eERJcXBMd3RoMkhOTHRhZjg3eXl4RXQ5VzNvUU43M3dTaVNIMUt1VDZPbHF5RmpaWXY2WnpZbnhXRXVZSXNqWjEyenh4bmh6emZwdWFOVEhhcXZGSTBFRFpfZ19GaWJHTGpfZG11d0tiTQ?oc=5",
+      "locations": [
+        "Sligo"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "d7f0cdd811492c1e4b16",
+      "title": "Irish Rail Adds Late-Night DART and Commuter Runs for Christmas",
+      "publisher": "deeparrival.com",
+      "published": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjFfUjFPdFRiZkg5RXpsZHFkTXJqai11QXpkZkFGcDZ0NGw4clp2NV9wd055UDRoOFdJaldWSWxvODJmVlQzekVGZ0JqOWhqS2V5QWJXdllZYml5R3p2b1FKdkYwdDdsQ0hmbFEzM1RjQmQtOEdiVVlPVE55UjRmeGUxMW1mWWZCUjlaRGtjVzNnQjQ?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "90ac25473b8e2739843a",
+      "title": "Renovation of derelict garage among Tipperary Town projects funded",
+      "publisher": "Tipperary Live",
+      "published": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR2gxZ3RnQWFENXp5MnAyT3hMa2lXVTlxa1BvQnNTcWhTVDJfR1lXOXFCbjFlWXVEdWowOVlEbFlPWGZtR21KOWswT1BOZ1dyeWd6aWpRcW1fTmpuU1VxbnVnXzZqSXg4eFdQeVRkR1RqV3FYekM0Q3RCQl9OamdBS1lzVGZOakJ6WHhnY0RsN3pNRUl1STZIbV9zLWI4T3ozOGNqSC1NRF8zYm40dTBXQmx6aGpIT29wb0FaV0lHZ3JOV0hJVkFic3lDM3FXS0g1OWxlYXVYOFFFajZnQ2JHRjVn?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "87540dbef6b2ad5aa779",
+      "title": "Transport Infrastructure Ireland spends €16.7m on Dartmouth Square homes",
+      "publisher": "The Irish Times",
+      "published": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRUNCM0VDcWtXMzJnc1JUbFgzNjFlWGI2cTlTTEdHYlZLbE12MjE5cE1aeC1pazkyUktqWmRrLWlFMy14UmUwVXAtQUk0ekFZTmstUjMxWGZ2QzkzOFY3STNCQTFvdGp3eTJURlRqbUctTjlURG9MOHNwdXlCOEc3WUZlSUktV2lMS2JRTktQb0ZmNUJJb19LZVljdFYwb3BLcmR1N1U0cEkxeUpWMnc2aDNlVG9UdU1XYlFJdmMzSQ?oc=5",
+      "locations": [],
+      "topics": [
+        "Housing & mixed use",
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "7b261ce6f8ac4f8d5a60",
+      "title": "Derry Girls exhibition's future under review as Tower Museum redevelopment plans face axe",
+      "publisher": "Belfast Telegraph",
+      "published": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYy13RlVDdTRhTHJLeGZoS3RRcE9maTZkelh3QTh3Q1NjNHEwSW83Ri1lLUZpT1lLV0ROdzRhODc4dEp3M1lmeW0wVkxKMUFpV2VKeEpFMF9Xdk5zcnJOY0IyWkhNbXpJWlZLajBrWkxiMl9OcVNJSExvV0RNVmhoU21zdi1iaTVrZ3pPeEFOQUhEMFlEY0VRbTFHeHFVWmpRTVZhWkxWTzRObnBGeldEajkzTWQzby0wc0MwVnRZS1g4NGdLVTZjM3JtRzRtdF9WN1hBZjRmSmQ1LWEzd1E?oc=5",
+      "locations": [
+        "Derry"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "787f30d6080c929cc957",
+      "title": "Mountjoy Square redevelopment",
+      "publisher": "The Irish Times",
+      "published": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYWQwSzM2Ukl1M082Z09ncXpYUFEzVWViYjQzZXBkdVFPU0Q3Y3FnVWVZVGlwbVZzMVJkWmZuZXR0NVBPSHl6WEs3SG5QenZfYVRrWXN0djMxQ3B1YzE4R0JZWlZ2WXI5RHVLcnFoX2Q1bGVoa0N4YThIRWtVMzg1QUYtVE9pbngzTnZYTA?oc=5",
+      "locations": [],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "72eba73fb60f228e932e",
+      "title": "Decision due on Waterford GAA club’s plans for redevelopment of club grounds",
+      "publisher": "Waterford Live",
+      "published": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbHpjZ2tfRUpTSUpQWEFwRm9Ra1JXcUlyclJLVDhWM005bmRqYUxPUkI3WXR3cVN2OVpYdWdCRktpTzlvcDNsQjFsY1VmbTB2UVJfSjAtWHVIamtyeTZ1cnMxVXZ6VndVODB5emZXeUZqUTZFMWtWaTFZclBoQ2twenhMVElIalNybUoxdV9nekhTb1hyMUhfQkpaeExWY1Vmc092aV8zMzltM1JkTkpKWkNxRndMWThsT1ZJV1hYcw?oc=5",
+      "locations": [
+        "Waterford"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "681fdd92b979bb61a5a7",
+      "title": "Decision due from Carlow County Council on proposal for 71 new homes in Chapelstown",
+      "publisher": "Carlow Live",
+      "published": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQlBtWXAwS2NpWUt2ZHRBdmdwcXk3bTc4NFUycHM5NUhNSVBGVXc3SkRVLTdSQTluYWJuZHk1NG5fTHBfSEZLM0NCQUlGaHhCbHhNQW1fRUZLOWJjaHYzYkM3YXVSamJjTl9BWTl4UXFWTnNlMzhZZ2d3OTd1Q0ljY1hUckR0MmNlLXFNYmxLVTIxeHJ3QmlsUFZQdDJ1c1ZXaHl3V3h4cURmc0FKdFM1MkRiT2taUmFBVkRVMnR0OA?oc=5",
+      "locations": [
+        "Carlow"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "4f6eddd6c884a84e351d",
+      "title": "Irish Rail reveal extra Xmas DART & commuter services as party season kicks off",
+      "publisher": "The Irish Sun",
+      "published": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaWE1YjRjUUlxU1pkVEVxTHdBWnNfSXY3el85cS1mS2hSb0hjQWVmUzgxdkV6SDkwOG1FNWdFMVBOclZ1bkptVkxHa2VGUmQxWUw4dWZRdE8yR1gtVE1hRU1aUDJsMXZ5bWh1WFQ5R1dEbGxxdzJ4UkxJbV9mbEQ2VFplUHdac3E1MTdSdk1aaTZRR1RycHV0aQ?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "2b2d478f8d2b45eda855",
+      "title": "Ireland Commercial Property MarketBeat Reports | IE",
+      "publisher": "Cushman & Wakefield",
+      "published": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96T3NoQXgxbWFQenEzSUpwWE5uVmtGc05kbmx0SFZJQl9BbEFKLVcyYlBpdDdNVlFpZFAyblBuTnZaQ3hmMHlyTHRVcFNoU2Z1WmFoYmVEQ2I5WWY1cGpvUXgxUm9ZRktycFZzVTFKTDFPT1B3Q2VONkVtbw?oc=5",
+      "locations": [],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "ff5847d23bcb4740d8d9",
+      "title": "Property investment holds up in the face of global turbulence and uncertainty",
+      "publisher": "The Irish Times",
+      "published": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZmdhdHVBMEFjYWwyM1daTHEteGJMWWFzSjcycTBqQV9peUdHUlI4TmxzM3dYU1E5LUI3OGhEdjBDcENsLVZWakV4eEg0ZU1MUGF6RlFnUzVjVEdHSFM4WEcwbnZmZmtiaGFvQ2pLRGhVRENyV2NJYnVlcEZIZ1BSTVdEYkladkgwemJjVnhYSWlVemU5ZEdvQmZNbVV4Rkl3bjM4TjRONHNkY0FTcjZ5MjhHdk5ObDJWLWExUTNZODJPS2tvYWRDNXZwV3BXZ0ZRWXgtaUZtWW1JWXpuemc?oc=5",
+      "locations": [],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "fd88c2b22563522b444c",
+      "title": "Tipperary pub made famous by ‘Killinaskully’ granted planning permission for storage building",
+      "publisher": "Irish Independent",
+      "published": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcDlBb2F2Y2ZqNXFoMkVYMVNVSE85eW5CczN6YmppV0YyQW1Tc0xaeXA1Sl9rOWVsTXhmYWFJRkhKenNFb2pfRGlMblNYeU9YZGhwNm9rSi1BNnVQVWZmdDV3b1dqcXpLemNmME9ib1BXWFVHYWVYYjBPcmcxTmFqX05CbWlXQ0llbFdGY1lmZG9sTXd6YnZsYm5ra2lTdFVCMnowWkxzZVN6bXNxRnZYU3BFdUhnQ3lfSVEwM2dXODVKV3VqZS1YOURhZm16M3JDcHI5bVFCYk13NUFrdEY3bEtNRmJWQVk?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "edd44acc64e54d0e15ec",
+      "title": "‘Deep sadness’ say Louth campaigners as An Coimisiún Pleanála green light 1,000 home plan near historic castle",
+      "publisher": "Irish Independent",
+      "published": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQk01ZXVVLW1pemdKZ2hURldXYk10UWcxY0dTSnFKT0JqNHEzaFZRNFFFMjJsam5oM2J0bGRqUTd3WEdRWFpVSVpEcVpKczFGTkdqcThEbFEzcmdZdHlKRXVPUXBtMENqS3dMckkzZFZOMUM3ck9GWXhuWkRpSHZuNldOeUQxaVJfSmk3VnRYd09TTEM1VnhqMG9xY2ZRdENiemR6VDB5eDlrMFNDcVJFVDIzQThfVTdSNlRfY29VRmd4REhCSng1Qlk1Yk40VVo3ZHhhWkxQblJpeWh3YjhIYkpSWVVRZHpGd0lhR3poOTB0RjBGUHJB?oc=5",
+      "locations": [
+        "Louth"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "e7ac4b45bedfe6badc17",
+      "title": "New takeaway restaurant set to open on site of derelict building in Waterford city",
+      "publisher": "Waterford Live",
+      "published": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUDkxMVNYMC1KUDZpaTVkYnRSa2xfR0w2QzFSdmdvWXFlU2F3UlAwczFwNDR3dk1ZS2NzUXJabXJ2Y1JXWk5tTkNXUlpKamZRSjlYbFBOQ0dXSy1KYUJ5MFo2N0xIekhaeURwZm9faUt4dmZXY09CUXFkTnkzM3hnRVZRRmUyeUJ0UGZ0THFHR0prZlhGVE0xcGY3YlMzZDN2TVdaSlkxVFVvekdXQ3k5UGVGWHZUNEJ6TmR1dkV0WHVBeUVQeE1CdnVhREtoN2V4dVFjMmVB?oc=5",
+      "locations": [
+        "Waterford"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "e043eee798e6296ce4e7",
+      "title": "LDA to deliver a further 350 new homes at Park West Pointe, Dublin 12",
+      "publisher": "Businessworld.ie",
+      "published": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPckRsOUdmOWRTd3JKWmFiSHY1c3JGcml1eVJLZjZ2U3hJXzVZcWlpQ1I4UWZEYWJ0dktNcXZ4VnhMUlRUaGkwd1k2Z1d5b2JoUkllSWpKdzBQVnVXQkY3UWJnc19rLTRmMXptekx0S09aRmM3Q0dyWlY0UkxoS0FjUVA2M1V1d1FCNHduWGxZUm0yblg1a25heUNuS2dmX0ZFMVdZcFpXVWYtNDhEc0R0OF9KVldpU1dIVGd2VW8zSHNsSUVmYWc?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "be9b5995f78ce1158b99",
+      "title": "Work completed on 29 homes in Athy, Kildare",
+      "publisher": "Kildare Live",
+      "published": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZUFkMEZfMFBWRUtmTlA3eVlIbnBRLW54WUMtUXc0dUFzM3hqOHFUNklZVlZpTEllWVFHcnd2a1VDY0lIQ09hM3FUdGdWUWZ4Sm9MZUZJMzdKNUw1Zjd4WmFZamdEV3BXbFhLUmcyMFpUNlVsZ3EyOHBNbmZ4YUJqN1JfZWNqV0NUQ21mLW13?oc=5",
+      "locations": [
+        "Kildare"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "aa78915080cf86e2cd64",
+      "title": "Construction work kicks off on €173.2m Parnell Square Cultural Quarter project",
+      "publisher": "The Journal",
+      "published": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeW93Y1U4MDFQRWs2YmtDR0ZlZVQ2VVU0VzBZNDdvRzlaU0NCNDlpbTN3UXhOd1BQXy1kcTZCQy1IUmdlejVEMWhWU29WNkJlM1NUWkRSbm5BcUdLX01RaG5ISF9FdlRGcmdQWHRUR2R6Wmx3bHB3VFg1ZkpYZXFYYTJJUGNmcGpSYk42Unp2bU5lVXphOHIzbjAxZW9rRVVtcnpuNkdHTTQ3Wm15OVE?oc=5",
+      "locations": [],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "a6237fa55c9ed1513264",
+      "title": "BTG’s real estate advisory business steps into Ireland with double acquisition",
+      "publisher": "Property Week",
+      "published": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWVlXV1BBM0REUFlVRlNPdmRlQ2FlSEJXVGlkV2ZRd0FvejRxOGJlU1NJOEhZV0ZfYzk0ekphRVhnbUtjSEhXb2FhSHdFUjltZElONFpYNDBVQXg1V0dGLU13bllNMmJLUnZ2Y2VLZlZyYklidEtfSU1BckFBcWNsaDhkX3NFaWstRnZSclVNa25oc1FJYmwyQTdpT1M3czBiV1dSR0FTUVhGSDdncVlGRg?oc=5",
+      "locations": [],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "96bbd9ea7494b8e6eea4",
+      "title": "Over 3,200 apply for new Horgan's Quay apartments in Cork",
+      "publisher": "Irish Examiner",
+      "published": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kN1FWNVFuZnV4UTI3bWgwc1ZPSmloTnNKWXdqT3Vja0k3a2tIc21tQ3pHOEJXdm1WdFBXTU5pSVh0N3RxU3Q0aDRVNlExV1VpaUxkb3BzQUxtUldyTU81bXVRemFUS1d5N0VJY1RmdjdBQjhFOE40?oc=5",
+      "locations": [
+        "Cork"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "559c02827025ac350146",
+      "title": "Evening briefing: Social housing development plans set to be quashed, police issue appeal over Ballybogey crash deaths, and Tyrone GAA to honour Eighties heroes",
+      "publisher": "The Irish News",
+      "published": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxONmVyZGc2UDlNdllqTU9IbktyMGIwMC1ISkt3bzQtVTQ3VFYzV25IU0RMWVQ4SFBBVTJSalQ3T0NxMDdHS2x0SEswQWpFcFhibmNxcm9XLUJEaDdTYWwwbkZNSTlUN3RCQW9vaS02RXV0bTZZN0JlVGFJYWk0TXJadVJidDY2Vmk2QUZsU1laVTBOU2gxR3k4eGdBMkQtRHdZSGFTNHBhS1dBUW9nWTczUlVrdzlGWVdvS25BQU5FOC1KSUhjalNvSnE0RDFINjhtdWNYQjdmaF93Z1pTRzJhMHR2RE5zbHVnbmNObC1oeXMtSm9MYXBZWmFsWGpZM1lYSlFUeUlUc0F5eEpZbGJLdjFLRHc1YVZPWlJ1dkVvd3hsZndydGVHdTdEblBVWXcyZ0hiYUtDWFhaajkzWFNJbHRncFg?oc=5",
+      "locations": [
+        "Tyrone"
+      ],
+      "topics": [
+        "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "545d230001aa7fc192ab",
+      "title": "Why was Kerry solicitor Michael Stack suspended? His companies bought clients' Tralee apartments",
+      "publisher": "Nacionale",
+      "published": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ2xuQ01sb0VaQlpkaHhPQkVJTHg1MDlyX2RuUTV1Qll0R1ZUMG5TQllndGFXRDU1ZEpJbUVtcVN4S09YaVdMa2JpaDZSeUs5Tl9KUk9iNllMMkEtZWZxYl9BTXJwU0hfS090SzNycWdXb3A2MnZ1STEwRnl5Nk5WcTRrcVBCMG5ERnE4Z1ItQlJpVXUwLVpaaVRjcjZOel9TVkQ4UkJmSEFOS3FuTFd5dDR4MW9xV1lJSzhYX2ItZVBldw?oc=5",
+      "locations": [
+        "Kerry"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "42167f3667b1fb863d89",
+      "title": "Luas brings €240m in economic value each year - report",
+      "publisher": "RTE.ie",
+      "published": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iQU9zZUNqem9qaTdncUFPd0dYS1F1S3lPSW8zZWs2VU16NUhSWURHZTFLVFBtWE5RMmdybXR0TDdCQXdXNnBlSFkzT09DZjRfSFFoNnJURHZ5MFZ1V19HZHk2T1hiSFpFVk5qMVh2a0xLenlvZWJv?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "33986b2909a019b5f40d",
+      "title": "Rates abatement to be limited to two years for Tipperary vacant commercial premises",
+      "publisher": "Tipperary Live",
+      "published": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObDdnT0g4TFVWX21raEpOeXN0cWptTUVCSDBma3JrM1ZJOGZDb2xFYTJEQ1oxWkgwSURYVEJkMHFtajhQeG5VWFJ0UVFNSXl0NUcwTHVhSFN2UXFVTFgyaVN6Ql9mcDdyVnVMMHkwRFZfV3dTYkFHaEdHeDNPZFZ4VElfYkFMTmZ6bkcyTDJnR2FTeFlHb2R6aWhmVjdtZnRjYUp3TGVEMVpmSjM1dE1SUmVQY0E5eWViSUZ2WHRmdUY0T3M?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "1da3661683ee0e02b429",
+      "title": "Growth in demand for student housing pushes Dublin rents up 3.9pc",
+      "publisher": "Irish Independent",
+      "published": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdlJUM1B6T1BJQ29fdFotQlpqTGdjeGZoR2JZTUhZVjNITnlGTEZEcVBHRUllR2FvZFVFWGgwek5FYU5jbG10c3VsWEx1Tlh2M1VDUi1GOEk5bnVGQzhsUkRpMVRkcE5QTmEtVE54OF9RaHROWUt6dWtHS3c2ZkxNUzh5VlYtRmtHUGxvbkwzaFc2QjlRaXlqWWxYY0ctSXB4RE9lSmhKTlBEaWNCWHRESXA4M09kajV5YjdUUUZxbWJBLWpKZkVuY3N1OEdBY0hNajRoRg?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "0f5a7cc42223909a2835",
+      "title": "Next phase due to start for regeneration of Limerick's Medieval Quarter",
+      "publisher": "Irish Examiner",
+      "published": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLZ1JYRS0tZ0dJc245LTRsNFZDc2hfb3ZsZFNlRmxObzlIUUZFd0ktLUN3bVpLOVJaY0dxYWV6WUlrSDhVRzNOaXRWZUxNcjRkR1BMVE9VcVRsQTVHUW56bmNldUV1X184c2tuMXJn?oc=5",
+      "locations": [
+        "Limerick"
+      ],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "079c1f421bcce1025b02",
+      "title": "Cork’s docklands focus of new large-scale development plan for almost 450 apartments",
+      "publisher": "Irish Independent",
+      "published": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRDRwWFptbkxhVi1NYnlnVElScTNjR2l5WkV4UlM1d2JTYVY0WWdEUkQyWkZxMHVwWUd6cHN6cXlucVA1UXZlSFZvNzFQeWo4VHVNZnYzQ0pCcDBmME9jNC1jbUdoVGlWNlVSYTF0ZTNzNktQWGRMSm9qU1NsZVZBVFpzbjBRc1RWeWg5T3BHeHllaHQ1X0hBTlVfNDRzZHg5ODFNVURTdEtzNFRRc2RUenhJZVl1MVVTcy1FNnR0M0ZqT3hSWVVIVW1FczlyNGFjVGo5U2Fn?oc=5",
+      "locations": [
+        "Cork"
+      ],
+      "topics": [
+        "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "e4236d01b0f4415804a6",
+      "title": "Kerry solicitor suspended after 'appalling conflict of interest' in apartments purchase",
+      "publisher": "Irish Examiner",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fNUVaUExQWlkxSlN3ZkViaGgtYUNmTTh6S3dGUnNlMnl4a1dLajBmZnRWaTV6a1NXODc0Q0pfUXJrQm9TZTNGU2ZuLV9jVFdtZU11eDZGQzYtN09sQWxXUTFuX0Q4WUttaEtXNkgyWVNnNmRUQWc?oc=5",
+      "locations": [
+        "Kerry"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "e3ea441d5148294df95f",
+      "title": "Major boost to Dublin housing supply as 350 new homes planned for Park West Pointe",
+      "publisher": "Irish Mirror",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaemt0eExsZTVUZ19PV3liRENNdVYtYm8xTFFhSm5BbU9WLW81UUxCRVdPTWxOckxJbHNMQ3NrODBBWnUxdWhubVM0SkdTZDZGcE52VUFsTmZhY0RrMlh3bzZCcDRVclR6NlFyX2hLSGJ4OUZCZ05VcEU4QlN1U0E?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "debbcf0fec315505f8d6",
+      "title": "Darts legend Bobby George auctions amputated toe preserved in vodka for charity",
+      "publisher": "The Irish Times",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTEFoQ29qbG9uclIwUVhxcTBhbUJFX3lUNzl2X0xsWWNVN2Z1MzZpdFB0MUE0YjdTZmpiQUw5SmdvRXNYbnM1T0RPYll6RTcyeTZIUENwa1pndnl3Q3pTQTE3UUlJTmE1M25LNWNsQ2lVc01NMUtLTmRfX2VQX01RZGFqVHJKT1diLUlxSDF3VXB3OGZGNm9ZajdaZGliT09TV3ZIdGRkNFZ5MkFaTHFkVEJ3dEdyVGZwLURVektCckJ2UQ?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "c2c4501eec44ac4204f6",
+      "title": "Retail parks remain an investment of choice for international capital",
+      "publisher": "The Irish Times",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb1g0OXBrWUI3djdKMmhIOG13S0ZGRlJuR1FGcHJianIzTTQycDREWHBBczVvV3RGQVJhZ204ZUJXOEo2M1h0NnJsSkRIRTJ2MFhFMXhKeEF4R0JYUFNwOTgwNGhPWUFpWWgyOC1yTS1qTC03VG9MR3V1UVRDcTd0Ql83MXJiN3ktcldoa3dNRHZQMUtEWERxM0VDdzF4bnQ1UkUyb3lyYmZkZ1NpQmtjOEctUVU5bUYySjFqdlJwSlZBUGR4em9nRTY2bmpscEc0QzNv?oc=5",
+      "locations": [],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "ada49861ac216f722bf1",
+      "title": "Planning permission granted for refurbishment of landmark building",
+      "publisher": "roscommonherald.ie",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS2ktMFpEWUJBMmhOVld4bEFVS0RQUkJRa1BmaWpXdTYwbFQ1emlYbjA2dmQtWVVXLTZTNVRsQkhtX2pXQV9ZaUdmM1pGS2Y4LXVMOWFrOHBsenROelVvZ0pYWUN3VDNONnl6ZDA5SEZmOHJ5NWJ6S3AyRndPVWNlUnRxZkpjQlJPTFM2ZGxyNS10Ty1nQlBYblNJU0pkWEhBNW5KMFlfVVJQRi1YNG0zd0VZaGRVZG9FazJNc2l3?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse",
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "9de3cb861e8ce39b0024",
+      "title": "The top 10 commercial property deals of 2026",
+      "publisher": "The Irish Times",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbDRmdTZCWmlIVDByaVF1RnJSZ0ZfTXJUa0hnQ3dKY0hYaVpGVndlcC0zTXRha09mejdNZUozaDNvSUhrd29NWnVqeW85YS1jNEYzZ2t0U1Y2MXJkYjlsVkRLZ1VjVktlZ0dZQTU2dndUQ0hWaHZISlBSSWF3RXAwZkhmZ1oya3ZZeFpxdGRWczBnSVlmSjF5eEloMFlDaUlHeWxMOTFCdE5PMVBCaFFZaDAwYXZvbjZOa0IyWUlDc2F1VHAtRldrdGVMRFpHMlda?oc=5",
+      "locations": [],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "969da39a291b8c378bf3",
+      "title": "Real estate performs robustly in face of global energy shock and rising interest rates",
+      "publisher": "The Irish Times",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQ3JvTUFlS2x5Zmk3akpqRkstSEJWWk9RTDhDX1ZTR19VQkxrY1E0X2xabk9OX3RZQWQ3QlE3dnpQMWd0T25uYkpuaHUzUDZRSVpORDdfVnRhRGQxaVg1bUZWcEFfMTlXWjAyTUxhelROaUtHQ2RzOVVnSHNVYnpsOTJ3OUU3UHpIcWZCMVlVQzVGOEZjSVhCTzZmbF9jRzFJaXBRdU5RcWE3YXUwM3lCWElLSFBFeDJrcDV4cGRpYXk4UmZPMzFhOFZXUkZkbkNLNmh6SGRiaFlGZWgyU1V0T3lKWjNPTWJCa0E?oc=5",
+      "locations": [],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "807fb1d671ca16c7b33a",
+      "title": "120 homes approved for Kerry town, including 68 apartments",
+      "publisher": "Irish Independent",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTTFJak1OOUFfZEJOb29CUkxXcW43S0xwTEVHT2l0Sy1UTDByUnEyLUxoZjdTNVA1dVE3RlV3OWEtMWRDakJhWmRBRWJrUjZVaUdTcmE4T0xGQldwN2ZvanlsS19XVnI3RXpUVlBpbWRHZ2Q4RFdIVEUwOS13c3h6ZjNiV3lmSGJrMUtrUnpfaFg2ejNUSzBQbTVJQVo4djlaU09rcThWWHNiTjZucS1RZ1h6aW8?oc=5",
+      "locations": [
+        "Kerry"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "7cbbdd9e409377a54671",
+      "title": "Irish Rail announces new Christmas late night DART and commuter services",
+      "publisher": "Extra.ie",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOWMwYmZpcFp4WVlJUEZQSmpETm1vX25tWnpaMGJEUU96VU5KR3pTVTJnNm5aanQxazBETk5JVDhPd2tMNXRvMHZqQmN1c0VWdUF5QmZKRTExblpXcTVmbUYzUEtGMFhxa252bzZoektTcmR3LW9NdDVsTGhnSWVUSA?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "54928bc961da17cb70b1",
+      "title": "Deconstructing the commercial property market",
+      "publisher": "The Irish Times",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONXQ5QktGcEI1eVJrOXg4Rnk0ZnQwbkpEcDRNam41VGxzY2FqVXJvM3lNdGk4UkVUbjJiNXVSQVNQZlFrQUxNYXFqVmR2d1lIWmFPTEVBY0E4ZUFYeUk3Ny05aFBVYXQ2UVVjaXZobnVFVS10VWw0WUxLVFRuRktJUWw2OHhZcU5qbTh1OWxlU25nZGNxVFhtY2VXRUhjNmJtZ1E?oc=5",
+      "locations": [],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "493775dc9d6cc72f10b5",
+      "title": "£7m Enniskillen Library redevelopment gets under way",
+      "publisher": "The Impartial Reporter",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZWdxLXlPa3pSZG00cXR4Um1JbC1sWS1hWVpzTEJQUHpLN1llR2pLM3hWemlTOGpXVEhkaXdPQkpXNjJhQWltaXNpNWEyT0F1Y05MSjVxUGhEa0NLTTZxTEdBVmU3MC1OTkRSUUNpSlBpWGFWUS1nUEVSb3p6djlKSVdYUmp5cDk4YkNTSG11Mml3d19NdmJLNzBB?oc=5",
+      "locations": [
+        "Fermanagh"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "473e5a9b276f578bef99",
+      "title": "Irish Rail confirms return of late night Christmas DART and Commuter trains",
+      "publisher": "Irish Mirror",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdkUtdmlQWDhUMUwwOVBST1JIbjJIaVdrNVV0Ynd2aEJvMUVZM2hGeDhSaTlWR0lta2ZsZkx5WjRFSWR5ckFGNnZaYkpzckJzT1NYLUhnWEpOaGdWeThmMXNvNHpKMEpxblhUUUNCeHpZWVhORDl6VlFtZ1lQLUlwOGRPYVRXY2o1cElsSm8wenVJN2VsNkswVnEzX1BVd9IBowFBVV95cUxNRF9ISnlUckFabjM3OUV0U2FkZHFBdUd3RTh1bVdmWVlObmM2SzlkdTRFclJsM2l0anNoS25sN1BmZVA2WmtZM1JxcWc4SmNsRTZRNFowSXI0ZVhIV21oeXp0eEdQbjJXVHRqUzVHNU1EenpTbGQ4YjFTbno3eG5MU3Jma2trRl9yNlQ1ZkNuaUNva2U3bEJlVXhkZnpwTDJzSXdR?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "4025bd59323e00149d98",
+      "title": "Commercial property business enters Irish market with double acquisition",
+      "publisher": "TheBusinessDesk.com",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU09Zcjh3VFJLX2J5YS15anBFVXBfNVloeHFwR2VmNFNZcnRwYjVhVHBlMVFtUXdKc2M4WWl1MkdGVWtHYjBGT0xMelh1T0ZFSHVpNWl6NEJRQkZJWjFDekZMN0gtazYwb1p6aXplZEhENVpBNFdScEFTcVJLdFhNRTY1a2hzeFRQVm1jZVZZNVZBSWFHVlVMTXktUWd0YnJCbFNZNTRJZHh2cnJVZ2lQRDJ2SVBVT0puSGY4ZUw3ekZoR2tHTkE?oc=5",
+      "locations": [],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "3b66334eb2dc518c5923",
+      "title": "Japanese knotweed at derelict site in Wexford beginning to spread into neighbouring properties",
+      "publisher": "Irish Independent",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNGppOWxFakVla01OTzhudXNmMkxlcWpnSGhPRDVvX21SRFd6ZTEtNUIxdGpoYW16ZDBZZ2NlRzFXbXRSVzh2dHZFU2Zia1FydFBsVmFSNWhNeVhaVFFoOXBCQXFkTDU4aGM0M3hmS0M3SDByVHFaLUZoblI2dnVfS2FwekpZakNVNWdVVmtWaWNXUWJqSDdiOC1SLUNqbFkycE1QNFlUUWxYTFFXa19aVWxvRTJMbzFwMnBKY2FIc3ZsRnpQVFhSdGRhcklsREZZRmV4MXhlQWdXNS1EbkszUHR6Q3R0THZQ?oc=5",
+      "locations": [
+        "Wexford"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "2f5d6ac7c4f8b20516d9",
+      "title": "Plans approved to turn derelict Galway city building into shop and apartment block",
+      "publisher": "Irish Independent",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSDY3TTBBeV9GYmJkQ0xnODctVjRqLW4tNHE5cTlBTlhfR2Y0d0ZNbkpNYnZuaGJSZThLLVl0cmJiU3N1RzJqX2h3N3BRWVdsQTllMWJWTUNmS1pIVEdZM2gzbFh4QU9ZdUxreW5BWDZuaFhiMlBZWmswdjkzR1UxYXpSRlBEUDJ4TjNpRTB2c2UwNkdHcUlrck9PajY3dGhQYnlHVXBuM2hxc2h3UDViX1VxdVA3VmxZbC1KNWI2WENwdFhlLUwtcWF4WkhEVm5fMVByWHZ4RQ?oc=5",
+      "locations": [
+        "Galway"
+      ],
+      "topics": [
+        "Dereliction & reuse",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "25ca3bcd0d7d582f84cc",
+      "title": "Kerry solicitor suspended over ‘appalling’ conflict of interest in apartments purchase",
+      "publisher": "The Irish Times",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQU1ZZX3dKUjNLZ2JpaVNYSkNBSVZ4Q0FTVF8zb0IxeG9sWnRwTDFtODJXLVVmaWlWcHc2NWUzRkk2OEoycV9QTHFlc1FtSGI3OGF3eU5LQUlobXVHLUd0Vm4xcEFpcXNzZUQ0ME5BRlFtV0VMaWpSMVhvdFYtQUVIRk14MHN1elFvYnpsaGpHdE1ZSDhsYllZaVlLOVBEaVpMOHBZVVI3SjRUcThNT25fbzRtNTZlMTg5X3JLRTIyR0JJOThaUmdzU0JCLVZtVnVV?oc=5",
+      "locations": [
+        "Kerry"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "228f4576c6d8e44ef956",
+      "title": "Solicitor suspended after using companies to buy clients’ apartments while negotiating with their bank",
+      "publisher": "Irish Independent",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeUthZzVlZnBhWXJqTFE2b0xOdWowdzRHLVU2bmU3VTFxWHZCU3ZsRkVsTGhpMzQzVExNWUI2cnM4SkZhT1J6SndjX0dsSHUwcEIyTFR2RUFTbjB6WjM1QVRuVHBla2lqSFVWNEswSGNELTE3cmlNa0pRTG0yZ05nTmZmSUJmQTZ1N0lXUDUtN2hieUE1ZkpNeWpLTkVWdEFpV3NhSHVSVS1JN3RKRG5IX1JzRVU3YTdkNXg5VlBOSzg2UGFQV3ExY0NwakxlUWQxNlJBcHlsU01fS3RKYVlRWWVSRzUtQXl4YTdBQ2lITmthajI2ZVE?oc=5",
+      "locations": [],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "1f69ac5ce438a9b01b2f",
+      "title": "Well-known Tipperary hotel relisted for sale following major planning permission",
+      "publisher": "Tipperary Live",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX3B6Z3luN1ZRUnl6ZVFWWGFiZXM4OUhMNlpmYnk5cFJyN2RybnNobjBWdFRMNF83OG1LRDdtZWl1ZGpqX1BUOGdLNVJkZDYwR3ZWODZPNzByLW9TTjl0ZlN2eEwwMHVlV1lGX012ZmZGQ2pQSEVMRTVwc21ha0lxS1NrUGVkOGJiNzRwYVk3SnpiZ0w4a3FTb3pEVHNxNGp5R1pDa1V3MTNBMk5vMlRFVXhvYm1JbkFIU2QxSUo4bHBVMmlhODJLUnd3?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "1ebe6b186bb4efd6d25b",
+      "title": "Wicklow garda station without female toilets faces fresh delay to vital redevelopment",
+      "publisher": "Irish Independent",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUDJYM054NDR2TFlzWFdNbUN4NFBPaUJVWGRSLTIyQmpVVjBYVlozWGFYNmZhcWxvVlBSaDlXY0NPVEMwT2pNZUdTa2dNR1hvbTZlVXE0QWkydXZyRl80YTJhQVRYaTlSRExPTndDbTZUNGtQaU1tMDBCcG85WGl4M245NUJsMTBpQ3plblNiOElRTmY0aTFoS1B1dGF6V2p0d29hcExMWVdMQVFvYjVBZ3Myb3Z4MU54Mi1RcllfOC11UGxfOFE5OGloSDRTaTNPQWZUcmFYeWNnVHVz?oc=5",
+      "locations": [
+        "Wicklow"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "14165a644e53efe27123",
+      "title": "Neil Bannon’s real estate businesses acquired by UK group in up to €18m deal",
+      "publisher": "The Irish Times",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdFRBVGpvQ25Pb3JBdHR5bHRhbHMyamEzVG15blYxanhGamNsRGl4YlBPOU93XzBJc09oeTlxTmQtdHBXQnB1N1J3S2xJUFZCU1FEZmR2ME1NMHZTUUZlOWR3Um1ZblU3SXNqR3ZkeXAyUzFteEM1VGtfZ1hiU1VhSWx3aTBldHdNa2NzX1hDUkJwT1RpVWpUTXRpSld0ZmMySzlLcnM5dHY2Um14TGtIUjc4bkpKMXZTVFpxTzV2R2lPcE1tODlJRm52MmhKQkFiRWc?oc=5",
+      "locations": [],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "103365a1fe3e2975e879",
+      "title": "Plans lodged for 52 new homes at Mount Avenue in Dundalk",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcWZzZndONElORTVMWWc4dlpEdnpYcWZDMzNTQUhIMURUaDBOeXIySjNGVl9GMFNOT1ZKSG4yQ2w2QUxOYkRzM0lYdlkzVVpCYkpTbllJc2N2cjFjUlNJQWN3ckl5MzBVV0JIQ3V2Yjh6ZEFMaXE2eUVBdlNWZ2hnRFR6UncyUEV5ZVZqN0xzLVhJdEY5c1RGRHB2VGh5ZENORkYtR0FsR1pHX0FU?oc=5",
+      "locations": [
+        "Louth"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
     }
   ]
 }
