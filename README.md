@@ -4,7 +4,11 @@
 
 **Live dashboard:** [https://urban-intelligence-ai-platform-sa.streamlit.app/](https://urban-intelligence-ai-platform-sa.streamlit.app/)
 
-A simple, photo-led urban regeneration and architecture explorer for Irish cities. V2.0 replaces the earlier complex planning dashboard with curated, documented case studies, real photographs and straightforward ideas. No API keys, paid data, live scraping or GIS calculations are required.
+A simple, photo-led urban regeneration and architecture explorer for Irish cities. V2.0 replaces the earlier complex planning dashboard with curated, documented case studies, real photographs and straightforward ideas. No API keys, paid data or GIS calculations are required.
+
+## Urban News & Opportunities (V2.1)
+
+A daily Ireland-wide news index with searchable town/street/building text, all 32 county filters, topic and date filters. GitHub Actions checks public Google News RSS searches and Irish Examiner feeds at approximately 08:15 UTC every day. It retains a rolling 90-day index, including manually reviewed starter stories, and preserves previous results when a feed fails. Streamlit reads the saved JSON rather than querying live sites on page load. Headline-only entries are labelled as unreviewed research leads; suggestions are transparent topic-based ideas, not full-article analysis or a planning assessment. No paywall bypass or news photographs are copied. Feed coverage, county detection and scheduling are best-effort, not a complete planning register. Run the **Refresh urban news** workflow manually to update on demand.
 
 ## Explore five case studies
 
@@ -22,7 +26,7 @@ Each case includes attributed Wikimedia Commons photos, selected public building
 
 ## Evidence and photographs
 
-Facts are curated as of 15 December 2026 and linked to original reporting or official sources. A report of vacancy or planning permission is not a current occupancy or construction finding. The app does not reproduce news photographs or articles. Commons images are credited and dated; older views are clearly identified. The optional GitHub photo workflow downloads and resizes Commons originals to local files for more reliable display, retaining their attribution. If a local file is unavailable, the original Commons URL is used instead. The last-five-years search is an external discovery link, not automatic scraping or an automatic fact-verification service.
+Facts are curated as of 15 December 2026 and linked to original reporting or official sources. A report of vacancy or planning permission is not a current occupancy or construction finding. The app does not reproduce news photographs or articles. Commons images are credited and dated; older views are clearly identified. The optional GitHub photo workflow downloads and resizes Commons originals to local files for more reliable display, retaining their attribution. If a local file is unavailable, the original Commons URL is used instead. The five-year case-study search is an external discovery link. The separate daily news index is an automated feed discovery service, not automatic fact verification.
 
 ## Run locally
 

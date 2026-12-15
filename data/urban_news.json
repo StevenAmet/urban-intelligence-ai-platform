@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "last_attempt": null,
+  "last_success": null,
+  "sources": [],
+  "items": [
+    {
+      "title": "Planning approval for Cleeves Riverside Quarter's second phase",
+      "publisher": "Limerick City and County Council",
+      "published": "2026-12-10",
+      "url": "https://www.limerick.ie/council/newsroom/news/planning-approval-secured-for-major-new-riverside-neighbourhood-at-cleeves",
+      "locations": [
+        "Limerick"
+      ],
+      "topics": [
+        "Planning & development",
+        "Property & regeneration",
+        "Housing & mixed use"
+      ],
+      "summary": "The council welcomed the appeal body's permission for phase two of the former industrial site. It also reported ongoing conservation works at the Flaxmill.",
+      "idea": "Build on the industrial heritage: retain distinctive structures, connect the neighbourhood to the river and combine housing with everyday services and public space. Check the permitted plans before suggesting changes.",
+      "checks": "Read the approved drawings and conditions; verify flood resilience, heritage works and delivery phasing.",
+      "id": "reviewed-0",
+      "kind": "Reviewed source"
+    },
+    {
+      "title": "Proposed grants for converting vacant Dublin city-centre buildings",
+      "publisher": "The Irish Times",
+      "published": "2026-12-10",
+      "url": "https://www.irishtimes.com/ireland/dublin/2026/12/10/developers-to-get-grants-covering-25-of-cost-of-converting-vacant-buildings-in-dublin/",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Dereliction & reuse",
+        "Housing & mixed use"
+      ],
+      "summary": "Reporting describes proposed grant support of up to a quarter of conversion costs in a specified city-centre regeneration area; confirm scheme details and implementation.",
+      "idea": "Investigate groups of underused upper floors around major shopping streets for coordinated conversion to housing, with active retail retained below.",
+      "checks": "Check grant availability and terms, ownership, building condition, access and financial viability.",
+      "id": "reviewed-1",
+      "kind": "Reviewed source"
+    },
+    {
+      "title": "Real Cost of Renovation report examines 12 vacant and derelict buildings",
+      "publisher": "Society of Chartered Surveyors Ireland",
+      "published": "2026-12-09",
+      "url": "https://scsi.ie/press-release-real-cost-of-renovation-report/",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse",
+        "Housing & mixed use"
+      ],
+      "summary": "SCSI reports that none of its twelve detailed multi-unit restoration cases was viable for sale without grant support.",
+      "idea": "Prioritise clusters of repairable buildings and assess grant-supported reuse against replacement before selecting a project.",
+      "checks": "Review the case-study cost assumptions and local building surveys. Do not extrapolate the results to every building.",
+      "id": "reviewed-2",
+      "kind": "Reviewed source"
+    }
+  ]
+}

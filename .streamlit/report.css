@@ -16,3 +16,5 @@
 .stApp [data-testid="stImage"] img{border-radius:8px;max-height:430px;object-fit:contain;background:#10151e}
 .stApp [data-testid="stExpander"]{border-color:#344252}
 @media(max-width:640px){.stApp .block-container,.stApp [data-testid="stMainBlockContainer"]{padding-left:1rem;padding-right:1rem}.stApp h1{font-size:24px!important}}
+
+.stApp .st-key-open_news button{background:#2864a4!important;border:1px solid #78b4eb!important;color:white!important;min-height:2.8rem}.stApp .st-key-open_news button p{color:white!important;font-weight:700}

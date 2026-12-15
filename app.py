@@ -1,6 +1,7 @@
 """Simple, photo-led Irish urban research explorer. No live API required."""
 from pathlib import Path
 import streamlit as st
+from news_page import render as render_news
 from visual_cases import CASES,PHOTOS,REVIEWED,file_page,image_url,map_link,news_search
 
 ROOT=Path(__file__).resolve().parent
@@ -10,6 +11,7 @@ st.title('Urban Intelligence | City Explorer')
 st.caption('Dublin · Cork · Limerick  |  Explore existing buildings, documented planning stories and ideas for better cities.  |  Steven Amet')
 def load(key):
     st.session_state['selected_case']=key
+    st.session_state['page']='case'
     st.session_state['guide']=False
 def toggle_guide():
     st.session_state['guide']=not st.session_state.get('guide',False)
@@ -19,11 +21,18 @@ if st.session_state.get('guide'):
     st.markdown((ROOT/'docs'/'HOW_TO_USE.md').read_text(encoding='utf-8'))
     st.button('Return to City Explorer',on_click=toggle_guide,type='primary',use_container_width=True)
     st.stop()
+def open_news():
+    st.session_state['page']='news'
+    st.session_state['guide']=False
+st.button('Urban News & Opportunities — all Ireland',key='open_news',on_click=open_news,type='primary',use_container_width=True,help='Daily news discovery with county, topic and town filters.')
 st.markdown('### Choose a location')
 with st.container(key='example_buttons'):
     for row in (['oconnell','cityarts','transport'],['cork','limerick']):
         for col,key in zip(st.columns(len(row)),row):
             col.button(CASES[key]['short'],key='case_'+key,on_click=load,args=(key,),type='primary',use_container_width=True)
+if st.session_state.get('page')=='news':
+    render_news(ROOT)
+    st.stop()
 case=CASES[st.session_state.selected_case]
 st.divider()
 st.header(case['name'])
@@ -75,4 +84,4 @@ for a in sorted(case['news'],key=lambda x:x['date'],reverse=True):
     st.caption(a['publisher'])
     st.write(a['summary'])
 st.link_button('Search the last five years of news',news_search(case['query']),use_container_width=True,help='Opens a live news search on the web. Results are not automatically treated as verified facts.')
-st.caption('News articles are linked, not copied. The explorer uses curated evidence, not automated web scraping or a generative AI model.')
+st.caption('News articles are linked, not copied. This case study uses curated evidence. Use Urban News & Opportunities for the daily public-feed index.')

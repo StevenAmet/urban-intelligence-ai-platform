@@ -11,5 +11,5 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt pytest
-      - run: python -m compileall -q app.py visual_cases.py prepare_photos.py
+      - run: python -m compileall -q app.py visual_cases.py prepare_photos.py urban_news.py news_page.py refresh_news.py
       - run: python -m pytest -q

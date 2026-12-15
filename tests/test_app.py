@@ -32,3 +32,13 @@ def test_case_data_and_attribution():
             assert date.fromisoformat(a['date'])>=date(2021,12,15)
             assert a['url'].startswith('https://')
     assert 'after%3A2021-12-15' in news_search('Dublin',date(2026,12,15))
+
+def test_news_navigation():
+    a=AppTest.from_file(str(APP)).run()
+    a.button(key='open_news').click().run()
+    assert not a.exception,[e.message for e in a.exception]
+    assert any(h.value=='Urban News & Opportunities' for h in a.header)
+    assert any(s.label=='Location' and 'Kerry' in s.options for s in a.selectbox)
+    a.button(key='case_oconnell').click().run()
+    assert not a.exception
+    assert any(h.value==CASES['oconnell']['name'] for h in a.header)
