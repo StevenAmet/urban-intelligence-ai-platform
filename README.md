@@ -6,7 +6,9 @@ Independent urban intelligence and decision-support research for Dublin, Cork an
 
 ## Live dashboard
 
-Suggested Streamlit subdomain: `urban-intelligence-ai-platform-sa` (deployment not yet verified). Deploy main / app.py / Python 3.12; no secrets required.
+**Live dashboard:** [https://urban-intelligence-ai-platform-sa.streamlit.app/](https://urban-intelligence-ai-platform-sa.streamlit.app/)
+
+Deploy main / app.py / Python 3.12; no secrets required.
 
 ## How to use me
 
