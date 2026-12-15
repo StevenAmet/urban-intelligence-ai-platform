@@ -11,7 +11,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt pytest
-      - run: python -m compileall -q app.py cases.py research.py sources.py engine.py explanations.py opportunities.py generate_examples.py
+      - run: python -m compileall -q app.py cases.py research.py sources.py engine.py explanations.py opportunities.py inventory.py generate_examples.py
       - run: python -m pytest -q
       - run: python generate_examples.py
       - uses: actions/upload-artifact@v7.0.2

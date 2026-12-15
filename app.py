@@ -13,37 +13,45 @@ from engine import distance_m,street,compare_massing,transport,catchment,indicat
 from sources import planning,derelict,osm_context,academic
 from explanations import HELP,explain
 from opportunities import scan
+from inventory import inventory, STREETS, mix, residential_count, business_count
 
 st.set_page_config(page_title='Urban Intelligence & City Development',layout='wide')
 ROOT=Path(__file__).resolve().parent
 st.markdown('<style>'+ (ROOT/'.streamlit'/'report.css').read_text(encoding='utf-8')+'</style>',unsafe_allow_html=True)
-st.markdown('''<style>.hero{border:1px solid #263549;border-left:4px solid #4bd8ca;background:#10151e;border-radius:8px}.kicker{color:#4bd8ca;letter-spacing:2px}.stApp [data-testid="stMetric"]{background:#101923;border:1px solid #263549}</style><div class="hero"><div class="kicker">URBAN INTELLIGENCE / CITY DEVELOPMENT / V1.0</div><h1>Urban Intelligence &amp; City Development</h1><p>Spatial research · Planning pipeline · Street design · Infrastructure · Steven Amet</p></div>''',unsafe_allow_html=True)
-st.caption('Evidence-led concept research • Ireland • no paid APIs • rule-based agent with traceable sources • not a statutory planning or engineering assessment')
-st.caption('Hover over ? beside metrics and inputs, or table headings, for definitions and assumptions. On touchscreens tap the help icon.')
+st.markdown('''<style>.hero{border:1px solid #263549;border-left:4px solid #4bd8ca;background:#10151e;border-radius:8px}.kicker{color:#4bd8ca;letter-spacing:2px}.stApp [data-testid="stMetric"]{background:#101923;border:1px solid #263549}</style><div class="hero"><div class="kicker">URBAN INTELLIGENCE / CITY DEVELOPMENT / V1.1</div><h1>Urban Intelligence &amp; City Development</h1><p>Spatial research · Planning pipeline · Street design · Infrastructure · Steven Amet</p></div>''',unsafe_allow_html=True)
+st.caption('Explore real mapped businesses, buildings and planning activity. Compare ideas for better streets, housing and transport. Concepts are not planning approvals.')
 def guide_open():st.session_state['guide']=True
 def guide_close():st.session_state['guide']=False
-def load_case(name):
+def load_case(name, auto=True):
     city,lat,lon,topic,_=CASES[name]
-    st.session_state.update(case=name,city=city,lat=float(lat),lon=float(lon),topic=topic,radius=750,guide=False,live=None,lookup_version=st.session_state.get('lookup_version',0)+1)
+    st.session_state.update(case=name,city=city,lat=float(lat),lon=float(lon),topic=topic,radius=750,guide=False,live=None,pending_inventory=auto,lookup_version=st.session_state.get('lookup_version',0)+1)
 def reset_live():
     st.session_state['live']=None
-if 'case' not in st.session_state:load_case(next(iter(CASES)))
+if 'case' not in st.session_state:load_case(next(iter(CASES)),False)
 if st.session_state.get('guide'):
     c1,c2=st.columns(2)
     c1.button('Return to urban platform',on_click=guide_close,use_container_width=True)
-    c2.button('Load City Quay example',on_click=load_case,args=(next(iter(CASES)),),use_container_width=True)
+    c2.button('Load City Quay example',on_click=load_case,args=(next(iter(CASES)),False),type='primary',use_container_width=True)
     st.markdown('<span class="report-guide-marker" aria-hidden="true"></span>',unsafe_allow_html=True)
     st.markdown((ROOT/'docs'/'HOW_TO_USE.md').read_text(encoding='utf-8'))
     st.stop()
-st.button('How to use me',key='open_guide',on_click=guide_open,use_container_width=True)
+st.button('How to use me',key='open_guide',on_click=guide_open,type='primary',use_container_width=True,help='Open the detailed user guide and worked examples.')
 names=list(CASES)
-for col,name in zip(st.columns(4),[names[0],names[1],names[6],names[7]]):
-    col.button(name,key='case_'+name,on_click=load_case,args=(name,),use_container_width=True)
+st.markdown('### Choose a place to explore')
+st.caption('Click an amber example to load its mapped businesses and buildings. Or choose any of the twelve locations in the sidebar.')
+with st.container(key='example_buttons'):
+    for col,name,short in zip(st.columns(4),[names[0],names[1],names[6],names[7]],['City Quay / City Arts','O’Connell Street','Underground PATH','Cross-city DART']):
+        col.button(short,key='case_'+name,on_click=load_case,args=(name,),type='primary',use_container_width=True,help='Load the area and retrieve its mapped local uses.')
+    with st.expander('More examples — Dublin, Cork & Limerick'):
+        others=[n for n in names if n not in [names[0],names[1],names[6],names[7]]]
+        for offset in range(0,len(others),4):
+            for col,n in zip(st.columns(4),others[offset:offset+4]):
+                col.button(n,key='case_'+n,on_click=load_case,args=(n,),type='primary',use_container_width=True)
 with st.sidebar:
     st.header('Research area')
     selected=st.selectbox('Research location',names,index=names.index(st.session_state['case']),key=f"case_select_{st.session_state['lookup_version']}",help=explain('Research location'))
     st.button('Load selected case',on_click=load_case,args=(selected,),use_container_width=True)
-    with st.form('location'):
+    with st.form('location_'+str(st.session_state['lookup_version'])):
         city=st.selectbox('City',list(CITIES),index=list(CITIES).index(st.session_state.city),help=explain('City'))
         lat=st.number_input('Latitude',min_value=51.0,max_value=56.0,value=float(st.session_state.lat),step=.0001,format='%.5f',help=explain('Latitude'))
         lon=st.number_input('Longitude',min_value=-11.0,max_value=-5.0,value=float(st.session_state.lon),step=.0001,format='%.5f',help=explain('Longitude'))
@@ -51,7 +59,7 @@ with st.sidebar:
         topic=st.selectbox('Research theme',['height','regeneration','street','path','rail'],index=['height','regeneration','street','path','rail'].index(st.session_state.topic),format_func=lambda x:{'height':'Height & density','regeneration':'Regeneration & reuse','street':'Street redesign','path':'Underground pedestrian links','rail':'Transport connectivity'}[x],help=explain('Research theme'))
         apply=st.form_submit_button('Apply study area',use_container_width=True)
     if apply:
-        st.session_state.update(city=city,lat=lat,lon=lon,radius=radius,topic=topic,live=None)
+        st.session_state.update(city=city,lat=lat,lon=lon,radius=radius,topic=topic,live=None,pending_inventory=True)
         st.rerun()
     st.caption('For another street: choose the city policy, copy public-place coordinates from OpenStreetMap, apply. The planning table also supports street-name search within the returned area.')
     st.markdown('[OpenStreetMap coordinate lookup](https://www.openstreetmap.org/)')
@@ -61,11 +69,12 @@ with st.sidebar:
     date_mode=st.radio('Planning date basis',['Received','Decision'],horizontal=True,help=explain('Planning date basis'))
     cap=st.selectbox('Maximum planning records',[250,500,1000,2000],index=2,help=explain('Maximum planning records'))
     get_plan=st.checkbox('Retrieve planning register',True,help=explain('Retrieve planning register'))
-    get_der=st.checkbox('Retrieve Dublin derelict register',st.session_state.city=='Dublin',disabled=st.session_state.city!='Dublin',help=explain('Retrieve Dublin derelict register'))
+    get_der=st.checkbox('Retrieve Dublin derelict register',st.session_state.city=='Dublin',disabled=st.session_state.city!='Dublin',key='der_'+st.session_state.city,help=explain('Retrieve Dublin derelict register'))
+    get_inventory=st.checkbox('Retrieve businesses and buildings',True,help=explain('Retrieve businesses and buildings'))
     get_osm=st.checkbox('Retrieve mapped context (OSM)',False,help=explain('Retrieve mapped context (OSM)'))
-    run=st.button('Run live research',type='primary',use_container_width=True,help=explain('Run live research'))
+    run_sidebar=st.button('Run live research',type='primary',use_container_width=True,help=explain('Run live research'))
     st.button('Clear retrieved data',on_click=reset_live,use_container_width=True)
-    st.caption('No server-side research API calls until requested. Cached responses up to 30 minutes. Provider availability and data currency vary.')
+    st.caption('Choosing an example loads mapped local uses; full research also retrieves planning and optional datasets. Results are cached for 30 minutes.')
 city,lat,lon,radius,topic=(st.session_state[k] for k in ('city','lat','lon','radius','topic'))
 case=st.session_state.case
 case_exact=(city,lat,lon)==(CASES[case][0],CASES[case][1],CASES[case][2])
@@ -76,28 +85,39 @@ def get_data(kind,lat,lon,radius,days,cap,date_mode):
     if kind=='Planning':return planning(lat,lon,radius,days,cap,date_mode)
     if kind=='Derelict':return derelict(lat,lon,radius)
     return osm_context(lat,lon,radius)
+@st.cache_data(ttl=1800,show_spinner=False,max_entries=32)
+def get_inventory_data(lat,lon,radius,streets):return inventory(lat,lon,radius,streets)
 @st.cache_data(ttl=3600,show_spinner=False,max_entries=24)
 def papers(query):return academic(query)
-if run:
+st.subheader(name)
+st.write(brief)
+st.caption(f'{city} · {radius:,} m study radius · {topic.title()} research')
+run_main=st.button('Explore this area — load planning and local data',key='run_main',type='primary',use_container_width=True,help=explain('Run live research'))
+run=run_sidebar or run_main
+auto=st.session_state.pop('pending_inventory',False)
+streets=STREETS.get(case,()) if case_exact else ()
+if run or auto:
     pack={'frames':{},'meta':{},'errors':{},'requested':[],'query':{'city':city,'lat':lat,'lon':lon,'radius':radius,'days':days,'date_mode':date_mode,'limit':cap},'run_at':datetime.now(timezone.utc).isoformat(timespec='seconds')}
-    jobs=[('Planning',get_plan),('Derelict',get_der and city=='Dublin'),('OSM',get_osm)]
+    jobs=[('Local uses',get_inventory or auto),('Planning',get_plan and run),('Derelict',get_der and city=='Dublin' and run),('OSM',get_osm and run)]
     for kind,yes in jobs:
         if not yes:continue
         pack['requested'].append(kind)
         with st.spinner('Retrieving '+kind+' data from public provider…'):
             try:
-                frame,meta=get_data(kind,lat,lon,radius,days,cap,date_mode)
+                frame,meta=get_inventory_data(lat,lon,radius,streets) if kind=='Local uses' else get_data(kind,lat,lon,radius,days,cap,date_mode)
                 pack['frames'][kind]=frame;pack['meta'][kind]=meta
             except Exception as exc:
                 pack['errors'][kind]=f'{type(exc).__name__}: {str(exc)[:240]}'
     st.session_state['live']=pack
 live=st.session_state.get('live') or {'frames':{},'meta':{},'errors':{},'requested':[],'query':{}}
 plan=live['frames'].get('Planning');der=live['frames'].get('Derelict');osm=live['frames'].get('OSM')
+local=live['frames'].get('Local uses');places=local['places'] if local is not None else None;buildings=local['buildings'] if local is not None else None
+place_mix=mix(places,'Category');building_mix=mix(buildings,'Building category')
 def metric(col,k,v):col.metric(k,v,help=explain(k))
 def show(df,money=(),pct=(),height=None):
     if df is None:return
     cfg={str(k):st.column_config.Column(help=explain(str(k))) for k in df.columns}
-    for k in ('Record link','Link','URL','Source URL'):
+    for k in ('Record link','Link','URL','Source URL','Map link'):
         if k in df.columns:cfg[k]=st.column_config.LinkColumn(help=explain(k))
     display=df.copy()
     for k in display.columns:
@@ -106,7 +126,7 @@ def show(df,money=(),pct=(),height=None):
     kwargs={'height':height} if height is not None else {}
     st.dataframe(display,column_config=cfg,hide_index=True,use_container_width=True,**kwargs)
 def esc(x):return html.escape(str(x),quote=True).replace(chr(96),'&#96;').replace(chr(36),'&#36;').replace(chr(92),'&#92;')
-def render_map(center,radius,plan=None,der=None,osm=None,nodes=None,catch=None):
+def render_map(center,radius,plan=None,der=None,osm=None,nodes=None,catch=None,local_places=None,local_buildings=None):
     m=folium.Map(location=center,zoom_start=14,tiles='OpenStreetMap',control_scale=True)
     folium.Circle(center,radius=radius,color='#16a79a',fill=False,tooltip='Study circle (straight-line)').add_to(m)
     folium.Marker(center,tooltip='Approximate research centre',icon=folium.Icon(color='blue',icon='info-sign')).add_to(m)
@@ -122,6 +142,14 @@ def render_map(center,radius,plan=None,der=None,osm=None,nodes=None,catch=None):
         group=folium.FeatureGroup(name='Mapped amenities / transport').add_to(m)
         for r in osm[osm.Type!='Building levels'].head(700).to_dict('records'):
             folium.CircleMarker([r['lat'],r['lon']],radius=4,color='#39845b',fill=True,tooltip=esc(r['Type']+' — '+r['Name'])).add_to(group)
+    if local_places is not None and not local_places.empty:
+        group=MarkerCluster(name='Mapped businesses & local places').add_to(m)
+        for r in local_places.head(700).to_dict('records'):
+            folium.CircleMarker([r['lat'],r['lon']],radius=5,color='#5ba8e6',fill=True,tooltip=esc(r['Mapped name']+' — '+r['Category'])).add_to(group)
+    if local_buildings is not None and not local_buildings.empty:
+        group=folium.FeatureGroup(name='Mapped building uses',show=False).add_to(m)
+        for r in local_buildings.head(700).to_dict('records'):
+            folium.CircleMarker([r['lat'],r['lon']],radius=4,color='#d1a353',fill=True,tooltip=esc(r['Building category']+' — '+r['Building name'])).add_to(group)
     if nodes:
         group=folium.FeatureGroup(name='Hypothetical concept — not official route').add_to(m)
         folium.PolyLine([(x[1],x[2]) for x in nodes],color='#b95bcb',weight=4,dash_array='8 6',tooltip='Schematic only').add_to(group)
@@ -137,61 +165,137 @@ def render_map(center,radius,plan=None,der=None,osm=None,nodes=None,catch=None):
 def evidence_card(e):
     with st.expander(f"[{e['id']}] {e['title']} — {e['type']}"):
         st.write(e['finding']);st.markdown('**Possible local application:** '+e['transfer']);st.markdown('**Limitations:** '+e['limit']);st.markdown(f"[Read source]({e['url']})")
-st.subheader(name)
-st.write(brief)
-if not case_exact:st.caption('Custom study area; case-specific claims are not carried over.')
-st.caption(f'{city} · {lat:.5f}, {lon:.5f} · radius {radius:,} m · theme {topic} · approximate study centre')
 if live.get('query'):
-    q=live['query'];st.caption(f"Last research request: {live['run_at']} UTC · {q['days']} days by {q['date_mode']} · candidate cap {q['limit']:,}. Changing sidebar query settings does not replace results until Run live research.")
-else:st.info('Concept mode: curated evidence and adjustable scenarios are available immediately. Run live research to retrieve actual planning and mapped records. No synthetic planning data are shown.')
+    st.caption('Data retrieved '+live['run_at']+' · details under Source coverage. Planning results reflect the selected date window.')
+else:
+    st.info('Choose an example or click Explore this area to load real mapped information. You can try the design tools without loading data.')
+if 'Local uses' in live['errors']:
+    st.warning('Local business and building data could not be loaded. Try Explore this area again, or use the OpenStreetMap link below. No businesses are invented.')
+def count_label(x):return f'{x:,}' if x is not None else 'Not loaded'
 cols=st.columns(4)
-metric(cols[0],'Planning applications',f'{len(plan):,}' if plan is not None else 'Not retrieved')
-metric(cols[1],'Registered site records',f'{len(der):,}' if der is not None else 'Not retrieved')
-metric(cols[2],'Study area km²',f'{catchment(radius):.2f}')
-rail=osm[osm.Type=='Rail / tram'] if osm is not None else None
-metric(cols[3],'Nearest mapped rail/tram',f'{rail["Distance m"].min():,.0f} m' if rail is not None and len(rail) else 'None returned' if rail is not None else 'Not retrieved')
-tabs=st.tabs(['Opportunity report','Planning intelligence','Spatial map & dereliction','Street redesign','Height & housing','Transport & underground','International research','Export & methodology'])
+metric(cols[0],'Mapped businesses',count_label(business_count(places)))
+metric(cols[1],'Mapped residential buildings',count_label(residential_count(buildings)))
+metric(cols[2],'Planning applications',count_label(len(plan) if plan is not None else None))
+metric(cols[3],'Registered site records',count_label(len(der) if der is not None else None))
+tabs=st.tabs(['Overview & ideas','Businesses & buildings','Planning applications','Map & dereliction','Street redesign','Height & housing','Transport & underground','Research','Export & methodology'])
 query=''
 evidence=select_evidence(city,topic,case=case if case_exact else '')
 options=proposals(topic)
 ind=indicators(plan,der,osm,live['meta'])
 leads=scan(plan,der,osm)
 status=[]
-for kind in ['Planning','Derelict','OSM']:
+for kind in ['Local uses','Planning','Derelict','OSM']:
     state='Retrieved' if kind in live['frames'] else 'Failed' if kind in live['errors'] else 'Not requested / unsupported'
     meta=live['meta'].get(kind,{})
-    status.append({'Source':kind,'Status':state,'Returned records':len(live['frames'][kind]) if kind in live['frames'] else None,'Retrieved UTC':meta.get('retrieved',''),'Provider last edit / resource modified':meta.get('source_last_edit') or meta.get('resource_modified',''),'Possibly truncated':meta.get('possibly_truncated','Unknown'),'Detail':live['errors'].get(kind,meta.get('note','')),'Source URL':meta.get('source','')})
+    status.append({'Source':kind,'Status':state,'Returned records':(len(places)+len(buildings) if kind=='Local uses' else len(live['frames'][kind])) if kind in live['frames'] else None,'Retrieved UTC':meta.get('retrieved',''),'Provider last edit / resource modified':meta.get('source_last_edit') or meta.get('resource_modified',''),'Possibly truncated':meta.get('possibly_truncated','Unknown'),'Detail':live['errors'].get(kind,meta.get('note','')),'Source URL':meta.get('source','')})
 status=pd.DataFrame(status)
 with tabs[0]:
-    st.markdown('### Evidence → opportunities → alternatives → verification')
-    st.write('The research agent combines the selected theme, local policy references, returned spatial indicators and relevant international precedents. The concepts below are hypotheses to investigate, not findings of dereliction or recommendations to grant planning permission.')
-    show(ind)
-    st.markdown('### Record-linked opportunity watch')
-    if leads.empty:st.info('No record-linked leads available from the retrieved sources. The conceptual options remain available; this is not evidence of no opportunities.')
+    st.markdown('### What is here today?')
+    if local is None:
+        st.write('Load local data to see named shops, restaurants, offices and hotels, plus mapped residential and commercial buildings. Then compare what could be improved.')
     else:
-        show(leads,height=350)
+        scope=live['meta']['Local uses']['radius']
+        st.caption(f'Mapped places within {scope:,} m of the study centre. Data is volunteered, not a complete or verified current occupancy register.')
+        if not place_mix.empty:
+            top=place_mix.iloc[0]
+            st.write(f"The largest mapped place category is **{top['Category']}** ({top['Mapped records']:,} records). There are **{residential_count(buildings):,}** mapped residential building records, not individual homes.")
+            named=places[places['Mapped name']!='Unnamed mapped place'].copy()
+            if streets:
+                near=named[named['Street match'].isin(['Address on street','Near street — address unknown'])]
+                if not near.empty:named=near
+            if not named.empty:
+                show(named[['Mapped name','Category','Street','Street match']].head(8))
+            st.caption('See Businesses & buildings for the full directory, building mix, street filters and source links.')
+        else:st.write('No mapped local places returned. This does not establish that the area has no businesses.')
+    st.markdown('### What could be improved?')
+    for i,r in options.iterrows():
+        st.markdown(f"**{i+1}. {r['Concept']}** — {r['Rationale']}")
+        with st.expander('Why, trade-offs and checks — '+r['Concept']):
+            st.write(r['Evidence needed / next step'])
+            st.markdown('**Trade-offs:** '+r['Trade-offs'])
+            st.markdown('**Research references:** '+', '.join(f"[{ev['id']}]({ev['url']})" for ev in evidence))
+    if local is not None and not places.empty:
+        st.markdown('#### Ideas linked to the mapped local mix')
+        types=set(places.Category)
+        if 'Retail & shops' in types or 'Food & drink' in types:
+            st.write('Protect active shopfronts and delivery access when testing wider footpaths, greenery or public space. Survey upper-floor use before considering conversion to housing.')
+        if 'Offices & professional services' in types:
+            st.write('Investigate pedestrian links, public transport access and after-hours street activity around offices. Verify whether any space is actually unused before proposing conversion.')
+        if residential_count(buildings)>0:
+            st.write('Consider everyday amenities, accessible crossings, noise and public-space quality for existing residents, alongside any additional housing.')
+        if 'Vacant unit tag' in types:
+            st.write('Investigate mapped vacant-unit tags through an up-to-date site survey and the relevant official register; a map tag does not establish legal dereliction.')
+    st.markdown('### Specific sites or proposals worth investigating')
+    if leads.empty:
+        st.write('Load planning and register data to identify sites and recent proposals. No specific lead has been verified yet.')
+    else:
+        st.caption(f'{len(leads)} record-linked research leads. Select one to see the evidence and suggested next steps.')
+        show(leads[['Research lead','Location / reference','Possible intervention']],height=260)
         idx=st.selectbox('Inspect a research lead',list(leads.index),format_func=lambda i:f"{leads.loc[i,'Research lead']} | {leads.loc[i,'Location / reference'][:90]}",help=explain('Research lead'))
         lead=leads.loc[idx]
-        st.markdown('**Observed evidence:** '+lead['Observed evidence'])
-        st.markdown('**Possible intervention:** '+lead['Possible intervention'])
-        st.markdown('**Verification:** '+lead['Checks before proceeding'])
-        st.markdown(f"[Source]({lead['Source']})")
-    st.caption('Rule-based screening of up to 25 register and 25 planning leads plus nearest mapped transit. Not an exhaustive inventory, ranking or verified feasibility finding.')
-    st.markdown('### Three development pathways')
-    for i,r in options.iterrows():
-        with st.expander(f"{i+1:02d} | {r['Concept']}",expanded=True):
-            st.markdown('**What could be done:** '+r['Rationale'])
-            st.markdown('**Research and next steps:** '+r['Evidence needed / next step'])
-            st.markdown('**Trade-offs:** '+r['Trade-offs'])
-            st.markdown('**Relevant evidence:** '+', '.join(f"[{e['id']}]({e['url']})" for e in evidence))
-    st.markdown('### Evidence gaps and safeguards')
-    for msg in ['Verify exact parcels, current ownership/occupancy and legal register status before labelling a property derelict or vacant.','Check adopted zoning, statutory designations, protected structures, conservation areas and relevant variations with the planning authority.','Survey existing widths/heights, utilities, flood risk, archaeological sensitivity, access and emergency servicing; none is inferred from proximity alone.','Compare baseline and alternative options using measured footfall, traffic, housing mix, viability, environmental effects and stakeholder feedback.','Do not count applications as completed homes or official projects as funded/operating services.']:
-        st.markdown('- '+msg)
-    st.markdown('### Evidence behind this report')
-    for e in evidence:evidence_card(e)
-    st.markdown('### Data coverage')
-    show(status)
+        st.markdown('**What the record says:** '+lead['Observed evidence'])
+        st.markdown('**What to investigate:** '+lead['Possible intervention'])
+        st.markdown('**What needs checking:** '+lead['Checks before proceeding'])
+        st.markdown(f"[Read source]({lead['Source']})")
+    st.markdown('### Why these ideas?')
+    for ev in evidence:
+        with st.expander(f"[{ev['id']}] {ev['title']}"):
+            st.write(ev['finding']);st.write(ev['transfer']);st.caption(ev['limit']);st.markdown(f"[Read source]({ev['url']})")
+    with st.expander('Data coverage & technical notes'):
+        show(ind);show(status)
+        st.write('Verify legal boundaries, current occupancy, heritage, zoning, infrastructure and engineering constraints before proposing development. An application is not a completed development.')
 with tabs[1]:
+    st.markdown('### Businesses and buildings already mapped')
+    st.caption('This is a local-use directory from OpenStreetMap, not a verified list of tenants, a commercial census or a survey of occupied floor area.')
+    st.markdown(f"[Open this area on OpenStreetMap](https://www.openstreetmap.org/#map=16/{lat}/{lon})")
+    if local is None:
+        st.info('Click an example or Explore this area to retrieve the directory. If the public map service is unavailable, no substitute businesses or occupancy records are invented.')
+    else:
+        meta=live['meta']['Local uses']
+        st.caption(f"Radius: {meta['radius']:,} m · Map data timestamp: {meta.get('map_data_timestamp','Unknown')} · Retrieved: {meta['retrieved']}")
+        if meta.get('possibly_truncated'):st.warning('The map response may be incomplete or capped. Reduce the radius if necessary; counts are not a complete census.')
+        street_choices=['Whole study area']
+        if streets:street_choices+=['Selected street — mapped address','Selected street & nearby unaddressed records']
+        default=1 if streets and (places['Street match'].eq('Address on street').any() or buildings['Street match'].eq('Address on street').any()) else 0
+        scope=st.radio('Show local uses',street_choices,index=default,key='inventory_scope_'+str(st.session_state['lookup_version']),horizontal=True,help=explain('Show local uses'))
+        pp,bb=places,buildings
+        if scope!='Whole study area':
+            permitted=['Address on street'] if scope=='Selected street — mapped address' else ['Address on street','Near street — address unknown']
+            pp=places[places['Street match'].isin(permitted)];bb=buildings[buildings['Street match'].isin(permitted)]
+        if streets:
+            st.caption('Street focus: '+', '.join(streets)+'. Only matching address tags establish the address-based group. Nearby unaddressed records are approximate and may be off-street.')
+        c1,c2,c3=st.columns(3)
+        metric(c1,'Mapped businesses',count_label(business_count(pp)))
+        metric(c2,'Mapped residential buildings',count_label(residential_count(bb)))
+        metric(c3,'Mapped building records',count_label(len(bb)))
+        pm=mix(pp,'Category');bm=mix(bb,'Building category')
+        c1,c2=st.columns(2)
+        with c1:
+            st.markdown('#### Business & local-place mix')
+            show(pm,pct=['Share of mapped records'])
+            if not pm.empty:st.bar_chart(pm.set_index('Category')['Mapped records'])
+        with c2:
+            st.markdown('#### Building-use mix')
+            show(bm,pct=['Share of mapped records'])
+            if not bm.empty:st.bar_chart(bm.set_index('Building category')['Mapped records'])
+        st.caption('Shares are of returned map records, not floor space, land area, dwellings or economic activity. Business and building counts may overlap; do not add them.')
+        st.markdown('### Local business and amenity directory')
+        search=st.text_input('Find a business or street',placeholder='Search name, type or address',help=explain('Find a business or street'))
+        cats=st.multiselect('Filter business categories',sorted(pp.Category.unique()),help=explain('Category'))
+        pp_view=pp
+        if cats:pp_view=pp_view[pp_view.Category.isin(cats)]
+        if search:pp_view=pp_view[pp_view[['Mapped name','Category','Type','Public address']].astype(str).apply(lambda col:col.str.contains(search,case=False,regex=False)).any(axis=1)]
+        st.caption(f'{len(pp_view):,} matching mapped places')
+        show(pp_view[['Mapped name','Category','Type','Public address','Street match','Mapped status','Map link']],height=390)
+        st.markdown('### Residential, commercial and mixed-use buildings')
+        btypes=st.multiselect('Filter building types',sorted(bb['Building category'].unique()),help=explain('Building category'))
+        bb_view=bb[bb['Building category'].isin(btypes)] if btypes else bb
+        show(bb_view[['Building name','Building category','Levels','Street','Street match','Mapped status','Map link']],height=350)
+        st.caption('Building tags describe mapped building type or explicit use, not current tenants. Apartment blocks are building records, not counts of apartments. Untagged mixed use is unknown.')
+        with st.expander('Map of this directory'):
+            render_map((lat,lon),meta['radius'],local_places=pp_view,local_buildings=bb_view)
+        st.markdown('[Map attribution and data licence — © OpenStreetMap contributors](https://www.openstreetmap.org/copyright)')
+with tabs[2]:
     st.markdown('### Planning application and decision watch')
     st.markdown(f"[National planning data catalogue](https://data.gov.ie/dataset/national-planning-applications) · [Local planning register]({CITIES[city]['register']})")
     if plan is None:
@@ -219,10 +323,10 @@ with tabs[1]:
             st.write(f"Council decision: {row.Decision or 'Not supplied'}; appeal decision: {row['Appeal decision'] or 'Not supplied'}; grant date: {row['Grant date'] or 'Not supplied'}. Verify current authoritative status.")
             if row['Record link']:st.markdown(f"[Open official record]({row['Record link']})")
         st.caption('Storey mentions and themes are text heuristics. Residential-unit field may be missing, revised or not net additional. No summation of a planning pipeline into delivered housing is made.')
-with tabs[2]:
+with tabs[3]:
     st.markdown('### Spatial evidence map')
-    render_map((lat,lon),radius,plan,der,osm)
-    st.caption('Blue: planning records; orange: Dublin register features; green: selected OSM features. Map caps display at 1,000 planning, 500 derelict and 700 amenities; tables retain retrieved rows. © OpenStreetMap contributors.')
+    render_map((lat,lon),radius,plan,der,osm,local_places=places,local_buildings=buildings)
+    st.caption('Map layers: planning, register sites, amenities, mapped businesses and building uses. Toggle layers using the map control. Markers are capped for display; directories retain retrieved records. © OpenStreetMap contributors.')
     st.markdown('### Registered site research')
     if city!='Dublin':st.info('The automated derelict-register connector currently covers Dublin City only. Use the local authority register for Cork/Limerick; no absence or zero count is assumed.')
     elif der is None:st.info('Dublin register not retrieved; use Run live research.')
@@ -240,7 +344,7 @@ with tabs[2]:
             st.bar_chart(osm.Type.value_counts())
             show(osm.drop(columns=['lat','lon']),height=320)
         st.caption('Only volunteered numeric building-level tags are available, not comprehensive height measurements. Amenity counts do not measure service quality or capacity. A network walking-time analysis requires a routable network.')
-with tabs[3]:
+with tabs[4]:
     st.markdown('### Interactive street space allocation')
     st.write('Test a reversible public-realm concept, then compare it with a measured baseline. The inputs below are assumptions, not a survey of this street.')
     c1,c2,c3=st.columns(3)
@@ -271,9 +375,13 @@ with tabs[3]:
     st.markdown('#### Implementation and monitoring')
     st.write('Survey kerbs and effective walking width, junctions, accessibility, bus/tram swept paths, utilities, loading, emergency access and drainage. Trial a reversible design with public consultation; compare pedestrian counts, vehicle diversion, bus delays, safety, trade and maintenance before permanent changes.')
     evidence_card({'id':'GSDG',**EVIDENCE['GSDG']});evidence_card({'id':'BAR',**EVIDENCE['BAR']})
-with tabs[4]:
+with tabs[5]:
     st.markdown('### Building-height, density and housing capacity scenarios')
-    st.write('Compare adaptive reuse / context-led infill, compact blocks and taller massing. Inputs are conceptual and are not site dimensions or approved building heights.')
+    st.write('Compare different building sizes and how much space could be used for housing, retail or other uses. The inputs below are assumptions, not measured site dimensions or permitted heights.')
+    if local is not None:
+        with st.expander('Existing mapped building uses in the study area'):
+            show(building_mix,pct=['Share of mapped records'])
+            st.caption('Use the Businesses & buildings tab to inspect individual buildings. The existing mix does not determine the permitted future mix.')
     c1,c2,c3=st.columns(3)
     site=c1.number_input('Site area (m²)',100.0,100000.0,2500.0,100.0,help=explain('Site area (m²)'))
     coverage=c2.slider('Building footprint (%)',10,95,55,5,help=explain('Building footprint (%)'))/100
@@ -298,7 +406,7 @@ with tabs[4]:
         st.markdown('#### Former City Arts Centre — documented context')
         evidence_card({'id':'ART24',**EVIDENCE['ART24']});evidence_card({'id':'ART14',**EVIDENCE['ART14']})
     evidence_card({'id':CITIES[city]['policy'],**EVIDENCE[CITIES[city]['policy']]})
-with tabs[5]:
+with tabs[6]:
     st.markdown('### Transport connectivity & underground space')
     choices=TRANSPORT[city]
     route=st.selectbox('Transport concept',list(choices),help=explain('Transport concept'))
@@ -327,7 +435,7 @@ with tabs[5]:
     st.caption('No measured time savings or population served. Catchments are circles, not walking-network polygons, and must not be summed because they overlap.')
     evidence_card({'id':concept['source'],**EVIDENCE[concept['source']]})
     if concept['kind']=='Rail':evidence_card({'id':'TFL',**EVIDENCE['TFL']})
-with tabs[6]:
+with tabs[7]:
     st.markdown('### Research library and international precedent')
     query=st.text_input('Research keywords',placeholder='e.g. underground pedestrian connectivity, urban regeneration',help=explain('Research keywords'))
     evidence=select_evidence(city,topic,query,case if case_exact else '')
@@ -343,30 +451,32 @@ with tabs[6]:
         st.caption('Metadata results for: '+st.session_state.get('academic_query',''))
         show(st.session_state['academic_results'])
     st.caption('Crossref retrieves bibliographic metadata, not article findings. Open and evaluate the full paper before citing a conclusion. Curated source summaries distinguish empirical studies from municipal descriptions and policy.')
-with tabs[7]:
+with tabs[8]:
     st.markdown('### Export research dossier')
     st.write('The dossier combines the active study area, data provenance, research hypotheses, scenario assumptions, constraints and citations. It does not assert planning feasibility or make unverified vacancy/height claims.')
     srcs=pd.DataFrame(evidence)
-    assumptions=pd.DataFrame([('City',city),('Research centre',name),('Latitude',lat),('Longitude',lon),('Study radius m',radius),('Research theme',topic),('Street width',width),('Footway each side',foot),('Cycle each side',cycle),('Planting each side',green),('Loading total',loading),('Reserved transit total',bus),('Site area',site),('Footprint share',coverage),('Residential share',res),('Net efficiency',eff),('Average home size',unit),('Floor height',fh),('Open space target',open_space),('Sun elevation',sun),('Storeys',str(floors)),('Transport concept',route),('Moving speed',speed),('Detour factor',detour),('Headway',headway),('Dwell',dwell),('Access / egress',access),('Baseline',baseline),('Catchment radius',cr),('Live query',str(live.get('query',{})))],columns=['Assumption','Value'])
+    assumptions=pd.DataFrame([('City',city),('Research centre',name),('Latitude',lat),('Longitude',lon),('Study radius m',radius),('Research theme',topic),('Street width',width),('Footway each side',foot),('Cycle each side',cycle),('Planting each side',green),('Loading total',loading),('Reserved transit total',bus),('Site area',site),('Footprint share',coverage),('Residential share',res),('Net efficiency',eff),('Average home size',unit),('Floor height',fh),('Open space target',open_space),('Sun elevation',sun),('Storeys',str(floors)),('Transport concept',route),('Moving speed',speed),('Detour factor',detour),('Headway',headway),('Dwell',dwell),('Access / egress',access),('Baseline',baseline),('Catchment radius',cr),('Live query',str(live.get('query',{}))),('Local-use query radius',live['meta'].get('Local uses',{}).get('radius','Not loaded')),('Street focus',', '.join(streets))],columns=['Assumption','Value'])
     def mdtable(df):
         # No optional tabulate dependency; escape pipes and newlines.
         def clean(v):return str(v).replace('|','\\|').replace('\n',' ').replace('\r',' ')
         cols=list(df.columns)
         return '\n'.join(['| '+' | '.join(map(clean,cols))+' |','| '+' | '.join(['---']*len(cols))+' |']+['| '+' | '.join(clean(v) for v in row)+' |' for row in df.itertuples(index=False,name=None)])
-    report=['# Urban development research dossier',name,'Independent preliminary concept research — not a statutory planning, engineering or investment assessment.',brief,'## Source coverage',mdtable(status),'## Spatial indicators',mdtable(ind),'## Record-linked opportunity watch',mdtable(leads) if not leads.empty else 'No record-linked leads retrieved.','## Concepts and trade-offs',mdtable(options),'## Street cross-section assumptions',mdtable(street_table),'Width budget fits: '+str(street_result['Fits width']),'## Illustrative massing',mdtable(mass) if not mass.empty else 'No height options selected.','## Transport concept',route,concept['note'],mdtable(pd.DataFrame(tr.items(),columns=['Indicator','Value'])),'## Assumptions',mdtable(assumptions),'## Evidence and transferability']
+    report=['# Urban development research dossier',name,'Independent preliminary concept research — not a statutory planning, engineering or investment assessment.',brief,'## Source coverage',mdtable(status),'## Spatial indicators',mdtable(ind),'## Existing mapped local uses','OpenStreetMap records, not verified occupancy.','Business and amenity mix',mdtable(place_mix),'Building mix',mdtable(building_mix),'## Record-linked opportunity watch',mdtable(leads) if not leads.empty else 'No record-linked leads retrieved.','## Concepts and trade-offs',mdtable(options),'## Street cross-section assumptions',mdtable(street_table),'Width budget fits: '+str(street_result['Fits width']),'## Illustrative massing',mdtable(mass) if not mass.empty else 'No height options selected.','## Transport concept',route,concept['note'],mdtable(pd.DataFrame(tr.items(),columns=['Indicator','Value'])),'## Assumptions',mdtable(assumptions),'## Evidence and transferability']
     for e in evidence:report.extend([f"### [{e['id']}] {e['title']}",e['finding'],e['transfer'],'Limitations: '+e['limit'],e['url']])
     report.extend(['## Verification required','Verify statutory zoning, legal status, parcel boundaries, heritage, occupancy, actual heights/widths, accessibility, traffic, infrastructure, utilities, flood/geotechnical risk, archaeology, community impacts and whole-life costs. No planning approval probability, actual journey-time saving, housing delivery or economic return is inferred.'])
     st.download_button('Download Markdown research report','\n\n'.join(report),'urban_research_dossier.md','text/markdown',use_container_width=True)
     buf=io.BytesIO()
     with pd.ExcelWriter(buf,engine='xlsxwriter',engine_kwargs={'options':{'strings_to_formulas':False,'strings_to_urls':False}}) as w:
         sheets={'Assumptions':assumptions,'Source coverage':status,'Spatial indicators':ind,'Concept options':options,'Opportunity watch':leads,'Street widths':street_table,'Massing options':mass,'Transport links':edges,'Transport summary':pd.DataFrame(tr.items(),columns=['Indicator','Value']),'Evidence':srcs,'Metric guide':pd.DataFrame(HELP.items(),columns=['Field','Explanation'])}
-        for k,v in [('Planning records',plan),('Dublin register',der),('OSM context',osm)]:
+        for k,v in [('Planning records',plan),('Dublin register',der),('OSM context',osm),('Mapped businesses',places),('Mapped buildings',buildings),('Business mix',place_mix),('Building mix',building_mix)]:
             if v is not None:sheets[k]=v
         for k,df in sheets.items():
             df.to_excel(w,sheet_name=k,index=False);ws=w.sheets[k];ws.freeze_panes(1,0);ws.set_column(0,max(0,len(df.columns)-1),23)
             if k in ('Evidence','Concept options','Metric guide'):ws.set_column(1,max(1,len(df.columns)-1),65,w.book.add_format({'text_wrap':True,'valign':'top'}))
     st.download_button('Download Excel research pack',buf.getvalue(),'urban_research_pack.xlsx','application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',use_container_width=True)
     st.markdown('### Definitions and source methodology')
-    for label,definition in HELP.items():
-        with st.expander(label):st.write(definition)
+    with st.expander('Full glossary — definitions and calculations'):
+        show(pd.DataFrame(HELP.items(),columns=['Field','Explanation']),height=450)
+    with st.expander('Source coverage and retrieval details'):
+        show(status)
     st.markdown('[Full user guide](https://github.com/StevenAmet/urban-intelligence-ai-platform/blob/main/docs/HOW_TO_USE.md)')

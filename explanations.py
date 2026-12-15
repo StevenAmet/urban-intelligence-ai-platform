@@ -128,3 +128,32 @@ HELP.update({
  'Assumed baseline minutes':'User-entered comparator for the same endpoints; not observed journey time.',
  'Path':'Schematic node sequence, not a navigable or official alignment.'
 })
+
+# Plain-language definitions for the area-first interface.
+HELP.update({
+ 'Planning applications':'How many mapped planning applications were returned nearby for the chosen dates. These are applications, not necessarily approvals or completed buildings.',
+ 'Registered site records':'Sites appearing in the retrieved Dublin derelict-sites dataset near this area. Check the current register status before calling a site derelict.',
+ 'Study area km²':'Approximate size of the selected circle, not actual walking access or a legal site boundary.',
+ 'Retrieve businesses and buildings':'Fetches public OpenStreetMap shops, services, offices, amenities and building tags within up to 1 km. Results are not a live verified tenant directory.',
+ 'Mapped businesses':'Count of returned mapped shops, food/drink venues, offices, hotels and local services, including unnamed records. Excludes explicitly vacant shop tags, community/cultural amenities; mapping may be incomplete or outdated.',
+ 'Mapped residential buildings':'Count of mapped apartment buildings, houses/terraces and other residential building tags. One record can represent many dwellings; mixed-use records are separate and actual occupation is not known.',
+ 'Mapped building records':'Number of returned building map objects included in the directory. One building may have more than one map object. Not a complete surveyed inventory.',
+ 'Mapped name':'Public establishment name or brand recorded in OpenStreetMap, where supplied. May be outdated; no names of residents are retrieved.',
+ 'Category':'Broad category derived from the mapped shop, office, amenity, craft or tourism tags. Not official NACE classification.',
+ 'Building name':'Mapped building label, when suitable for public display. Residential names are omitted; this is not an occupant list.',
+ 'Building category':'Building type or explicit building:use tag grouped into apartments, houses, offices, retail, mixed use and other types. It is not a tenancy or permitted-use survey.',
+ 'Building tag':'Raw building type as mapped in OSM; describes physical type, not necessarily current use.',
+ 'Use tag':'Explicit building:use tag where supplied. A blank value does not mean vacant.',
+ 'Levels':'Mapped building:levels tag, not independently measured floor count.',
+ 'Street':'Address street or place tag supplied by the mapper, if present.',
+ 'Public address':'Public establishment street address when mapped, not a private resident address.',
+ 'Street match':'Address on street = mapped address matches the selected street. Near street = no address and mapped centre within 35 m of a named street centreline. Other/unknown records are not asserted to be on the street.',
+ 'Mapped status':'Map tag status only; verify whether the establishment is still trading or the building actually vacant. Absence of a vacant tag does not prove occupancy.',
+ 'Map link':'Open the original OpenStreetMap feature to review the mapping and history.',
+ 'Show local uses':'View the whole circular study area, only matching street addresses, or include nearby records with no address. Counts and charts use the chosen subset.',
+ 'Find a business or street':'Search the retrieved directory by name, business type or mapped public address.',
+ 'Mapped records':'Count of returned map objects after limited duplicate handling. Not verified unique occupants, number of units or floor area.',
+ 'Share of mapped records':'Category count divided by all returned records in the chosen directory subset. The business and building denominators are separate.',
+ 'Source coverage':'Which datasets were loaded, unavailable or incomplete, and when they were retrieved.',
+ 'Data coverage':'Source timestamps and limits are available in the expandable data notes.'
+})

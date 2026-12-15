@@ -14,13 +14,14 @@ Deploy main / app.py / Python 3.12; no secrets required.
 
 [Detailed guide with worked street, housing and transport examples](docs/HOW_TO_USE.md)
 
-Choose a curated case or custom public-place coordinates. Run live research to retrieve public planning records, Dublin register features and optional OSM context; then compare alternatives and export a dossier.
+Choose an amber example to load public mapped businesses and buildings. Use the blue Explore this area button for planning and optional map research, then compare alternatives and export a dossier. The teal guide and question-mark tooltips explain each step.
 
 ## Modules
 
 | Module | Capability |
 |---|---|
-| Opportunity report | Evidence retrieval, record-linked opportunity watch, three development options, trade-offs and explicit verification requirements |
+| Overview & ideas | Plain-language current-use overview, specific research leads, three improvement pathways and evidence |
+| Businesses & buildings | Live OSM directory, separate business and building-use breakdowns, street/address filters and map links |
 | Planning intelligence | National planning points, received/decision date filter, source status, street/description search, themes, storey mentions, raw appeal fields |
 | Spatial map | Planning points, Dublin register features, selected OSM transit/amenities and tagged building levels |
 | Street redesign | Interactive width budget, cross-section and overflow checks |
@@ -35,6 +36,7 @@ Dublin: City Quay / former City Arts Centre, O’Connell Street, Parnell Street,
 
 ## Architecture and data
 
+- `inventory.py`: mapped business and building-use directory, street matching and category breakdowns. Not a verified tenant register.
 - `sources.py`: bounded public requests and explicit failure handling; no fabricated live records.
 - `cases.py`: approximate research centres and hypothetical transport nodes.
 - `research.py`: source-grounded evidence and local keyword retrieval.

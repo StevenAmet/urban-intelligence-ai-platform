@@ -8,7 +8,7 @@ The platform uses the compact institutional report style. Hover over the **?** b
 
 ## 2. Start with a real place
 
-Choose one of twelve curated cases, or select a city and apply custom public-place latitude/longitude coordinates. OpenStreetMap can help locate a street; the planning tab can filter returned records by street name or development description. Case coordinates are approximate study centres, not parcel boundaries. The selected city determines the reference development plan, not the planning authority of a record.
+Click the teal **How to use me** button to return to this guide. Amber example buttons load the mapped businesses and buildings for a chosen place. Click the blue **Explore this area — load planning and local data** button to retrieve planning records, the Dublin register and selected map data. Choose one of twelve curated cases, or select a city and apply custom public-place latitude/longitude coordinates. OpenStreetMap can help locate a street; the planning tab can filter returned records by street name or development description. Case coordinates are approximate study centres, not parcel boundaries. The selected city determines the reference development plan, not the planning authority of a record.
 
 | Study area | Research question |
 |---|---|
@@ -27,9 +27,17 @@ Choose one of twelve curated cases, or select a city and apply custom public-pla
 
 Changing a study area clears old retrieved records. The project never invents current dereliction, ownership or building conditions.
 
+## 2A. What is already here? — businesses and buildings
+
+The Overview & ideas page starts with a plain-language summary of mapped local uses and a short directory preview. The Businesses & buildings tab provides the full searchable list and two separate breakdowns: business/amenity categories (retail, food and drink, hotels, offices, services, community and leisure) and mapped building types (apartments, houses, offices, retail, hotels, explicit mixed use, other/unknown).
+
+Example: choose O’Connell Street. The directory uses the matching mapped street address, including Upper and Lower where tagged. You can instead include unaddressed points within about 35 m of the mapped street centreline or choose the entire study circle. Nearby points are not proven frontage occupiers. Each public business has a map link and an address where available; unnamed entries are clearly identified. The map directory can be filtered by category or search text.
+
+OpenStreetMap building types do not prove actual use or current tenants. Apartment building counts are not apartment counts. Mixed use requires explicit map tags; absence of such tags is not proof of single use. Tagged vacancy/inactive status must be independently verified. Counts use returned map objects rather than land area, floor area or a full census; businesses and buildings can overlap. The connector retrieves a bounded area up to 1 km, uses a limited duplicate rule for named businesses and preserves map/retrieval timestamps. When the source fails, the dashboard displays an unavailable message rather than inventing occupants. The full directory and category breakdowns are exported to Excel.
+
 ## 3. Run live research
 
-In the sidebar, choose the radius, date window, date basis and candidate cap. Click Run live research. The public national planning points service is queried using WGS84 spatial bounds and a date filter; results are filtered to the exact approximate study circle and deduplicated by authority and application reference. The latest candidate records are requested, with a bounded 250–2,000 cap. A cap warning means the results can omit applications, including inside the circle. Narrow the query when needed.
+In the sidebar, choose the radius, date window, date basis and candidate cap. Click Explore this area or Run live research. Clicking an example automatically retrieves only the local-use directory; the other sources load when full research is requested. The public national planning points service is queried using WGS84 spatial bounds and a date filter; results are filtered to the exact approximate study circle and deduplicated by authority and application reference. The latest candidate records are requested, with a bounded 250–2,000 cap. A cap warning means the results can omit applications, including inside the circle. Narrow the query when needed.
 
 Received date shows recently lodged applications; Decision date shows recently recorded council decisions. An appeal is a separate process and may overturn a grant. The register may lag, omit authorities or missing-location records, and not include all current cases. Do not equate application, permission, commencement or completion. The provider's last edit date and per-record ETL date are separate from retrieval time. Always inspect the original record. The app does not fetch applicant identity fields.
 

@@ -96,3 +96,11 @@
   .stApp [data-testid="stMarkdownContainer"] table thead { display: table-header-group; }
   .stApp a { color: #17557a !important; }
 }
+
+/* V1.1: highly visible entry points with accessible contrast; scoped only to launch controls. */
+.stApp .st-key-open_guide button { background:#208b85!important; border:1px solid #65ddd0!important; color:#fff!important; font-weight:700; }
+.stApp .st-key-example_buttons button[data-testid="stBaseButton-primary"] { background:#f3b84e!important; border:1px solid #ffd27b!important; color:#201607!important; font-weight:700; min-height:2.55rem; }
+.stApp .st-key-example_buttons button[data-testid="stBaseButton-primary"] p { color:#201607!important; font-weight:700!important; }
+.stApp .st-key-example_buttons button[data-testid="stBaseButton-primary"]:hover { background:#ffd278!important; border-color:#fff0c1!important; }
+.stApp .st-key-open_guide button:focus-visible, .stApp .st-key-example_buttons button:focus-visible { outline:2px solid #fff!important; outline-offset:2px; }
+.stApp .st-key-run_main button { background:#2864a4!important; border-color:#6fa9ed!important; color:white!important; font-weight:700; }

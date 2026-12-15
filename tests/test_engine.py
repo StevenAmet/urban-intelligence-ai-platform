@@ -46,3 +46,30 @@ def test_opportunity_watch():
     assert rows.iloc[0]['Research lead']=='Height / massing review'
     assert 'REFUSE' in rows.iloc[0]['Observed evidence']
     assert scan(None,None,None).empty
+
+def test_inventory_mapping_and_scope():
+    from inventory import parse_inventory,business_count,residential_count,mix
+    lat,lon=53.3506,-6.2603
+    data={'elements':[
+      {'type':'node','id':1,'lat':lat,'lon':lon,'tags':{'name':'Example Cafe','amenity':'cafe','addr:street':"O'Connell Street Upper"}},
+      {'type':'way','id':2,'center':{'lat':lat,'lon':lon},'tags':{'name':'Example Cafe','amenity':'cafe','addr:street':"O'Connell Street Upper"}},
+      {'type':'way','id':3,'center':{'lat':lat,'lon':lon},'tags':{'building':'apartments','name':'Private label','addr:street':'O’Connell Street Lower'}},
+      {'type':'way','id':4,'center':{'lat':lat,'lon':lon},'tags':{'building':'apartments','building:use':'residential;retail','addr:street':'Other Street'}},
+      {'type':'node','id':5,'lat':lat,'lon':lon,'tags':{'shop':'vacant','addr:street':'O’Connell Street'}},
+      {'type':'node','id':6,'lat':51.9,'lon':-8.47,'tags':{'shop':'clothes','name':'Outside study'}},
+      {'type':'way','id':7,'geometry':[{'lat':lat-.001,'lon':lon},{'lat':lat+.001,'lon':lon}],'tags':{'highway':'primary','name':'O’Connell Street Lower'}},
+      {'type':'node','id':8,'lat':lat,'lon':lon,'tags':{'shop':'clothes','name':'Nearby shop'}}
+    ]}
+    x=parse_inventory(data,lat,lon,750,('O’Connell Street',))
+    p,b=x['places'],x['buildings']
+    assert business_count(p)==2 and len(p)==3
+    assert residential_count(b)==1 and len(b)==2
+    assert 'Private label' not in b.to_string()
+    assert 'Mixed use (explicit tags)' in b['Building category'].values
+    assert p.loc[p['Mapped name']=='Example Cafe','Street match'].iloc[0]=='Address on street'
+    assert p.loc[p['Mapped name']=='Nearby shop','Street match'].iloc[0]=='Near street — address unknown'
+    assert math.isclose(mix(p,'Category')['Share of mapped records'].sum(),1)
+def test_empty_inventory():
+    from inventory import parse_inventory,business_count,residential_count
+    x=parse_inventory({'elements':[]},53.35,-6.26,750)
+    assert business_count(x['places'])==0 and residential_count(x['buildings'])==0
