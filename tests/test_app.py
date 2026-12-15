@@ -1,47 +1,34 @@
+from datetime import date
 from pathlib import Path
 from streamlit.testing.v1 import AppTest
+from visual_cases import CASES,PHOTOS,file_page,image_url,news_search
+
 APP=Path(__file__).resolve().parents[1]/'app.py'
-def test_app_start_and_guide():
-    a=AppTest.from_file(str(APP),default_timeout=120).run()
-    assert not a.exception,[e.message for e in a.exception]
-    assert any(m.label=='Planning applications' for m in a.metric)
-    assert next(m for m in a.metric if m.label=='Mapped businesses').proto.help
-    a.button(key='open_guide').click().run(timeout=120)
-    assert not a.exception,[e.message for e in a.exception]
-    assert any('How to use me — Urban Intelligence' in m.value for m in a.markdown)
-    next(b for b in a.button if b.label=='Load City Quay example').click().run(timeout=120)
-    assert not a.exception,[e.message for e in a.exception]
 
-def test_public_data_fixture(monkeypatch):
-    import pandas as pd
-    import sources
-    a=AppTest.from_file(str(APP),default_timeout=120).run()
+def test_start_and_all_examples():
+    a=AppTest.from_file(str(APP),default_timeout=30).run()
+    assert not a.exception,[e.message for e in a.exception]
+    assert any('City Explorer' in t.value for t in a.title)
+    for key,c in CASES.items():
+        a.button(key='case_'+key).click().run()
+        assert not a.exception,[e.message for e in a.exception]
+        assert any(c['name']==h.value for h in a.header)
+        assert any('What could be done?' in m.value for m in a.markdown)
+        assert not a.slider and not a.number_input
+def test_guide():
+    a=AppTest.from_file(str(APP)).run()
+    a.button(key='open_guide').click().run()
     assert not a.exception
-    fixture={'features':[{'attributes':{'PlanningAuthority':'Dublin City Council','ApplicationNumber':'FIXTURE-1','DevelopmentAddress':'City Quay','DevelopmentDescription':'8-storey apartments','Decision':'GRANT','AppealDecision':'REFUSE'},'geometry':{'x':-6.2528,'y':53.3468}}]}
-    def mock_plan(lat,lon,radius,days,cap,date_mode):
-        return sources.parse_planning(fixture,lat,lon,radius),{'source':sources.PLANNING,'retrieved':'fixture','possibly_truncated':False}
-    monkeypatch.setattr(sources,'planning',mock_plan)
-    import inventory
-    monkeypatch.setattr(inventory,'inventory',lambda *args: (dict(places=pd.DataFrame(columns=inventory.PLACE_COLS),buildings=pd.DataFrame(columns=inventory.BUILDING_COLS)),{'radius':750,'retrieved':'fixture','source':'https://www.openstreetmap.org/copyright'}))
-    monkeypatch.setattr(sources,'derelict',lambda *args: (_ for _ in ()).throw(ValueError('fixture provider failure')))
-    next(b for b in a.button if b.label=='Run live research').click().run(timeout=120)
-    assert not a.exception,[e.message for e in a.exception]
-    assert next(m for m in a.metric if m.label=='Planning applications').value=='1'
-    assert any('FIXTURE-1' in x.value.to_string() for x in a.dataframe)
-
-def test_click_example_loads_local_directory(monkeypatch):
-    import pandas as pd
-    import inventory
-    def local_fixture(lat,lon,radius,streets):
-        obj={'elements':[{'type':'node','id':123,'lat':lat,'lon':lon,'tags':{'shop':'clothes','name':'Example shop','addr:street':'O’Connell Street Upper'}},{'type':'way','id':456,'center':{'lat':lat,'lon':lon},'tags':{'building':'apartments','addr:street':'O’Connell Street Lower'}}]}
-        data=inventory.parse_inventory(obj,lat,lon,radius,streets)
-        data.pop('street_geometry_found')
-        return data,{'source':'https://www.openstreetmap.org/copyright','radius':radius,'retrieved':'fixture','possibly_truncated':False}
-    monkeypatch.setattr(inventory,'inventory',local_fixture)
-    a=AppTest.from_file(str(APP),default_timeout=120).run()
-    assert not a.exception,[e.message for e in a.exception]
-    next(b for b in a.button if b.label=='O’Connell Street').click().run(timeout=120)
-    assert not a.exception,[e.message for e in a.exception]
-    assert next(m for m in a.metric if m.label=='Mapped businesses').value=='1'
-    assert any('Example shop' in t.value.to_string() for t in a.dataframe)
-    assert any('Apartment buildings' in t.value.to_string() for t in a.dataframe)
+    assert any('How to use me — City Explorer' in m.value for m in a.markdown)
+def test_case_data_and_attribution():
+    for key,c in CASES.items():
+        assert c['photos'] and c['buildings'] and c['news'] and c['ideas']
+        for p in c['photos']:
+            photo=PHOTOS[p]
+            assert photo['credit'] and photo['year'] and photo['license_url'].startswith('https://')
+            assert file_page(photo).startswith('https://commons.wikimedia.org/wiki/File:')
+            assert image_url(photo).startswith('https://upload.wikimedia.org/wikipedia/commons/')
+        for a in c['news']:
+            assert date.fromisoformat(a['date'])>=date(2021,12,15)
+            assert a['url'].startswith('https://')
+    assert 'after%3A2021-12-15' in news_search('Dublin',date(2026,12,15))

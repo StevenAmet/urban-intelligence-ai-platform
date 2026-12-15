@@ -1,30 +1,31 @@
-name: Publish worked urban scenarios
+name: Cache licensed city photographs
 on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['engine.py','cases.py','research.py','generate_examples.py','requirements.txt','.github/workflows/examples.yml']
+    paths: ['visual_cases.py','prepare_photos.py','.github/workflows/photos.yml']
 permissions:
   contents: write
 concurrency:
-  group: urban-examples-main
+  group: city-photos-main
   cancel-in-progress: true
 jobs:
-  report:
+  photos:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7.0.1
       - uses: actions/setup-python@v7.1.0
         with:
           python-version: '3.12'
-      - run: pip install -r requirements.txt
-      - run: python generate_examples.py
-      - name: Publish
+      - run: pip install requests pillow
+      - run: python prepare_photos.py
+      - name: Publish available photos
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add examples/RESULTS.md
+          git add photos/
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "docs: publish calculated urban scenario examples"
+          git commit -m "docs: cache attributed Commons photographs"
           git pull --rebase origin main
           git push origin HEAD:main
