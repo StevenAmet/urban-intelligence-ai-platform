@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "last_attempt": "2026-12-19T14:05:47+00:00",
-  "last_success": "2026-12-19T14:05:47+00:00",
+  "last_attempt": "2026-12-20T14:28:50+00:00",
+  "last_success": "2026-12-20T14:28:50+00:00",
   "sources": [
     {
       "source": "National vacancy & reuse",
       "status": "Retrieved",
-      "matches": 39
+      "matches": 38
     },
     {
       "source": "National planning",
       "status": "Retrieved",
-      "matches": 37
+      "matches": 35
     },
     {
       "source": "National housing & commercial",
       "status": "Retrieved",
-      "matches": 27
+      "matches": 29
     },
     {
       "source": "National transport & streets",
       "status": "Retrieved",
-      "matches": 54
+      "matches": 56
     },
     {
       "source": "Dublin & eastern counties",
       "status": "Retrieved",
-      "matches": 30
+      "matches": 31
     },
     {
       "source": "Southern counties",
@@ -41,7 +41,7 @@
     {
       "source": "Northern counties",
       "status": "Retrieved",
-      "matches": 23
+      "matches": 21
     },
     {
       "source": "Irish Examiner Ireland",
@@ -58,6 +58,48 @@
   ],
   "items": [
     {
+      "id": "f082064f32c42eb62772",
+      "title": "New DART Depot and extension of DART+ to Kilcock: Railway Order Application Lodged",
+      "publisher": "Irish Rail",
+      "published": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOQ0JLV2FGWTRzYTl3OVdEX2swMTNvWkNwa0tlTjRLWWVoc0JsQVZyWUctbHFDNFpZa0VmUUJaYVo0R1dJT0dvYXdWX2xwLUZvZ0J1VmxMYXRDQXFjZkJUS25OaEpwOGpTcnlvaA?oc=5",
+      "locations": [
+        "Kildare"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "81871e53373f7363a7ca",
+      "title": "Council takes ownership of 24 derelict homes in Tipperary estate after CPO process",
+      "publisher": "Irish Independent",
+      "published": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOalF4dTViSjJsd0x4dlY2ZllkdWd1VEJyUE9YRmRuV3B5T3VIY0w5TW1acXhKZWRHMUJELVJhck9DQ1ZsYV8zVDJlTmZHdkJ2eUxEUFBFOHVsR29reE5wZ3JJNzBCSEVLaW85dmEydFlFU2RTajYxZC1IdmlYeC1ySDBRanQ5WWtCSkQ5NkdzLXJEQ1pkeVowTFlDNk1PYUNQeXU3NEFuZFZCS3RMZGJ2UGxqb1hqNG40NHZqZ000MWFxMm9ndkZSRDVZZUlBTlB2bmdHSkVmU1VpdDA?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Dereliction & reuse",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "66f07e071d2a41a9560e",
+      "title": "€2.9m plan to bring 11 long-derelict homes back into use in Portumna",
+      "publisher": "Galway Bay FM",
+      "published": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObUNCRG1EMXFKNDVUamY3dWxUVTVONEd4eDN2Q3FVQ01MUjRncnJ0elJRc0VZUGZVNFQzOVlIZFBJZlBCc1BXbEZZdnBxUDFJVHdkT2hHcU5TRF9VQWlmMXFrMU9yOUVVMW1pQkhRTElBclhZTG9mNGw5d3MyRVhYdUNQYkNSdUVEU0dORVFwTWlvVmd0enFoYjlGOURxOEtwVG5RVFBoS0J5bGdLMm9fOThBRDZnUWVYSE1zR0tuY1ZCaTZO?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "e14a5135d2e1115826c0",
       "title": "An Irish resident claimed squatters' rights over three derelict council houses next door; under a settlem",
       "publisher": "The Times of India",
@@ -66,6 +108,18 @@
       "locations": [],
       "topics": [
         "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "c9abc00448167cbe6d3a",
+      "title": "Mixed Results For Irish Players At World Darts Championship",
+      "publisher": "Kfm Radio",
+      "published": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZmdiRU41SXlobnF5anZ1YnlRQWI2UGI3Q0h6VFZDcVY4WU9IdGIxakRDMnBtZlM5ZThmU3Y0SDZ4cjB0WDVmMEk3ZUZpc3NVMWt0X2lleHBDZ3dBUllkLTZ3TThEeVU4WHRmaUl3eVdZbFZkR0tZSjZSUE9wdGZoNHN6QThPSzEtd3hrb1hadndYelhJTWlVU1lGV3FpZw?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
       ],
       "kind": "Headline research lead"
     },
@@ -94,6 +148,18 @@
       ],
       "topics": [
         "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "27b9530f84a2f7553a85",
+      "title": "‘The system is broken’: How Ireland’s apartment solution fell apart again",
+      "publisher": "Business Post",
+      "published": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWl4ZDdGNk9fd1lEeTd4UF9qZ1I3QXFWYWpjeFpGMklNdHo4YkVIUWswNy10emdBMXRPZlhoVGRmWnpZeDRhS3J1NlpmczFfSU5SVkdfNnhweXRwV1Byc2JOYXQ4azJfTTA0YVhaVTdFMUdMcnk4NDl1aFphMTNRX3ZMcEYzQURDWnZRc3d3YXlyY2lCVnBjMWpDalZoVXNjTlBlQk1GUXBlYzlC?oc=5",
+      "locations": [],
+      "topics": [
         "Housing & mixed use"
       ],
       "kind": "Headline research lead"
@@ -174,6 +240,20 @@
       ],
       "topics": [
         "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "db1baf7300952c9eeab9",
+      "title": "Offaly County Council buys derelict property in Birr",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSUpzanhvOXUxbURPa2luVTVHRFBSX0JwU2dsYm5OcWJwd0I0RkFSemdvVGhBWktBR01QMmRHTXNjSTktRUlmc0dZYmdiZ3ZsUV9kdXVna3FCdE42TzA2ZlRIUnFoaTgzRDk4RkRsQlh6NU1yNDZoSUo5UmhnU2V1MEJWcDEzXzBDMU9TNl9Yb1dsZUpfemwzaFdnckYxWVFQZnFxa3FQX2ZFNE9uQ3c?oc=5",
+      "locations": [
+        "Offaly"
+      ],
+      "topics": [
+        "Dereliction & reuse"
       ],
       "kind": "Headline research lead"
     },
@@ -803,6 +883,20 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "8cee5f0ed1111886e7e3",
+      "title": "New owner parks up at €37m Dublin mixed-use campus",
+      "publisher": "Green Street News",
+      "published": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMnBNb3JSOHhPSjBFZnhNaXoyMTEtNXJsdHZ6dDY2TnplbnBGTEdXSGJ1NEpNSFlLVjNOT3dkaGF4MFNRMXFqaDhWVkN1dEpQQl9fZzRHdzE1TjRHOEdPY05HSVM1c041MHh0Q21yT2RMbnlNX1ZEUlBaR1czRWx0QVlaN2pZcng0NUNIWXJENzc?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "8aed6344451dbb5d7bfa",
       "title": "MetroLink advances monitoring contract procurement",
       "publisher": "The Tunnelling Journal",
@@ -883,6 +977,20 @@
       ],
       "topics": [
         "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "5ae7abd1f18f0d5bf888",
+      "title": "Public lighting investigation due for entrance of this Kildare housing estate",
+      "publisher": "Kildare Live",
+      "published": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRGlEMnNONmduZDF5MmlkWjRIZ0ZIM0VKb3hmU3BGTDBUVjM4STZRaXdEX2xNNWZORkZXWHg2RVhPRmJHd25TMHlubFZaN0g3TjNVLVFHYzZCc09JX2pUWW1idUNCRHNTTUFZeHVfTFlRWHhqNEFOT2FNX1JSMHJBYTBXQmw0QVA4aTJJRzBkMF9teWduMXNRUGhRZDNWRkJxazFLaE1hRmVMT1BRaGVOX3E5RFc5ZnRGWTlNQ0VOOVFQQQ?oc=5",
+      "locations": [
+        "Kildare"
+      ],
+      "topics": [
+        "Housing & mixed use"
       ],
       "kind": "Headline research lead"
     },
@@ -1316,20 +1424,6 @@
       ],
       "topics": [
         "Housing & mixed use"
-      ],
-      "kind": "Headline research lead"
-    },
-    {
-      "id": "f082064f32c42eb62772",
-      "title": "New DART Depot and extension of DART+ to Kilcock: Railway Order Application Lodged",
-      "publisher": "Irish Rail",
-      "published": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOQ0JLV2FGWTRzYTl3OVdEX2swMTNvWkNwa0tlTjRLWWVoc0JsQVZyWUctbHFDNFpZa0VmUUJaYVo0R1dJT0dvYXdWX2xwLUZvZ0J1VmxMYXRDQXFjZkJUS25OaEpwOGpTcnlvaA?oc=5",
-      "locations": [
-        "Kildare"
-      ],
-      "topics": [
-        "Transport & public spaces"
       ],
       "kind": "Headline research lead"
     },
@@ -1890,6 +1984,20 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "1732422741d8f2f8af3e",
+      "title": "Plans lodged for 94 new homes and a crèche in Tipperary",
+      "publisher": "Irish Independent",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaGVGMHlLZ2trVmtIR084YktzSjhieDlReEdNUmtmWThuay1rdEJ0VmFZcHJLZ2dTTktyYUlYQ1I5TGZUTWZac1dwV3ozRFJlaHhqMUdVTTNrOG1qdkJIRmQ4ZEQzQjlDZm1ISlk4ZWJyTkxZdU9vajFTT2otVmp0Ul9lcVZORUdvUzBVZzlFRklfU1IxZTI4ZjdIc3VYajNha2c3ZFh6Unl2RERsU3NjczVLUGVoTjA?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "0e20300bfa063f3eb3c1",
       "title": "Ardstone and Tuath in €157m deal to build 351 social and affordable homes in Cornelscourt",
       "publisher": "The Irish Times",
@@ -1973,7 +2081,7 @@
       "title": "Thurles And Co. Tipperary Set For Major Crackdown On Derelict Properties In 2027.",
       "publisher": "Thurles Information",
       "published": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSElEZXRTUWZ3MVJPeFc3VmkzbmU2aDlDR1ZraFZ0dnVKWnAxZm9BLVhUMS1TTDEwWXZpQmNfQ3Y4YkRmUGNhbnZjd1BGMDJQZWM1VWd2akNZZVVNVnlqQUNraFRDNzVFcUdTZ2ZIRlVObTlJVnlxbGpXc3hEZ0RYeURwdlZqSkJvU0daZjdGM0o3Y0tCbnVOZjNrbjVKNkEtMElTbWEwSllHZ1N6eHVPUUFVTFkxVnkwLXhhcTQyTU5PR2xMSmQyTEx5cw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObHN0YjdNa2ZLclk4czBpNEU5WXVwT0Fzek1vQ0hOQW5qOExXMVFwMXVxOWRkLVlBWlBuRkJGbjBuazhaeE45UkRhYVI1QUdEbEgxc3VjeHpyVnVDcmd0dXl6cmItaTFMTG03dExaeVF3X0cyX2xmMnBmVWJ6UzVGU3FiWlAzendQbTQwU2NHbEduY3dTNmZsOU5CTDRCYVMzY0dJaGxQYmt5Z3AzdFJnSjdKQ1dzZkk?oc=5",
       "locations": [
         "Tipperary"
       ],
@@ -2141,18 +2249,6 @@
       ],
       "topics": [
         "Housing & mixed use"
-      ],
-      "kind": "Headline research lead"
-    },
-    {
-      "id": "ca2679f6299551f28ed8",
-      "title": "Fire Erupts Inside Irish Pub In Downtown Houston High-Rise",
-      "publisher": "onscene.tv",
-      "published": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQenFrQlFVbFhWcWVwWnpXZzhHczd5QVRTYURNemNIQkdXbmJJbUV2YnE5d0xOYzViWTd5QnhkTUVVWXRVbGhSbk5hRk5PUzBYczNCZ3AxOXdieURPdUI1YmxfTGNORTZCa0thSUxPSzFaaGp4MDV4ZUM0RlBkTDhING8tVkk?oc=5",
-      "locations": [],
-      "topics": [
-        "Planning & development"
       ],
       "kind": "Headline research lead"
     },
@@ -2363,7 +2459,7 @@
       "title": "Man who smashed Luas windows during Dublin riots jailed for two years and nine months",
       "publisher": "Irish Mirror",
       "published": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdUdZVmZHSjVNbmxsVXhQUFpfd2l2Wi13eFNWNFJ3cFoyZS1qeXFsUWY3cHhnNXF6TG9kVElDbTJEY3NUMDB4MEk0UWFoWktrQmZNZ2oxUDZseE1hdlNaSVFXZ1pVLW9BS3ZhdFZ1bjhwNGlnSHU1V2tydkVKYjBRbFROSTN5dm8?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdUdZVmZHSjVNbmxsVXhQUFpfd2l2Wi13eFNWNFJ3cFoyZS1qeXFsUWY3cHhnNXF6TG9kVElDbTJEY3NUMDB4MEk0UWFoWktrQmZNZ2oxUDZseE1hdlNaSVFXZ1pVLW9BS3ZhdFZ1bjhwNGlnSHU1V2tydkVKYjBRbFROSTN5dm_SAYwBQVVfeXFMT0pEeW54SVNUSV8xRDhBbXlPVUxfb0NIMHQtSzJlZU1RSnFsaFlIOHFPOTJ1NWhabGJuWW1mNUJpUEs2SnV3cE1fZ0JVTjRTNUtYR0hmM0FJb3VsbjFjSXRZdnIxVlVxZzhtZkg4Z0ZnX0FWMFZrN0tnUEpLdm9fMVBJQ3ZVNnNoYk1FOGc?oc=5",
       "locations": [
         "Dublin"
       ],
@@ -2529,6 +2625,18 @@
       "locations": [
         "Carlow"
       ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "ca2679f6299551f28ed8",
+      "title": "Fire Erupts Inside Irish Pub In Downtown Houston High-Rise",
+      "publisher": "onscene.tv",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQenFrQlFVbFhWcWVwWnpXZzhHczd5QVRTYURNemNIQkdXbmJJbUV2YnE5d0xOYzViWTd5QnhkTUVVWXRVbGhSbk5hRk5PUzBYczNCZ3AxOXdieURPdUI1YmxfTGNORTZCa0thSUxPSzFaaGp4MDV4ZUM0RlBkTDhING8tVkk?oc=5",
+      "locations": [],
       "topics": [
         "Planning & development"
       ],
@@ -3055,6 +3163,20 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "eaf5ac22741a7b886b70",
+      "title": "Dublin Chamber welcomes €175 million for regeneration of O’Connell Street and surrounding areas",
+      "publisher": "Dublin Gazette Newspapers",
+      "published": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUFlYLVNLU1hxbjFGSmJSVUVOVnRwcGlMSmpwTFZXZjlBNnFJRFlBM0dWS0gyazViWC1aYTdILTRHOERUakxzLTFHVlUwaXBZZnFJSXFiUElLUTU4RU9MVktTYl9ZQVRhQU5kV2t2LWQ4SHhRR011Zy10aWpfcWdOLXFlbHRZSlhhVUowaVlSZ1FQa3oyNzJla0hVSUZFZXlNdUhRTVQ3X2hMSUM3VVhqT2NxbU1idFVzVXh2a1VOVEM2Z1lkQ1FFTDBpTV9FeFNBN0s0eG8wdw?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "d84638c9cb974d295511",
       "title": "Spacious family homes and new apartments to replace long-derelict Cork convent",
       "publisher": "Cork Beo",
@@ -3465,6 +3587,20 @@
       ],
       "topics": [
         "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "76843315aeeb960dbdf6",
+      "title": "The Dublin city centre sites that will benefit from €175m regeneration fund",
+      "publisher": "Business Plus",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yZFhhb2pkNmg4dzZ1Q25teDI2aWRuOUNpNGh0akJnMi1FNkxRYVBGRVktLWktOWRRc0VXUk9pWFZ0QnRza2t2LThPWU5nbzdyTW14d1pTRTlvVzFVN1RhV0UtdTFNQ3VXWVQ4bjlPQXhNOExSbG5hUHJ3NHY?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Property & regeneration"
       ],
       "kind": "Headline research lead"
     },
