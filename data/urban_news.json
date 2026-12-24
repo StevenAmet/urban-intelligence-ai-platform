@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "last_attempt": "2026-12-23T15:45:59+00:00",
-  "last_success": "2026-12-23T15:45:59+00:00",
+  "last_attempt": "2026-12-24T15:40:45+00:00",
+  "last_success": "2026-12-24T15:40:45+00:00",
   "sources": [
     {
       "source": "National vacancy & reuse",
       "status": "Retrieved",
-      "matches": 37
+      "matches": 35
     },
     {
       "source": "National planning",
@@ -16,33 +16,32 @@
     {
       "source": "National housing & commercial",
       "status": "Retrieved",
-      "matches": 33
+      "matches": 29
     },
     {
       "source": "National transport & streets",
       "status": "Retrieved",
-      "matches": 44
+      "matches": 37
     },
     {
       "source": "Dublin & eastern counties",
-      "status": "Unavailable",
-      "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28Dublin+OR+Kildare+OR+Meath+OR+Wicklow+OR+Louth+OR+Wexford%29+%28derelict+OR",
-      "matches": 0
+      "status": "Retrieved",
+      "matches": 27
     },
     {
       "source": "Southern counties",
       "status": "Retrieved",
-      "matches": 33
+      "matches": 29
     },
     {
       "source": "Western & midland counties",
       "status": "Retrieved",
-      "matches": 36
+      "matches": 33
     },
     {
       "source": "Northern counties",
       "status": "Retrieved",
-      "matches": 22
+      "matches": 25
     },
     {
       "source": "Irish Examiner Ireland",
@@ -126,6 +125,18 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "bb25d21e3d7263514636",
+      "title": "Irish darts star raises concerns over new Ally Pally after defeat",
+      "publisher": "Extra.ie",
+      "published": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5M29VMXUxOHZWdnZoT0F1TG1vM3lZNTFjOEFyYmdlS0tSRkM3QVBHendfN0NsUDNJeGlwT3BrTWlmNDJJLUxEOGhIY1hxVHJCeHJqczc0SFJLTVZ6QlNFNENucTN3T3ZkS0lEVy1oZnFlVFJjempZ?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "b3c0b8697f2bc8837d94",
       "title": "Council call for update on derelict and vacant sites in Athlone",
       "publisher": "Westmeath Independent",
@@ -134,6 +145,18 @@
       "locations": [
         "Westmeath"
       ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "b120c04c3581993a0f42",
+      "title": "Counties ‘entitled’ to ‘own’ derelict property tax",
+      "publisher": "Anglo Celt",
+      "published": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa195RGlRWmxqcGJBZjVYVkFZdk93SkJaWXltLVNCY3dBeVpoUWZna2dQS0pYVG9Za2gzLWRISjY2TmNWdUt4REdUOG5MRW14YnExa2hsNUg3VFdCZHpPZ0JJZWdFOXA5SE5QMFQzR2pLZVpGT0hIekxmZ1RLRmJLSzBVSFVoM0pjdGJv?oc=5",
+      "locations": [],
       "topics": [
         "Dereliction & reuse"
       ],
@@ -167,6 +190,48 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "61609631af2a3835289f",
+      "title": "Planning Approval For 127 New Homes And Crèche In Wexford Town",
+      "publisher": "South East Radio",
+      "published": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaldsMlk1c3F6WU5RWlhvQ3llak5maG5iNFUwVVFsdHRVc3RyYS1MRUpqQk94TDNfNl9ZTkFBUXJ1NjY4WG1uNGkzTXktVEZSODd3eXBNSzRfa2xBb1Y4Mzl2UmhQYWpFV0F0Ujd6a0xDTFMtelNydy1ZbzNvSXJVcFhreW5uaUZ3TXNRdklIaUVfdE9SSmtkeUZRS2RZQ2hBT2ZfaGVRdnRRQQ?oc=5",
+      "locations": [
+        "Wexford"
+      ],
+      "topics": [
+        "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "43b5ebc0bda23d23ad6b",
+      "title": "Green Light For Redevelopment Of Former Centenary Stores Nightclub",
+      "publisher": "South East Radio",
+      "published": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGZ2TjZPTTBFS0s0XzR0anhJVHRnSWZ3aXdqUmVJdmNtZDlpWm5valRLQXIwb05mOVk3WGV0MVUwUEpINWluWTRtQTlzdjA5ZHBkYzM2WnNhSXpyUmxsLUxaZVgzVnk1anYzbmh6TFZBU0JrNHRYZUllR0lnT3dCcF9uc3NXdjY5U2xBYWJudEx3WjZ5eWxHdV92dkVhZ0NEQzB1WUhqV2xMWEVzelVv?oc=5",
+      "locations": [],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "3d134e52b66d497336a0",
+      "title": "Plans for 19 new homes at Dublin Road outside Dundalk",
+      "publisher": "Louth Live",
+      "published": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUmIxMXJubmlyT0dVTmlMRm0tTlFad3lYWW44UTFWRzBFUHBnUkxMVFA1Sll1XzVFNl9nMXlHY1FUTWZwUnFXVnZhaGd3VFhFNk8wMjF1dHhnbm5mcEhGSkZXOXRXemxSeDNpOEUxNXg4MGsxTlEyTmlFcllWUUpaaGlZT2I3bFA2VG9FNFUtWmpNVTNDemoyX2xZR2tzZw?oc=5",
+      "locations": [
+        "Dublin",
+        "Louth"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "1678230a3f8de566511e",
       "title": "Plans to convert former Wicklow pub into six apartments refused on appeal",
       "publisher": "Irish Independent",
@@ -177,6 +242,32 @@
       ],
       "topics": [
         "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "14f8f6d5764db8199022",
+      "title": "Planning appeals are lodged against two largescale solar farms",
+      "publisher": "Tuam Herald",
+      "published": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeWsyVzBfc3V4YmlMa09zSUJjRkVib1hUN3NrZ3FmbnNKRFdNQ050eGxTeWhWZ3AzT0IyRmY0dkVZSWZmaldlZWFGeXhTQmMwNU5jdWhFSkpIVWVmcnFwMHFQZXhMRk9jMHV6a2MyODkwbWdLYW1uRUZzNFBvRjZkVndUNkNIdkRFZ3NWVGhndE9UblJhdm1Xa1V1Z05KZzQ5YVE?oc=5",
+      "locations": [],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "0fb7d0388f1ca35a9665",
+      "title": "Emergency services tackling blaze at derelict licensed premises in Co Down",
+      "publisher": "Belfast Telegraph",
+      "published": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWEh5bnN5bHJvOWhpQW1fVzExX0VzQzlLWVhmWlR2M0Z0eHhOeDhlaV9oSGoyUXhhVWNiUlZIX3kxbTUzVjNGTEFtcnlqZGE0QTNqcTFTUVRHQWVILUM3bzA3NGtUdEtYcjJUaEFoM1YtTExxRE1vNjgyOVAwTlEwTFh6WGEwMkdqZ21CM1hPcHVuUFBYRjM4aV9LbVQ2OTlVb184a3lxbVhwZTFjSjZmRjBRY0xKUnhvQThPTUhBWGg5UWhWVFhJWnN0QTNBcmxjdkFGUTV4V3MxMXl3Zk1MNjVB?oc=5",
+      "locations": [
+        "Down"
+      ],
+      "topics": [
+        "Dereliction & reuse"
       ],
       "kind": "Headline research lead"
     },
@@ -479,6 +570,20 @@
       ],
       "topics": [
         "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "3d7de32cb1e8e3471308",
+      "title": "Wicklow couple face repossession over mortgage dispute linked to €1.1m housing development",
+      "publisher": "Irish Independent",
+      "published": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOczhsYmFmS2lJQkY2OUlscEZBT2hOWkRkY3lDZmFNT3lyeHdoMWppN003SUl2UUtjNXdTcWNLdkUtTlFGWU1zUk1HWDZpUzlQWTR6RUs0Nm4wWUQtcTJKbTNGeE0xaTJxUmpMeVlIazRWR0dHeXNKcVJ5aTBVSExOaFJWMVZzNEdqXzhxUXZxVksyRXNKZUhRTWw3TUxfRzNXQ29UbkROQ2o0ZXRKZUE4UnNyV09IV2lDeFhqcE5XS1RBOEwzdE01QmNCRGh6aGRnZVl0RUcwandibzlSU0ZuX3lB?oc=5",
+      "locations": [
+        "Wicklow"
+      ],
+      "topics": [
+        "Housing & mixed use"
       ],
       "kind": "Headline research lead"
     },
@@ -852,6 +957,20 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "1c124684ea95ea201b9e",
+      "title": "Refusal upheld for ‘age-friendly’ residential development in Kildare",
+      "publisher": "Kildare Live",
+      "published": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT1dseWRmcFVqZFB0cWJ6ekVhNnA0UU9oRDZjTnN1VlYyOUkxNXM2NkRyQnRGX29nVXRuUjd4Q2JaRDBTRmV1U2c4SXhTeGlmanhxaF9uc3M2VUhqYUIzeWhKN1V1a0ZSNlJ2bXVabmhlcEp3a1pDamxHY2hsX2U3Qm9BUEJ4UGw4MHdNa2NfdGVpcVR1SUJrejZoakQ1cmJNSmVHbGlMQzNRQThxQWc?oc=5",
+      "locations": [
+        "Kildare"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "0e668bec719823548297",
       "title": "Planning granted for artisan farm shop between Ramelton and Letterkenny",
       "publisher": "Donegal Live",
@@ -887,6 +1006,20 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdm1jV0s1NzlFSUZUMnVHWGFJWExfcDFleXhlOXVMTW1GNUx1TmFzRElzcV9TU0hSeERBOWJvM3gxNEFTSmJTX0pORXNmdnFQVVUtWDEtS2hBckZKLWk0S3JBVTFCZGhjLU1MTDlXdjlQQndxeFpFQVNNbFlwLXVHcDhZOU1ZQUllaHJzcHg3X0k0VVhBdGZybkhBLV9yYlFHajlQZDVySzJyUms1YjhKSjg0cVBfUTBSS0xlRVFleUY?oc=5",
       "locations": [
         "Wicklow"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "c40d9e7121507a5d4ffe",
+      "title": "Louth County Council rules on Point Road housing plan",
+      "publisher": "Louth Live",
+      "published": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0V2RWFLczFqTEs2U0RMY0NLTnJwQW5WOU1lRC05LThiVFEwWHhLdGlSeHFDT0d3QWFTcjBabXVpRUtKT3g4enZvSGhGMURVX3J3SnRoa2hKdTYyMjgzWjBBZkgxZDd2ODZzbFhMOHFDdFUwaDFkZmw3b0VrY0RubGl2Qk9BWUpyRl9ER09NbXlZU0dFUkFneE1wY0d5QQ?oc=5",
+      "locations": [
+        "Louth"
       ],
       "topics": [
         "Housing & mixed use"
@@ -933,6 +1066,20 @@
       "topics": [
         "Dereliction & reuse",
         "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "4aeccba4d881b1bc0d70",
+      "title": "N ew Year Start for Newry Canal Repair and Refurbishment Work",
+      "publisher": "www.newrynow.co.uk",
+      "published": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX2ZfSkFPRjM2enhBUVZZNHhHR2NLc191ZEg2Q19ZVHFtRHg4eFRyVl9pU0Utc0Vyak00NWZ2ek1kRWh4SmVFVmIyYzRBMVZpUEs2dGxkZ0UxV19pak5oRndqM1dWLXkxZ091NHNPR0ktN283cC1COWJiQXd1blpPWFBrMzVvbGdQUnI5YVRYZk03Mk5laTYxLWdhMXllckxfdFNj?oc=5",
+      "locations": [
+        "Down"
+      ],
+      "topics": [
+        "Dereliction & reuse"
       ],
       "kind": "Headline research lead"
     },
@@ -1988,6 +2135,20 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "ede83cb38069dcd3db7f",
+      "title": "Belfast social housing: 19 flats backed at Dunmurry Inn",
+      "publisher": "Planning Geek",
+      "published": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LWGdobkR1QURZOEdVY0dvNDBpdC1EM0c1ek0yZGlyTm1HeGh4OGI4dUpWU2RGX25mM3luNjBGRnVpZEt4ZlpEODNDYUhnQWxTcnVNRWZzdF9GMHFzSDB5dUtHWHh4ZWZuQ1FrOTV0T3RfNDlNemZr?oc=5",
+      "locations": [
+        "Antrim"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "d04b41347591d5654472",
       "title": "Over 400 below-market rental apartments set to be delivered in Dublin",
       "publisher": "Extra.ie",
@@ -2765,6 +2926,20 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "473a218d2e5d0471ea23",
+      "title": "Bertie Ahern calls for Glasnevin Metrolink station to be named after the Brian Boru pub",
+      "publisher": "The Journal",
+      "published": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qMmtHdmNZR1UtMVdubFNPcTh6QXZROU95ODR3QTNmVllpZUtOZnhva1ZteFBCSTlfcjJEVERhZEdaYkpxMHpfUktuNEhfM3k3RktBMnZDdHlVczRjMUdXc0ZxOTlETmpKUnYwalJDS0dVYWxBTnc?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "43d9698433dfe4a99dcc",
       "title": "Planning permission granted for 6 homes at Catherine Street",
       "publisher": "Newry.ie",
@@ -3106,20 +3281,6 @@
       "kind": "Headline research lead"
     },
     {
-      "id": "473a218d2e5d0471ea23",
-      "title": "Bertie Ahern calls for Glasnevin Metrolink station to be named after the Brian Boru pub",
-      "publisher": "The Journal",
-      "published": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qMmtHdmNZR1UtMVdubFNPcTh6QXZROU95ODR3QTNmVllpZUtOZnhva1ZteFBCSTlfcjJEVERhZEdaYkpxMHpfUktuNEhfM3k3RktBMnZDdHlVczRjMUdXc0ZxOTlETmpKUnYwalJDS0dVYWxBTnc?oc=5",
-      "locations": [
-        "Dublin"
-      ],
-      "topics": [
-        "Transport & public spaces"
-      ],
-      "kind": "Headline research lead"
-    },
-    {
       "id": "443acc5ab7fbfc24fc55",
       "title": "TII launches Luas Lucan public consultation",
       "publisher": "Dublin Gazette Newspapers",
@@ -3192,6 +3353,20 @@
       "publisher": "Big News Network.com",
       "published": "2026-12-11",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX3FYRU42aWZELXhybGRGX3BUNFh5NW5nUUVDQllDVVc3SVpWWDNVN1E3OHI3ajcza2gxdnJfaTBINjQ3eHZiVnpzLWJ5VHo0NmEzVzJPb0xUOGtNQ3lFMlZhYXFBNlllRHpzVE43ZDJXX2ZLZy1LZjJFSTk2N0MycEF3Y21qbHduQ2tBXzJkVE8yWWl5Qjl5VUwtOUJOeWxZQmYzbE5qVWxsckk?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "c085352ace1c64835222",
+      "title": "Dublin pub hopes MetroLink station will carry its name",
+      "publisher": "irishsun.com",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObzRhSkh0UkZnTHU4em1UXzJVSzYwMmNxN09QemFBd09BYVBGdF9JSUNjZXd3U0FoY3RvOWRTRnJ6UlN5b1U2bFh2R3EwUVVuaUJVckE1emhRYzRJb1ZEckVsNGFiUTdJTWxhU0hHNmRZRHpiTjEtTnRzbFgzMURSTmxjNXZxVTZQSnMzQ0hDc0R6X0xZbVF6VWhB?oc=5",
       "locations": [
         "Dublin"
       ],
@@ -3440,6 +3615,18 @@
       "topics": [
         "Dereliction & reuse",
         "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "3da1b26c2d019a7661cb",
+      "title": "The night Luas is back tonight for Christmas revellers",
+      "publisher": "The Journal",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX1VEdUtuQjBoLS1DOEtDMUYxNi1RSGg1aDZWcTllVEF3ZzY5eXc0RVZhQjdXbHNqdER4RVZKSGw3dHFhYk5jQTl0SnRIV2luYWZJTThtMjgwRzRDSmZBSTNPV3hhWEdyUmhmbU9LNzRRM052cmlab01CMnZob3N1bVVZVnlXNEthcUdmb1pMdEpNY3FMcnEwMkV0VFlNSGczeGFLNUlsYmlsanRaUlhxYkZyc2VBZGhtVlFF?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
       ],
       "kind": "Headline research lead"
     },
