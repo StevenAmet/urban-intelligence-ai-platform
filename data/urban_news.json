@@ -1,47 +1,47 @@
 {
   "version": 1,
-  "last_attempt": "2026-12-24T15:40:45+00:00",
-  "last_success": "2026-12-24T15:40:45+00:00",
+  "last_attempt": "2026-12-25T15:41:16+00:00",
+  "last_success": "2026-12-25T15:41:16+00:00",
   "sources": [
     {
       "source": "National vacancy & reuse",
       "status": "Retrieved",
-      "matches": 35
+      "matches": 32
     },
     {
       "source": "National planning",
       "status": "Retrieved",
-      "matches": 30
+      "matches": 27
     },
     {
       "source": "National housing & commercial",
       "status": "Retrieved",
-      "matches": 29
+      "matches": 28
     },
     {
       "source": "National transport & streets",
       "status": "Retrieved",
-      "matches": 37
+      "matches": 33
     },
     {
       "source": "Dublin & eastern counties",
       "status": "Retrieved",
-      "matches": 27
+      "matches": 22
     },
     {
       "source": "Southern counties",
       "status": "Retrieved",
-      "matches": 29
+      "matches": 28
     },
     {
       "source": "Western & midland counties",
       "status": "Retrieved",
-      "matches": 33
+      "matches": 28
     },
     {
       "source": "Northern counties",
       "status": "Retrieved",
-      "matches": 25
+      "matches": 24
     },
     {
       "source": "Irish Examiner Ireland",
@@ -57,6 +57,74 @@
     }
   ],
   "items": [
+    {
+      "id": "6864cd7c2e1534793224",
+      "title": "Work on long-derelict Tipperary site to begin in January",
+      "publisher": "Irish Independent",
+      "published": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGgxMGJ6ZWZwYzhxejhVaEtXQWlYUVphNnJaT2h2d2tNMVRxSXJoQjNYY0JLemh5bmgyMmYyWkFCc2ZBaGV6WWZuVzBWXzRLNmZoUVQxVkxUUEdHRUhBemRybWJheVNRZFJWcXp6SERlRE5DUmxWVTQ2U3N5enNQVEoyWURzS2N4ZUFaR0FKVmFzWEhramhuZmt0Z255elk5dmlMRGZhblhPSkN5UWU4a2k2NXpaWFJ4?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "ed2529cc8b8e2e4c9cab",
+      "title": "New Cluid homes in Tipperary Town to be ready for occupancy in February",
+      "publisher": "Tipperary Live",
+      "published": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTjBLSFM2QmZ5aXEzY3JqQVhWY28wNzk4ZFdfVTZvUkN6MWxNUjJZUkZyOHBTdnVVMUdBbFkyQ3dLaktuMlZHR3ptZHJqSG52VjlzUS1KVjFDcGtzanBkLVlvanhsQkVPakdzTkV3THNxUXA3OWpxZXF5TGphZVBDV2N1WW1kY2VLYVFkYngtODBuYU16ZWl5eDdxREZoUjkwRXNLamk2a2QyVG05NFZadV92Yw?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "8611610188e7c48064bc",
+      "title": "Council is on track to meet housing targets for 2026",
+      "publisher": "westernpeople.ie",
+      "published": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRWRIb2tjNUlwNXRZdnpjOVppM201ekJuUm9razVfbV9jeE44TGV3T2dOR01IazFfR0pmVE1UWUk5NXRvdnZPOXRtZlRuS0hrWFZHNjFweTVyOHFxcUNoZC1yTlFCaUYzSmtFSHlHTGhCZEJ4QWFoNGc1am9LTl9iVU5Pb0Q2cVIwZ0tGVXRqeTE4SjZKZDJYOC1fYlR5N0U5ZjV6RkdvZ0c?oc=5",
+      "locations": [],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "4fc4752ead9b9667e84e",
+      "title": "Tipperary County Council denies issuing notices to farmers on derelict properties",
+      "publisher": "Tipperary Live",
+      "published": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbE1KUEd0V2RIR01NdzBxRVlHQWVIQ3JaalNrbFI3UDZob3VWdDhaWEJOQmU2YUZ5SUZNenlYRHFZNThnTExTQ2cxUU9uMDNBMGpwY1VVZVNkekw1QVpuV19nZmFVaWlJbzFvbnJ1WEFfcnB5T3RtWk5ONllfWHRHZnM4b1VpdmZSSkZoczVZSmpybHhvaUN3cmNlTmVSTVM4dVJWV3diMnJVVXhXTDVOVjJkeTBfcF9feXFJbDdwNy0?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "26022da0d4c2fb4ba079",
+      "title": "Plans unveiled for major housing development of 130 new homes in big Tipperary town",
+      "publisher": "Tipperary Live",
+      "published": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMXVUM3hYNTBfQldXSWlYZmhaV0NkcGhlRENtVGdOX0J1S2kxcHU2Q2VyZlEtNnlpSVduaEtCdVdVSmI3V1lhcXRiWktyaHhZYXZYMUluR2hxcEw5UElqdlFPeUxBdWtUdkctRmV1ekRXTklQa3EwZWNxODlBZUY0NHExX0N0VnRYYkQwMllOREhPVzQtQlVyak1mYVk3UUdwZG9LanZuajlKdHdVQlhFMnh0b3NpM2s2a1lfWV8ybFBteWs?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
     {
       "id": "fab2dbd53a7363ff61da",
       "title": "Audit of derelict sites continuing in Buncrana",
@@ -186,6 +254,18 @@
       ],
       "topics": [
         "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "686290a8a4729c48842b",
+      "title": "‘I’m named after Roy Keane, but I’m a Liverpool fan’ — Michael van Gerwen next up for Keane Barry at World Darts Championship",
+      "publisher": "Irish Independent",
+      "published": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNM1hlZllaYlZ0M1k4a2k4NnZKUG1jVlNEUk12SDdBUHVRWWkwTEpnd1VEbGpKbi1EZGJjZWEzcFV4VjRKb01YRnY3TkQxb3JIajJXMjI0bmN5SnFiUjRCRG5rLWNVd1BwOWx4UUIwWmVnay1UVG5Ga2J5RXhpSnF2OFZyX0tuX3BwSWlzemtLTmRkcXg4b19RQjhhbi1vZkhiZ1Zwa3dGNGRpc0owS2l4ZllUeEpzMFpGM2Z2ZEh3Q3loSjVzZm8yZzZvRGx5dlNvWDVLSHRDdmFjNW5YRlIwMGVsUm95SHFIMTh4d2w4RmVFSXNjbW9kS0tJejBXUjJRdXVKRzQ3S1JfbDVBRi1uVnd5TnpRUQ?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
       ],
       "kind": "Headline research lead"
     },
@@ -905,6 +985,20 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "4d2310497a14d60cc426",
+      "title": "Almost €50m in funding approved for 222 new cost rental homes in Ballymun",
+      "publisher": "Irish Independent",
+      "published": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZ3RZd0xaZ2NzalJJUTNrQWFWbGFUT3pCM0RpOEoxSkhDazExZVQ5NFNsMVp4M3RWYjlDYjJibXBUbTJKdEhCdVBrOU5EUjQ5NTFNODdqMFBodHpDYjN0N2lPeGR6NHpsOThwS1M4TE1WWGF2cDhSRDMwY2ZLU0hSLUUzSnNrQzBsZmxKaWtMTkpiQWhmZUpHcUdUNnpBSGNNdkdTUFFLcF9ZRVBxcFlqZHBYMGp6SlVCeWtINmwweEN2VDdjNU5Lc2dQQUhHdUh1SWt1NFVkbw?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "388c1aa44ebd9781a71d",
       "title": "Beau Greaves steals the darts spotlight and proves she is world-class",
       "publisher": "The Irish Times",
@@ -971,6 +1065,18 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "14b2bc5f0ad7bfbccd21",
+      "title": "‘I’m here to try to make money for my family’ — Willie O’Connor chasing big jackpot at the World Darts Championship",
+      "publisher": "Irish Independent",
+      "published": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQY2RtbFhIaUZHZHg5SGJfbG11T3NnU3Q4dnhaYlRnQ0JfV1BhcExuY1VfY0tQYU9qSXN1bHRpOHN6WnpCbWY4OGw0RUMwZjJKQkpwbGc4RDRSM01TNU9sMzJaS0VncjYzeWxrSWsyTEFDSmtGRUZYaGZ5UVM5WTBBdkFvajlscXI0elgxRUNJcHhGT0s1OTdQTS1BN20weHVRWUs2OEJ6eWtrc1Q4OXE1SmNVXzVTWUdQTVFOd1dTWTFEbTZtQjZINWZoT3RiVkthcVRGdlhFOFN2b2pQUHpvUDZFWHp3cnZFb2ZPc3pxN3g5bXFvOUlXOVNhR1g0Q3JDT0xYVHFJeE92dw?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "0e668bec719823548297",
       "title": "Planning granted for artisan farm shop between Ramelton and Letterkenny",
       "publisher": "Donegal Live",
@@ -981,6 +1087,18 @@
       ],
       "topics": [
         "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "0e5cebd84b592fd46bdf",
+      "title": "Willie O’Connor bows out of World Darts Championship as Rob Cross marches on at Ally Pally",
+      "publisher": "Irish Independent",
+      "published": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPc1FmNUdhcmxiVkRvWjloREExamI4dUtxX2VxcjZCSzBva1ZJN25lMWY4RExUczV6ZGdjLWRHYWVOMFZBSm8xZnVmWHpUeC1zckRjM2ZqNWlEemFiNjMyNmhGUS1pRzM2enNuSXdCZmtrWk9Wd1pVLVlKUF9iU1RrQzI5NlRwbFpvVFMza3IzTkZrZlB6MGY5RnE4NDIwU1ZlM3ZyWjhxQXFXNzhuWEExT0F1YTRvald5S29sT1RoODZBNXNwcEh3dXYzQmlIdEx3c2g2eTJ1Mk1qazJMZU1SV1FNQVpfVGprR3RZeHp0WQ?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
       ],
       "kind": "Headline research lead"
     },
@@ -1121,6 +1239,30 @@
       "topics": [
         "Planning & development",
         "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "5cff0e456dfbddbc7082",
+      "title": "World Darts Championships — Day Nine: Noppert hits ‘Champagne shot’, as Chisnall also makes second round",
+      "publisher": "Irish Independent",
+      "published": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcWRyU0VMT2RyY19UcGtqeDM5VVp1Y3F2NllZUHA4QlJXYkRyU0MtR1VmUk4xcXB1cVI4OS0xUmlYcllXaWRpSWtxeG5xQnM4OVNSZXZWbThlcjM1Ul9hcWptOGlxUmhHZnRLek12LVQzQ21lMmo3OTJzTWlONjNKaTgzOGhQeUk0d0dQYWZhNlUyX0did0hpTUI1S1MzYTJzeXR4MHVMZm1sckZVTEdac1Uzb09oYW5zTG4tTXA1RTVidG43bFFGb2M3M01PZ0Y0N1BYWXNhc0ZKR084eVpGMUVfSU1FdjhrN3VIOWphMlpQQ1FzV1ZoY1pTOA?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "4958a132adee337ed3eb",
+      "title": "JP McManus had never seen the like of it — a night at the darts is an experience like no other",
+      "publisher": "Irish Independent",
+      "published": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSEVJS01qN3VWRGE0TTRTTkhBZkNiU216NTlnNW1kTHpzYnM1Nm1QaG9MZDYtWi1WMGkyck5SRUhJOWwyQm5uY0V0a1FJMUgyS2NsdWk3N2lkekJ3ZHFxZGh4Y0RySk16NTh2NEFzdUtaaUE2dzlBNHQ4VU80QTA3dzk2bHh0UDlDTG0zZzltTEdob0YxTjB4bXNJSUtCTEw3bHAzM3kwcEJCWXA5ZFQyU05kZ1RPd3FLbEk2TllYX081OUpEU0Z2V0tPSzE1VGJybm9pZEdlclNZdjNUNnhMTjhSUWVINWFfN0p5TXdvR0MzdDg?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
       ],
       "kind": "Headline research lead"
     },
@@ -1446,6 +1588,20 @@
       ],
       "topics": [
         "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "72d1b127069e02759cfe",
+      "title": "Stroll along the canal to reach bustling Naas from this new collection of homes from €365,000",
+      "publisher": "The Journal",
+      "published": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHcVhCVjBUd0hlN0Z6XzRVYXk0ME50dzNMdFRBcnZQTFVkRDhlUmNfb1hsX1Y4VENpWldGT3AtejB4b1lxRXppV2JXQ1JQRnlYVm9lcVZMSTFTcEMyNVotN1ZwTUM5RTl2?oc=5",
+      "locations": [
+        "Kildare"
+      ],
+      "topics": [
+        "Housing & mixed use"
       ],
       "kind": "Headline research lead"
     },
@@ -1980,6 +2136,18 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "5d4a4947e49861adf564",
+      "title": "LDA to deliver over 400 new homes with Cairn",
+      "publisher": "Irish building magazine",
+      "published": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOczRKNEZ3c2haSklGaW53cmpYNHNWNWVfeVAtYVBnZUF3R09OYkdzbHpVZUhZbnFoWEVPZG1yQncyMGlXcDVyRHNYUUgzR0hpX05Qd05NUVNvaXRld082LUVqNFRNeGZvSS1OQjJDWk1XVjFBOEhldUlwSkV5WmlrV3Yta190NXRZVHpDMElOd3phV2s?oc=5",
+      "locations": [],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "5ae7abd1f18f0d5bf888",
       "title": "Public lighting investigation due for entrance of this Kildare housing estate",
       "publisher": "Kildare Live",
@@ -2268,18 +2436,6 @@
       ],
       "topics": [
         "Planning & development",
-        "Housing & mixed use"
-      ],
-      "kind": "Headline research lead"
-    },
-    {
-      "id": "5d4a4947e49861adf564",
-      "title": "LDA to deliver over 400 new homes with Cairn",
-      "publisher": "Irish building magazine",
-      "published": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ1NOckdEektEYkV1NTdVSHVramFMZlpwaTRCNVl3TW0yVmx5SGUxbVJ0NUpSTEtQNVNpWTM2MDVNdFg0SjVtN2FibXNsYmdSb1BNYWtzZFl4c05aOEwwenFxdzhtUmhoY3I4N05DQVhlWTBtcS1la0Z3MjA1X0VJYXZmRTlRYWhlYmN0dXJ2ZkFuLUU?oc=5",
-      "locations": [],
-      "topics": [
         "Housing & mixed use"
       ],
       "kind": "Headline research lead"
