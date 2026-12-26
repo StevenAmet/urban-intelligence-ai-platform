@@ -1,47 +1,47 @@
 {
   "version": 1,
-  "last_attempt": "2026-12-25T15:41:16+00:00",
-  "last_success": "2026-12-25T15:41:16+00:00",
+  "last_attempt": "2026-12-26T14:53:17+00:00",
+  "last_success": "2026-12-26T14:53:17+00:00",
   "sources": [
     {
       "source": "National vacancy & reuse",
       "status": "Retrieved",
-      "matches": 32
+      "matches": 29
     },
     {
       "source": "National planning",
       "status": "Retrieved",
-      "matches": 27
+      "matches": 25
     },
     {
       "source": "National housing & commercial",
       "status": "Retrieved",
-      "matches": 28
+      "matches": 27
     },
     {
       "source": "National transport & streets",
       "status": "Retrieved",
-      "matches": 33
+      "matches": 28
     },
     {
       "source": "Dublin & eastern counties",
       "status": "Retrieved",
-      "matches": 22
+      "matches": 26
     },
     {
       "source": "Southern counties",
       "status": "Retrieved",
-      "matches": 28
+      "matches": 25
     },
     {
       "source": "Western & midland counties",
       "status": "Retrieved",
-      "matches": 28
+      "matches": 27
     },
     {
       "source": "Northern counties",
       "status": "Retrieved",
-      "matches": 24
+      "matches": 22
     },
     {
       "source": "Irish Examiner Ireland",
@@ -57,6 +57,34 @@
     }
   ],
   "items": [
+    {
+      "id": "dd2ec2fc53f066628831",
+      "title": "Tipperary man warns planning refusal could leave him homeless",
+      "publisher": "Irish Independent",
+      "published": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPR1BNSDR5Z0cyS1pjOGEtV3g0QlpZWFNXS2FRS1JFVXVpeUpoZ25VWXBpSHVJRGlHc0t1V1ZacHhKWVJaTVNHTTFIVjRtb3cxMzJBTEM5Z2EzbUZYVV9GdThQZkFwSElvWnUxZ3J5aWNJUUhtRllybVNHaVJBOGNjM0M2czNJZ2tXcTJHQ0pudURMUzRrWk44TTNtTm9TU3BUX2FfcTBxSFZycHg0bWhCaDRIZlBtZzN5R0NibmNEYw?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "3e66dafa851752b5eb2c",
+      "title": "Kerry town sees vacant land acquired for new car park",
+      "publisher": "Irish Independent",
+      "published": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNEkzMURNWjJfSGdVaDlEb0ZzR1NYLWhfZDFhN0hSYTZQTTA2S25SZlVpYzdaVjdmamhNZUJ4dGJReGlYZ19pLWhrSjRLeTZmOXRBeWdKRXJBSG52SlBEQXdMVE1xNmxHSnpxNXZuQ2dEWF9kTkMzQVFCQktuUno0V0IzY1drQnhCekotQU1oVGpGVWlXeDczeV82eFhIZ1VsOWktdWtQVUxJQlJLUjRr?oc=5",
+      "locations": [
+        "Kerry"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
     {
       "id": "6864cd7c2e1534793224",
       "title": "Work on long-derelict Tipperary site to begin in January",
@@ -98,6 +126,20 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "7c45b97a924752cf7b9d",
+      "title": "Tipperary County Council denies issuing notices to farmers on derelict properties",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdXVkZmRHQmVodC11MnNhdDlLNGM1ZmFLZm1jQVFvTnhhTVJBQnJkdnlsZW9IaEJZa3Myd1kzSXMtbTF2SmtIVEF5eVlZeGRzTE54M1o3eWQ1TGN0QXVoY3VsOWZZT1VFQi1kMHJBUTZFSFNGWXpha0lYY3ZaTlJzLW1WSGh6bU5KZzgxajd5eTZSaDNoNzNtWTQ4YWV3V3NEM2IwOGtFdzBxZklqQ083SWFidnc1SUhDQzdvYm04QTBDSzRrcG5Makw3ZTh6WndobVBwRDdrRmg?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "4fc4752ead9b9667e84e",
       "title": "Tipperary County Council denies issuing notices to farmers on derelict properties",
       "publisher": "Tipperary Live",
@@ -108,6 +150,18 @@
       ],
       "topics": [
         "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "4c532fec806bd6d6450f",
+      "title": "Keane Barry crashes out of World Darts Championship as Michael Van Gerwen hunts 4th title",
+      "publisher": "Irish Mirror",
+      "published": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RR0h3cnF5dHBZRll6UEU5WkR6MXZCUV9HTDFvZ0tGVUpNajZtWkJhNUlQSUJvSGd5S2hZNmVPaFAxR3lQUnJTUUNjUm5TSHI5RDRZbTZwdnA1MGdtVlMyZnZwUHQwTFJ2cldoUklIQkVYaUZmVEY0ZzFfUdIBgAFBVV95cUxOSVZfTTRzM0NIQjRtM3FlVEVJWFlUZ1BBTkpKSXBrc19pMS1RSm9zdENjMXRtQURHYnRqQnV0RjktUkxrbDIzRkMwN0hxWTI2UFM4MF9IblEwbmNLZy1fU1VLX19Ibk5yekdKY3h2V0RCeEY4NzNlX1hTNk9rcWdUSA?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
       ],
       "kind": "Headline research lead"
     },
@@ -193,6 +247,20 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "c81cb626479a6dd5fe51",
+      "title": "Work commences on redevelopment of Galway City Museum",
+      "publisher": "Galway Advertiser",
+      "published": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdm1YWXN4eVVxR28xcFRXelVmQUR5QV9MeVBiMnJDbTg3ZTBlMzF1bnVleEhKRURUajhpUVpaOE9WUW5aMU9TdGJLN3Ita3dmOVRydHFWbFpxZ29odHV4WFlaTlE1eGtjcXgzRk5LMF8wUUlmX2FOVU5rbHlDZXJtM1I4XzRNc1lHQVBfSEV3?oc=5",
+      "locations": [
+        "Galway"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "bb25d21e3d7263514636",
       "title": "Irish darts star raises concerns over new Ally Pally after defeat",
       "publisher": "Extra.ie",
@@ -215,6 +283,20 @@
       ],
       "topics": [
         "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "b1ca8d95efe7141cf896",
+      "title": "Galway County Council project wins national housing award",
+      "publisher": "Galway Advertiser",
+      "published": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQnBkY0Z6V0NJQlU4Q3Zyc1U4UjJHRFo3amN6ajdweDVLV2FGMXlBM041Ykp4Y0djdml6V0tkUjRybG5wLUllNVFiTTMzVjFWZFVRS0NkSDNPeDVsckFpaDRfeU1jRHI3dE81VmxDYlZzQnpiQmNDbk5oTXQ5M0VDelhKbWphTGdycEtvUUFuSG1Hcnc?oc=5",
+      "locations": [
+        "Galway"
+      ],
+      "topics": [
+        "Housing & mixed use"
       ],
       "kind": "Headline research lead"
     },
@@ -487,6 +569,18 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "7df338eec252bf16d461",
+      "title": "Former Ireland assistant coach Anthony Barry in advanced talks over Ipswich vacancy",
+      "publisher": "Irish Examiner",
+      "published": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wM2JBYjJId3lRTkNVSW92UmxXcFdZRjVSVFdpalpJMzBoTkh3c0dwTmk5VUtMYjFka0laVVRhbE9zS2hBRHFLNnNweU90QjdUQnNOVzIzaWNycFIzZ0hGZkRobmZwdDU4QWIzejJn?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "79f105961c21cd76b171",
       "title": "Belfast City Airport seeks approval for £200m redevelopment",
       "publisher": "ADS Advance",
@@ -705,6 +799,20 @@
       "topics": [
         "Planning & development",
         "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "07d5970ff85a4ce9b9a4",
+      "title": "Galway solar farm plans appealed to An Coimisiún Pleanála",
+      "publisher": "Connacht Tribune",
+      "published": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNek5hYzZvYWZpeFZfalZJX2pxZ3h5LTdzVjBycFZXM1lLT0F6NjdtcXRhZ1QwT1ZsczB1cWxDV3o1OU1kSlUtU3dWZVpOcWw5TGxqSHM3czhGRzBBdmNncm1IRHpiQmVjeVJZcDBOQ25LcUlIN3ZMb1RDdFZncmtVS1BB?oc=5",
+      "locations": [
+        "Galway"
+      ],
+      "topics": [
+        "Planning & development"
       ],
       "kind": "Headline research lead"
     },
@@ -981,6 +1089,18 @@
       ],
       "topics": [
         "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "55b453b8393c512530d9",
+      "title": "Irish darts star's wife steals the show at Ally Pally during World Championship",
+      "publisher": "Irish Mirror",
+      "published": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS1NmQlg5T1paeFdGS09nTjRCbmVDUGlDdHY0SjNRdHdHWjNIcEhPU2ZIMHJoaFU2ZnQxd0hGMGppRXZQUXJqVHFEd2pLQmsydDVLWjd3QUlYZ25tRHZGSnhiT2lKYzRVVHA0TW5QbGp1MDlBZlRaRXdCOFdBWmhiV3cxQnJwV21WcnhF0gGQAUFVX3lxTFBSaFVmYU9fLS1aZHdaMjF5YkwyQmtqTENvbi1rSnc0UFVYS3R6OVBaVXh4YWVFUWk0NkN0XzBUd2JpSVVXeEMxNmtyS21lZEZlREROeVJBbk9TVnJnTlUzQ0pfdXkyT2xyaklHaU9YUmZBY3ZkRW1sdExaUXZWZjZNcVdlSzdvSXItLTZaYktMMg?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
       ],
       "kind": "Headline research lead"
     },
@@ -1831,6 +1951,20 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "f9d48b020ce997f599d7",
+      "title": "Dublin farm with rezoning potential fetches over €45,000/ac at auction",
+      "publisher": "Irish Farmers Journal",
+      "published": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX3hNdDJJaXBMX3FXM0FuancyTnh2dC1GUnVHbTZsblc1N1dhVUlGZHotRnJXN3ByVVlMb0Q0WGhfT2prTnFFQ04yOEIwQlZtaENja1k5aGpSTWFJOHV6S096WHBEczNPNG1jTnU1N1JER1RvWjh5MXNnTmJ0Unk5a0k3TW9DV2s4Z3VUZHBLVE56RjRFcEt5V2IzaHJ2Vl9wMXd5Q1hHdlhiNHhsLU9qdWZHY244aTA?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "f60df27ca07bdb9fdecd",
       "title": "Progress made on redevelopment of old Mayo school",
       "publisher": "westernpeople.ie",
@@ -1849,7 +1983,7 @@
       "title": "How Belfast City Airport could look after £200m transformation as planning applications submitted",
       "publisher": "Belfast Live",
       "published": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVENsXzktakw5LUFZOTNHRTQxbGNNd1k5Yzh3U09peXM5ZWRsaWpUOGZyTXIyR1VjTHRmR3F0MGhIaE45UnBRYUw3eFVKRTlqNmxGTW5SdExDWkN2VTQ5V0VZTTc1V081bldUM2MtZnhzZFhPeHhPSGxFUzJadF9HcENkMXgzVURjQUdXRlo1WU7SAZYBQVVfeXFMUEx5OXM5R0RXSWxHZ25IZUVrcTdrSGtkajd1QzZvaXNEQUROM3VucXJxMVFMQWVQbmM3VU1DZEZucTNEWTQ4dFJiQlF5UmRvZUtOekQ4Vk1IeWtSQUVzaHk5OVpzTXJHNjJKMllnRG4tcV9HamVlUkpyYnJIaFdJckd0MV9iZTl1M0ctRlBka21mVVBOeHVR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORHBHTkEzWEVzbGdQTnFmVmMzVkpsTHp6SWU4dXc4Qlg2eVY5enRqQ29aaC1JQ1JyWEFKQWJ0WU9YWVp6WGFKZEVGbXNYM2pyallYU09vRXNabGNLcXRSd2k3MGhXUWlFWTdKeDh6US0wQklzMFotdkJ2Qi1iM01mTW9LNEJDWURnSlpsdVFjZG1vd3VqRjAybllTTEpoWnN0Ymk0RzNKUXdvWUlX0gGWAUFVX3lxTFBMeTlzOUdEV0lsR2duSGVFa3E3a0hrZGo3dUM2b2lzREFETjN1bnFycTFRTEFlUG5jN1VNQ2RGbnEzRFk0OHRSYkJReVJkb2VLTnpEOFZNSHlrUkFFc2h5OTlac01yRzYySjJZZ0RuLXFfR2plZVJKcmJySGhXSXJHdDFfYmU5dTNHLUZQZGttZlVQTnh1UQ?oc=5",
       "locations": [
         "Antrim"
       ],
@@ -2359,6 +2493,20 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "a9719c6f4b013a6a3c02",
+      "title": "Luas Lucan is \"desperately needed by Dublin\"- TD",
+      "publisher": "Dublin Gazette Newspapers",
+      "published": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVWo3RmhQX3dKVW9iYTZ4MHpPRFp5ZjNIcUFBTDc4RkF3VVk1a3lGN1N0aUE0UWpsZkJvSjdzQjJYWjBzTHU1NTBPMC15clU4TGZHekNBeEpSQVNuTHQwOHl3eXd1VmZtdVdMSlJ3SURhSlFuSW0zZkNHaERDWFdreHVCNkJLLTA5cUdlZVhTTzJrTndDM2c?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "85ecc4718b1080202e7b",
       "title": "Bidding war: Derelict cottage in Limerick sells for double the guide price",
       "publisher": "Ireland Live News",
@@ -2834,6 +2982,20 @@
       ],
       "topics": [
         "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "022cc6ce54c2a4cdad81",
+      "title": "Major milestone met in bringing DART services to this Kildare town",
+      "publisher": "Kildare Live",
+      "published": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUlLamVxSTd0UEFqaDY2QUkxMEI1eEk4V3hNQTF3czYxRnphSkRxTGllZENrd3g5NkF0NG5scHhOaXhYeG96RTZsbHJuSVhROVlqV0VrUVcyOUdpeDh5ZmliU2ktOHR3Wll6WnVsb2FoR0xXN0FrcFVFeHZoY1FXbjZVTU9IaV9WVjJqZnhZUFNyU1FlN0J1ZGxrV0sza2xHT2wybWZmcFJTcXJzOXc?oc=5",
+      "locations": [
+        "Kildare"
+      ],
+      "topics": [
+        "Transport & public spaces"
       ],
       "kind": "Headline research lead"
     },
@@ -3471,6 +3633,18 @@
       "locations": [],
       "topics": [
         "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "184101d263137cf68ee2",
+      "title": "‘Unsustainable’: Top developers warn price increases killing apartment viability",
+      "publisher": "Business Post",
+      "published": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDhWVWJnRk8yMDFoVUZkeFpLNHR6dVFWLTE2aDRvMHVXRDJUMEdmMHZpOGhTczZuNjBHYVU2YXIxNXJFNGlSb3pvLU4zSF9HZlNXVG8wWXJKZC1nRzVPQ1lreXFvTTZ2eEhVRzFIU1Z3Y09KeGlfVVA4VjRENGYybUctOHNtYnBkV3NKX2hJTlpaS19qWHVLRmk4dl90MmRCTExNOWFQT1FJZC1RZlAwQUVYRTdLczZ1cEtHTQ?oc=5",
+      "locations": [],
+      "topics": [
+        "Housing & mixed use"
       ],
       "kind": "Headline research lead"
     },
