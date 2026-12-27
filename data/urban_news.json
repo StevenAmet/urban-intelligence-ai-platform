@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "last_attempt": "2026-12-26T14:53:17+00:00",
-  "last_success": "2026-12-26T14:53:17+00:00",
+  "last_attempt": "2026-12-27T15:17:04+00:00",
+  "last_success": "2026-12-27T15:17:04+00:00",
   "sources": [
     {
       "source": "National vacancy & reuse",
       "status": "Retrieved",
-      "matches": 29
+      "matches": 28
     },
     {
       "source": "National planning",
@@ -21,7 +21,7 @@
     {
       "source": "National transport & streets",
       "status": "Retrieved",
-      "matches": 28
+      "matches": 24
     },
     {
       "source": "Dublin & eastern counties",
@@ -31,7 +31,7 @@
     {
       "source": "Southern counties",
       "status": "Retrieved",
-      "matches": 25
+      "matches": 26
     },
     {
       "source": "Western & midland counties",
@@ -41,7 +41,7 @@
     {
       "source": "Northern counties",
       "status": "Retrieved",
-      "matches": 22
+      "matches": 21
     },
     {
       "source": "Irish Examiner Ireland",
@@ -58,6 +58,62 @@
   ],
   "items": [
     {
+      "id": "ae0b5e76b964e92b8f3b",
+      "title": "Kildare Co Council moves in to acquire former pub building",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-27",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUxyd2JfOFpUbmRCZFhYNlFlekRxOUMyMkI5QTAwZzBJZjdIS0JkNGpHeEJlNXByT2ZYM2lPcUtPSkJlQlFIRm5TdWRHU3YwMDg5QXRkTVhoNk5FVE9rQU5tQXhrdDZtWF9lZnN0RmRBc2RqNGJzXzNXOERxall5SDFPVTFpLWlLUndkQzl2bDBPT1RncVpXbzN5aXhyc085eHhTWWVaUVQ2QVRtRGhMamE1UkZuVUU?oc=5",
+      "locations": [
+        "Kildare"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "9ac4da8b9af59804d2f8",
+      "title": "328 social homes empty in Cork city – half for more than a year",
+      "publisher": "Irish Independent",
+      "published": "2026-12-27",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVkdPUWM4UnB1R294a1otOElRY2VXNjRfVVZXaExYaU1Bb2xZTFU4TWE1LU1mUGhLSGpUeHJsQ09kNmxrZ0Y3R1dKZW5ZcldSbjNVSmM5UHJNVWNxZ0dXZk85RVo2SElkbU0yc0V6MjB2MTNLWFcxT2k2a2lUcmFhSk5feC10SklxeHhkQ3ctcnZGVmRGZXZVWXY4WjFkYWI4TDJISHlsdVVpV1VQVEJPc2NNcl9IWHBk?oc=5",
+      "locations": [
+        "Cork"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "581c2c231c459793c4f4",
+      "title": "£20,000 towards Armagh Gaol regeneration as city awaits March outcome on ambitious hotel plans",
+      "publisher": "Armagh I",
+      "published": "2026-12-27",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY3FIanVCRVNHb3R4NWZkQUt3RGstckV3S3hxOUNhcE5teURwYmhOSUFNanA4OTA5TWxpeXhzN1M2bjNQcUtxRC1TTlZuN21FbTZEeVZ1TUNGRmNpOHFzU0V4RWJlMXI5Z3ROYWFOYVJybi1jV21Fa1NXRkhsMnRYd3FVY09mbkticWY5ZFJNSkI2Y0JReFBiUmlaakVfNmlJUWlLdkxxeGZLbWM4dndXQVY5Z2hkc2NseUlhMVpwSUR0QUxNT1BteW9mSnpzSF9tTFE?oc=5",
+      "locations": [
+        "Armagh"
+      ],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "47538ff40357e5fea945",
+      "title": "Kildare Co Council moves in to acquire former pub building",
+      "publisher": "Kildare Live",
+      "published": "2026-12-27",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWGlRbEVuaU5FN0FNX1VjNWpxMlhZbllaTG9RNTFUSExmSGFzcU1DT1Z6OV9YWjg1emY4Nl9oV0toX0Y1elRlN0wyVnVrbXlYU1RpLXRDVWhLU053TGZUdTA1ZGVFRzJLYW5NNGs5RTBXbTBvX0JYLUdfSV9ma1ZmaWdreHVROEZaRmk3LW1sX0VxdHJSQU1kX0x6WnNQX3RISmVz?oc=5",
+      "locations": [
+        "Kildare"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "dd2ec2fc53f066628831",
       "title": "Tipperary man warns planning refusal could leave him homeless",
       "publisher": "Irish Independent",
@@ -72,6 +128,18 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "d143662ad14e6fba49c6",
+      "title": "No funding yet allocated for former Bank of Ireland in Bruff",
+      "publisher": "Limerick Post",
+      "published": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbzR1SnIwVTJWRzB5Nm9pZWVyOElzYjd4VUVkLUQ2elJvRzczX3VhQ0IyZ1RQa202Nzdzd09FZjRuLXNKWFpaaGxabFpnekkwa2JjdVhGYjZDbDVFclBUVTJUajZna3VJUmJPdXRIQ2pzTTZabWFhYkV0ZHFWMlpVbHFxWGhFMWE4eU5Mam8yQ1k3dTRNdlJZOHZrZnNYaldObWc?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "3e66dafa851752b5eb2c",
       "title": "Kerry town sees vacant land acquired for new car park",
       "publisher": "Irish Independent",
@@ -82,6 +150,20 @@
       ],
       "topics": [
         "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "20a7ac245ae626fae066",
+      "title": "Athy family IRA medals returned after Shackleton redevelopment",
+      "publisher": "kildare-nationalist.ie",
+      "published": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZTg5X2hUUlBTc1FYcGFWeEhTUXA1SXVaQjY5VnFJTmYxMENhU1FneklCQ2tNakRjeHU5VGdoOEh6bkNSbkRoM2VaaXBPSFYwdE5TTDRlX0gxdkdaVXcwNUlvdHBucDVkSkpMY3RxM1ZsTDdRTlVmd2R0Q3puZzNsQVJfQ1dHYTBpaG1mdjNxUFdPaTRHZlAzdEdMc3ppZkFfQ0pNcHFOa3JuLVFUTWxEQm12TDk0VHlLMmpNOWpn?oc=5",
+      "locations": [
+        "Kildare"
+      ],
+      "topics": [
+        "Planning & development"
       ],
       "kind": "Headline research lead"
     },
@@ -235,6 +317,20 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "e1456bb67e19d1e826ac",
+      "title": "Homes ransacked and valuables stolen in spate of burglaries across Wexford",
+      "publisher": "Irish Independent",
+      "published": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOU1dUZjN5QnU1Mm0xckRCTnNrbWVHT0h4MWJoMlRMUXBrZGRqSVNDdlF4UlFQS1BGV3cwNkQwN09UeWxrSEM0OFN5RzBHWXdnRi1UV2hqV01NNHUwRHU0dlF1aDV6dWhFQjZZV1hLOVhtWUJPVGlDVW83VDRVeS1zQWRfdkJNUUJhc18xUjdzY3p2c213Z3pTYWpJOTFwUWNrdVdUVTlUblZWTUlzdkF6VThxcVZXV3B4S0lJLWVLR2NHajlfTTAyU3dHMDFPZw?oc=5",
+      "locations": [
+        "Wexford"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "ce2163a13998813e6aac",
       "title": "Councillor ‘very confident’ Boyle hotel will get planning permission",
       "publisher": "Shannonside",
@@ -340,6 +436,20 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "97ca8206392a7f7108b5",
+      "title": "Launch of Ballinasloe Town Centre First Plan",
+      "publisher": "Galway Advertiser",
+      "published": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTmxDUmRlaUFmREs4TWhoTElJUnRLakNLT0hjeGEzYXl0RDZKQ0hHRzNYcldkNUJtdW8yLWtvTmo0ZGJra0JBazdTRHpnRXJXNmRCblJHdDFsMzh0dEZzV1VrT2FfeF8yQmhGYVJKMTdiNW1qX2dWUFF4X2NScVNCQUpn?oc=5",
+      "locations": [
+        "Galway"
+      ],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "686290a8a4729c48842b",
       "title": "‘I’m named after Roy Keane, but I’m a Liverpool fan’ — Michael van Gerwen next up for Keane Barry at World Darts Championship",
       "publisher": "Irish Independent",
@@ -394,6 +504,20 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "1ba90cf4d8f2c934e557",
+      "title": "Two plots of Limerick land left untouched for 20 years now set for 13 new homes",
+      "publisher": "Irish Independent",
+      "published": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWEhTVGpOdkFiNUNyUUVmOXAzYjI0VC1OeHhJVHcwZHdJOWJkZnQwSU1yNzFaZEVEdDEwSzA1a0NYaWlobE40dmMwNHBpUlhIRjBkVlZJaFpXdXhpZGtwUjZVeS1hQUxSZk15U2wxTXlsUThXbmRlb016MHI5QVRGTDZZUjU1d3AxNVlpU3ppbjlkblY1VTM1OUpsRHU1S241RlV3c1RMcXNGenp4LXphSHVwbkdkOFRIam9SSGlUZHhHaEo4OUl3VkJhaVBCQ3F3dnp4c05B?oc=5",
+      "locations": [
+        "Limerick"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "1678230a3f8de566511e",
       "title": "Plans to convert former Wicklow pub into six apartments refused on appeal",
       "publisher": "Irish Independent",
@@ -430,6 +554,21 @@
       ],
       "topics": [
         "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "f8ad48fa748734617d34",
+      "title": "Post Christmas update on apartment plan at derelict Portlaoise hotel",
+      "publisher": "Laois Live",
+      "published": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVUV5X1lPNFpDQ3J5eWZMNHVGT1hIeFRKZmkydUpldUJ3eUFhU3dLZGdGSVI2cDZERHdYYk9EekhiTDZFTlpoalNNb2djQ2JRdkJJQ1Y0OWtuRk5IUTNZUHEzTFFrdEdYM1VpOXVuN2R2N2lVLU1yTUFKT1RJZERWQjFiN1R0OXcyamxUbmk2RVRCZzl6bEpZamxqQUlEdE5VYVFMTkQzelJiZkcwaV85cFZVdy1lS2pZUmVqSVB0TUs?oc=5",
+      "locations": [
+        "Laois"
+      ],
+      "topics": [
+        "Dereliction & reuse",
+        "Housing & mixed use"
       ],
       "kind": "Headline research lead"
     },
@@ -483,6 +622,20 @@
       "locations": [],
       "topics": [
         "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "cb3d916f8e4d0571438f",
+      "title": "New Dundalk property plans would deliver rehab centre and five homes",
+      "publisher": "Irish Independent",
+      "published": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVGs3MHNha29UY3FUeFVpN2hOR0lsMFE5RGU1QWw2OUh3SjVOR2xzVEtLaENQT1J0ZGVQT2ctQnJhMEdDc0Y2dXBnX2ZnMFBkWWdmV0N0ZzV6S01GOF9zelVDbURobUpuRTUxSjdYSnNSNkMyeUxVYno3LTlmRWFWSGl1SzNXanE4cW5Gd3hIQS13X3lnb1A1X05iRTlkREpQcUJVV1ZBR3d4TmhiOUsyTEF0Q2d1T3Z1ZVNrWEE5M0ZRNWs?oc=5",
+      "locations": [
+        "Louth"
+      ],
+      "topics": [
+        "Housing & mixed use"
       ],
       "kind": "Headline research lead"
     },
@@ -676,6 +829,20 @@
       ],
       "topics": [
         "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "5bd9dc91c742b70b995e",
+      "title": "Plans revealed for construction of new Nando’s restaurant in Waterford City",
+      "publisher": "waterford-news.ie",
+      "published": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONXJrdFhqYUczRFBzVUxPUUMxQW1mVVRNd2x3OFBxZWZvSW0ySFhlWGdhSjdaT3VPZTRtTzhpeGYwSktOSm9hb3VNYndOQUhic0g5RnRCNkQ5TnpGbjdlNWZ1bTk5RzN2NGVENnR5YmZoa1ktS01zcmxDbDVjTFJvUGNTakUzUVhmNF9pVld6X1lndU96VHl0N0cweHltYjFoOHdYQ2trWDd6WHlPSFd2SHVxOEhSa2RORHRqT0l5SG9uY1JQSy0w?oc=5",
+      "locations": [
+        "Waterford"
+      ],
+      "topics": [
+        "Property & regeneration"
       ],
       "kind": "Headline research lead"
     },
@@ -908,6 +1075,20 @@
       ],
       "topics": [
         "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "bcb32caaa9ba8f58b85a",
+      "title": "€9 million Funding for Active Travel and Greenways in Co. Wicklow",
+      "publisher": "East Coast FM",
+      "published": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMzNVZUR2d0xUYVV5Z2RaYWU0aVppUU9RU3NxdkszNmduUVRBZVNlTVU4d3RBcWNpcHVQNWpDRDFCQjg3OXBnOUwxNU9uSTJvaFBLb1l2cHFoeV9ORGpTb3FkU284VDhLaFgwOVZPa0Q3dVJPSllOdjlDdUY2R0QyMHVBeTcwdG85OHJnRmtSNFptYjBLUFBVRE5BQ0VuNDFnOHc5UDdrTlo4SkZC?oc=5",
+      "locations": [
+        "Wicklow"
+      ],
+      "topics": [
+        "Transport & public spaces"
       ],
       "kind": "Headline research lead"
     },
@@ -1145,6 +1326,21 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "3391b6d9615d7c41c893",
+      "title": "Apartments proposed to be built near Laois town centre",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXhKNkM1YTc5bXVxWktQVVQ0M29uZ09WTFprcS0xR1ZTUzRxQXFvY0FUeExZRGhBb0RQakxmWDZEWV9SdDZLLUZ0b3NYeXRhWGhMNlhxc2trMXpLbW9RSUdVb2VybUxLMXNXa1Zla0JXb2ZPRWNhTnNEZDU4RU9RbEMtemlvLXZaYzZLT2UxRmpwSUExeWppSXVTV21aaGNDOG9DQS1QSW5rRVVyOWFN?oc=5",
+      "locations": [
+        "Laois"
+      ],
+      "topics": [
+        "Housing & mixed use",
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "316ae5dc3df918b52a4f",
       "title": "Farmers’ Group Wants Clarification on Derelict Sites Act – December 21st, 2026.",
       "publisher": "Radio Kerry",
@@ -1318,6 +1514,20 @@
       ],
       "topics": [
         "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "2d5bbb668d1d1bcee39e",
+      "title": "‘Significant progress’ made on housing commencements in Waterford",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNXVpMmFWcXlBZVZIanBDTU1xMVBhZ3dOSEVlR1N6OE9hUGxCWWwxS3VFdlIyVVMwb2JjRkl0ZUlsdGVYd1BmT2JZSEd6M0w0bGNkcmNGN1F5NTlaS1NqQWh0SWhCYkNTQXpYZWRkeEdoQU9Md3AxMEszUEdMS3FEQVZRWGphbkdBSXFweW5HWHJnaVNBS1Fqd2hLSTlZYV9OcC13NEdnM2x2SW1qaWJfby1wbjRkR3I3STU3TFlQdVM5RDA?oc=5",
+      "locations": [
+        "Waterford"
+      ],
+      "topics": [
+        "Housing & mixed use"
       ],
       "kind": "Headline research lead"
     },
