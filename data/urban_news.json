@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "last_attempt": "2026-12-27T15:17:04+00:00",
-  "last_success": "2026-12-27T15:17:04+00:00",
+  "last_attempt": "2026-12-28T18:57:26+00:00",
+  "last_success": "2026-12-28T18:57:26+00:00",
   "sources": [
     {
       "source": "National vacancy & reuse",
       "status": "Retrieved",
-      "matches": 28
+      "matches": 31
     },
     {
       "source": "National planning",
@@ -16,32 +16,32 @@
     {
       "source": "National housing & commercial",
       "status": "Retrieved",
-      "matches": 27
+      "matches": 25
     },
     {
       "source": "National transport & streets",
       "status": "Retrieved",
-      "matches": 24
+      "matches": 26
     },
     {
       "source": "Dublin & eastern counties",
       "status": "Retrieved",
-      "matches": 26
+      "matches": 25
     },
     {
       "source": "Southern counties",
       "status": "Retrieved",
-      "matches": 26
+      "matches": 29
     },
     {
       "source": "Western & midland counties",
       "status": "Retrieved",
-      "matches": 27
+      "matches": 26
     },
     {
       "source": "Northern counties",
       "status": "Retrieved",
-      "matches": 21
+      "matches": 23
     },
     {
       "source": "Irish Examiner Ireland",
@@ -57,6 +57,217 @@
     }
   ],
   "items": [
+    {
+      "id": "a4ab67a5975cff790dc7",
+      "title": "Mixed-use Ballagh property described as an ideal investment",
+      "publisher": "roscommonherald.ie",
+      "published": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZUg3SWdVbnUwMWRMREFrdHZtdXFsSnNKRU1SV29mU0RMWWdMaS1RMTBVSWpQc21HX3VtN3FrWGR1WU5ic2M4M3VTQnZDTGRZNVFwSk1RdU9WMXdFMFQ2THhHRGlsbmJTdmZWcFVSZTNESWY2OUJMWkI4ampDMXBYOXV6ZEQtajdHOU1ZeDJydUdCRnN6a29NZkZMSmozdVRGOTAybnJlVHgzRjhnSkdQNzNDSDc?oc=5",
+      "locations": [],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "930a8329feb5491810fe",
+      "title": "Developer wants government intervention after 1,100 homes rejected over 'car-dependent' fears",
+      "publisher": "The Journal",
+      "published": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRm1kZ2VrSVlySW5Yam5FdGN1THZ0ZFl0dzAtN3dobFBRMU5oUUFRSF80UFFyUDJfbEVwcUp6djRHSDlmNlBvTDZQc3VRMHJPUFkxWHBCQnR2MFlEa0dSekVIcDFNdWo5dWdhVDVSVDhFQ1NRdjllaVlHOU5FWmZYWFBkTHY?oc=5",
+      "locations": [],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "91a87dd3b936aed48f20",
+      "title": "Planning permission granted for €290k Kildare supermarket extension",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZk1rZnllREpKbmJLOUkwbVdrTjNiT3F3NTNhOTRwd1lPNENQTm1sTFlVdGxpeExrcDU3MW5YUE91QlF5bFdidXlyOVJkRHQ5RzFjaW5LeFpuMmhIS2p3V2NZRDVfb3Q5Wjl0QnlDdWh5SDZBeHpZaXhvWDA4dTV4Yks1bm0wN1czeGNHNXlkVG1lTnRYZzJjOFFJbnFwUThNOGFPU09mb0trRTZsZEJaaVdWN0VmaUtFdlB0QUtTUW44SThyb2c?oc=5",
+      "locations": [
+        "Kildare"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "8f94e78a608b01b5ef71",
+      "title": "Decision delayed on proposed 71 home residential development in Carlow",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbWVEendaRS1NakxxUko5UldjaVE3Q2ZoeE5nNm4wNlB6MmJSS3h0OHYwNU5peF9FQllndVVseXIyQXBqeU1LbUdGamoxYkRTZWdNVU90TXdFS0ZsTUdoOS1uMEFsVmE1X0xxWnBhRUd2LUh0R2ozUVRzb1NmQ1Nxa3k1TWhSdUxvWEF4Z2JweHR0d3Nlc0RLWXVqZFhidExvNk5jQUpuN1h0Ync2RERTWXVEcFIwUEVSbEt0eXVwbnVDbFE1OTJJRw?oc=5",
+      "locations": [
+        "Carlow"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "8a6db18eaf3a7f5f6d3d",
+      "title": "Audit reveals 'significant' arrears in collection of levies on derelict sites",
+      "publisher": "BreakingNews.ie",
+      "published": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVXZySW8wOTNjenZ0V1dheGktSTFKX0hsb1lNSGJfc2N4bWhyYUE5MUpaT0NCV2xmMFl2Tl9pT29LeDVHWXRqS181RjhMQUJPSVpwWGJHSHJfYmtsa0NfMzdLLUR4RDdBaHNNekJhMXdndndYTVhZb0M0SzgzNURUSmMtSkowWFc0c1doRHNOeHRfaUZOcTg2NldwUnJjMGZ2Zl9DUW5ueGM3am1VNGd6NEtRRUJ2clZIdE0yWFA2WFdjUQ?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "6a8a8bd7b8ff48a1f3cf",
+      "title": "At least one dead after apartment building collapses in Germany",
+      "publisher": "The Irish Times",
+      "published": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMS1iRmFQeGptSTE0dkpUZVByb05KdDFCY2ZMU2d5Y2IwVzdsMXhFbDlUMDNVcnlPc2ZocXF3eW1pd2FaUUJrblVTYVRLcE1Eb002a3RDVE9fQXgxMDdhaWZOM2pRVzlnQThIZFRrZ0ZBT3VSQjhzdTY0b1E5bFhMMldTNEhCTWgtQjVRS3VoODFXYVFDUENSTHVRU1VyaFRxNUp0cUI5eEY3NWc4ZmowQXJRQUtjQQ?oc=5",
+      "locations": [],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "57d3f5826c722552cf72",
+      "title": "Kildare Co Council moves in to acquire former pub building",
+      "publisher": "Buttondown",
+      "published": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTBNR0gyOXAydXVzWEVMeFcxWV82M21TSDRPOGZEQjlkMkVzSVNxRl9tWnF4dUR6OUx4ODBUci1uVFh1SWdLZEZFaTlPNXpSOVdUc3YxcEtsZ1p0WkxxX18xajZ6azU4ZU0yX3ZIa0kzZXdkV2gtREkyTE94YXJfaUtBRWp1dENTVmJJSWl3WXBKR0ZoWnBqc25BSFdDS185LW5DMXZDNzgyQQ?oc=5",
+      "locations": [
+        "Kildare"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "438c7d18adcabc5e5f60",
+      "title": "Dublin council to offer derelict houses in Ranelagh and Chapelizod to private buyers",
+      "publisher": "The Irish Times",
+      "published": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUU8tQTd1MjJobmVBM3hGdmhVRUd3QkxJdVJ3WWd4czRDaWR2ZjhJWVlieTZzWGV6eVA1ZlRjLTdEVXZxRHEzbXI0NFBqaXNBdzJyWW1qVVZMWHlPdnpBZEhtbjVxMG5LXzNXVkVTaTZqN3FybWRxWTlUSWRVNlI2NHY2Y09rR2l2cVJTOVpRaFd3a1FzWDZJNGp3TDF2SzIzMlJHa0tSMXQ0U1dzb19KTA?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "40180a253858e90eef10",
+      "title": "Plans revealed for redevelopment of Waterford’s Ard Rí",
+      "publisher": "wlrfm.com",
+      "published": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbm90UjlIV1RRWlVWaGtHVm9OdFJwZFR0ejdXX2dJSW95Nk01a2poOVJBZHNCajFvLWp1MVNabTViOHNJQUpJdWtla0E0aThIajNPRzk2cHl5N1BNWlpJZHpPLTdqZzY5a0E4dl9RZHpXVTBxajQ4SXROYWhia2xpdW1xaUxkOVdQTEI1WEdn?oc=5",
+      "locations": [
+        "Waterford"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "28e748b9b9a2336f4e2d",
+      "title": "Appeal refused for plans to convert vacant buildings into three homes in Claremorris",
+      "publisher": "The Mayo News",
+      "published": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYlRUTGljeV82RFRwMVFLRFRIaElOc1Y4MUhXb1VGamRNaGlramxwM0VlbWNSdzd1Zl9nend5WUNicWlqNVJNWlI0OFRNbGRRdFdXY0ZwNnpMVlBWeS05Y3JEMG1MWGxPQzV0NElLdk9SNUZ6dWcwSUZrc1NSZG80MzJsMnk0OGp4Ry12OXBBNWZkNWJTQmRNYWtGUzh2d3QxT1dDai03WGZxY3lXNk9xaTZ5TFVNRFlmYWE5WF9R?oc=5",
+      "locations": [
+        "Mayo"
+      ],
+      "topics": [
+        "Dereliction & reuse",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "2257b35e0caf9fed8874",
+      "title": "Self, 17, out of World Darts Championship as he fails to copy Littler feat",
+      "publisher": "The Irish Sun",
+      "published": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd005VlFudHNic0JNX1dneHowc1ZjdTFkZWh3b2lPaThhaTBRVnhLb1hROGU3QnJWYk5JVi1UUEp3MU5sUUpYb3RQM3NtS0d5Q0dfeTQ3OEhBcUgxSnVmNkkySm4wSVg2ekdpRGtCNnZidTlpRkRwOWI3TnZ2ZGtKN3JZeHFRNEV2SEFHZGZzdmtzOFJJMjA4?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "1c8aac580986eaef01ca",
+      "title": "Planning permission granted for €290k Kildare supermarket extension",
+      "publisher": "Kildare Live",
+      "published": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSTA4NWRickQ2RWkyQ1RuX0FaQzdBYmlSX25kR2ZuNUJDMXJWMHl6bVJmZE1qN1JUQW1rYmFHX09Help3M0RhMVpOTDVDX29QSWNhVmxXbmZ3NERwd014T1dzYnhxREhLZHNWZVhvN2VXWmphamlYMVl4NlN0X085UVhWeXl2YWFIR1lrNFZQMDZFMDlKdDkza1VqQkxoVUlBYkMzalFtQXNKeU5zWDFfUzZn?oc=5",
+      "locations": [
+        "Kildare"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "1c0fb378f2042428e3cc",
+      "title": "BREAKING Major Letterkenny development refused planning permission after appeal",
+      "publisher": "Donegal Daily",
+      "published": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS0xJTkZ1d2VWeHc1cFp4bXhweUtEZG5RTEZSNjExV2dpNEw5c2E4U3BCX3dCYW03SmtVVFFnOUgwQWhVZ3NxV01mdXdranVpeDhXSjN5UnJsN0R2VjJIcTBnTEFNaU90X1B5QWxPYUVSTnFJaEhvWElLczAySkRLVi1QWGR3RTRCZk5GNGNCZFNVSS1tWkNyVXVlRk9vcWxJMElaY2JLTFhObVlEcERveA?oc=5",
+      "locations": [
+        "Donegal"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "11481fda537488627012",
+      "title": "Luke Littler relishing potential Beau Greaves World Darts Championship quarter-final clash",
+      "publisher": "Irish Mirror",
+      "published": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORjVOSUlmV0xGY1ZPVXVrc3pock9uQ0Jzb0hob0d4Rk9DRWJ0dHQwRHBnMnRaWGxQNzJGRkUySm94V21aMGVPQy1jaWstYXJLenpmYldqSHFsTWJaVDZIeU55SXBQN0VzRW1NM3Z4cXVrOTBocXg1MElxNVhEc1ljYnA3SGcxQQ?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "05a3f8f3dfaa0ecb5744",
+      "title": "Dublin council to offer derelict houses in Ranelagh and Chapelizod to private buyers",
+      "publisher": "BreakingNews.ie",
+      "published": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVncwaHd4MGRUazJQWnZvY3JDdnFSZlkwMDhsMWFYZG1NcHp5SnNqa3MtX1VsR3VoZ0JCVDZ0bExFdXZNdEtMVDRrYkNqYUtURnJMeUhUejQ1TFJTX25ROWUyZE9JNy1NZVZWMnozd0RnNFJKTEVSYTZRSjhzakRNNTlDNFhKaGtQaUVMaUV6MmQyLVhRMkEyTk54T2ZvNmlzQ3NtcVV0dHd3eDd6emtBd0xlUzRoMVV0TFg4c0dLUFpPZExKallYWldDMXF0dGp6dmc?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "be283c6647132c9fb418",
+      "title": "Estimated 500 towns would have been excluded under new derelict tax",
+      "publisher": "The Irish Times",
+      "published": "2026-12-27",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON25SOGFoN0s2czN0NkZpQ1kwdHZOaGxmUFF1Vmx0X0ljaGF3ZjVxMXpnNUZQMHd4RHpxVmRSaHd1bGtBSEcxaDIxRGhxVXhmV1lZNEg0YmJjeHN6NTB0OVZyOFMzZ3kybXN5dTRnckpXc054azVXbG9TNy1LcnhwWTBuNndFR2pzcThVcmpOaDE4dWxEVGxLN1VjSDdDR0tKOWstZnJPUlBhekZFTGRfYVdKbzBIQQ?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
     {
       "id": "ae0b5e76b964e92b8f3b",
       "title": "Kildare Co Council moves in to acquire former pub building",
@@ -136,6 +347,20 @@
       "locations": [],
       "topics": [
         "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "bac56b10da552b9ad194",
+      "title": "Plans for a new restaurant, bar and apartment in Kilkenny city halted, for now",
+      "publisher": "KCLR 96FM",
+      "published": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON0pydUs0LWEzXzJQMEw4MEZMMVVTRnJvLXdlUE93TWNRVTM0OFdDdzdpQ0ZyeGpQTEpYVVI0VnZQc05EYUg5NHAwT0gzbUhraWhkNXM0YzY4UXc4S1dQNmRRMm12c285ZzVULVpKXzhzUW9PVFZEZ0Y4LVYzVGpQSVpLQm11ZzlrZFloVjdwSnltVFJIT3J6RzNQOVByYnc?oc=5",
+      "locations": [
+        "Kilkenny"
+      ],
+      "topics": [
+        "Housing & mixed use"
       ],
       "kind": "Headline research lead"
     },
@@ -450,6 +675,18 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "8058beb6b8fe6ab5e3f6",
+      "title": "Co-operative Housing Ireland delivers a record 1,136 social-rental homes in 2026",
+      "publisher": "Irish building magazine",
+      "published": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbWZaUThVY2VKd3Z6NDZmajU2TTFaNmZzd3hheVpRQVdlQ1VURDNBWWZPTG16OFItUVA1OGZ6QWE4OWhEeENpVnRRSURqRU14UF9MMzRHTFJHTXBkSUk5QXp6SGd4Y2p5UU5kaDZjcTZPMHN6M1dyOXo1WjUzanJoM0ZYSWZNUXdLcHlWQVc0X1FGVHQzaXJ0UzRCUERKM0dHc05kRmVMdmRXTUdLMzRLUEc2NmN6WEFWbERDQ0ZTek5BZw?oc=5",
+      "locations": [],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "686290a8a4729c48842b",
       "title": "‘I’m named after Roy Keane, but I’m a Liverpool fan’ — Michael van Gerwen next up for Keane Barry at World Darts Championship",
       "publisher": "Irish Independent",
@@ -472,6 +709,20 @@
       ],
       "topics": [
         "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "5609882b447fd0b735f2",
+      "title": "Apartment with panoramic views of Galway Bay for sale in Salthill",
+      "publisher": "Galway Advertiser",
+      "published": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX0VPNU9BT0wxeGZEWlExeWtVQVVMbzJYNGhyS0VoQmpxNlQ3QzRLZGlfYnVMZVdFRGt0dHdUdGhMR0ZNRXllUkJRU0dHZzUyZjFCQlFhbVhkRzBkdVdjeFlUek51U0U3V3JGQ3g0bVhvOHRpZkM3T01CalV3eng5OFRSTm8tSnFFUkdQQUZfZzg5Y2tyNDhNYUpGdy0yV0U1cTYwUw?oc=5",
+      "locations": [
+        "Galway"
+      ],
+      "topics": [
         "Housing & mixed use"
       ],
       "kind": "Headline research lead"
@@ -1775,6 +2026,20 @@
       "locations": [],
       "topics": [
         "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "b968bc3e87cbd61d29b9",
+      "title": "Council moves to acquire derelict house and land by CPO in Laois",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSE9PcGdKS1BLZW5OMXlDZEFLWWR2THM5djVPZHBLZDRjRTNIa0YydEpORmZTYUlRQUhXdzZmOTJHNDVJcy1mME9FVUkxc25qTjdUeWFEbVRYQUZQM3hoWXU5cG5uV0N5SnFhUU8tS2hPVU9LeC02MndHeTl5NWtvUFFKZlNUYndwcnRYZ1E4cHZaSGxobW5leXQyd1NwVTRNRnRHd2tNR3AxZEdTWnozVG1tTUZlWHlUYVpfTQ?oc=5",
+      "locations": [
+        "Laois"
+      ],
+      "topics": [
+        "Dereliction & reuse"
       ],
       "kind": "Headline research lead"
     },
