@@ -1,42 +1,42 @@
 {
   "version": 1,
-  "last_attempt": "2026-12-28T18:57:26+00:00",
-  "last_success": "2026-12-28T18:57:26+00:00",
+  "last_attempt": "2026-12-29T16:30:08+00:00",
+  "last_success": "2026-12-29T16:30:08+00:00",
   "sources": [
     {
       "source": "National vacancy & reuse",
       "status": "Retrieved",
-      "matches": 31
+      "matches": 28
     },
     {
       "source": "National planning",
       "status": "Retrieved",
-      "matches": 25
+      "matches": 26
     },
     {
       "source": "National housing & commercial",
       "status": "Retrieved",
-      "matches": 25
+      "matches": 27
     },
     {
       "source": "National transport & streets",
       "status": "Retrieved",
-      "matches": 26
+      "matches": 24
     },
     {
       "source": "Dublin & eastern counties",
       "status": "Retrieved",
-      "matches": 25
+      "matches": 26
     },
     {
       "source": "Southern counties",
       "status": "Retrieved",
-      "matches": 29
+      "matches": 33
     },
     {
       "source": "Western & midland counties",
       "status": "Retrieved",
-      "matches": 26
+      "matches": 27
     },
     {
       "source": "Northern counties",
@@ -58,12 +58,189 @@
   ],
   "items": [
     {
+      "id": "e6d6278f72ad4b21fb07",
+      "title": "Planning permission extended for sports centre coffee dock facility",
+      "publisher": "Westmeath Independent",
+      "published": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ3QwY3BNVVItZF9KMzc1OGVzeEVxbHM3cHZ1NW40dmU4c3JOZzY5c29Ib0loMl9tSXd5UDFrLWV5a3A0RDVPZjRmeUhvbXZYb3pHWks4b29iYTNLdVdPWHR5dUtkWS1CMTBjcmlhU19tYkhXYUp0Y1lzdFlMbXVXaGpaQkRGZDFFUjU1a0ZDTms3aC1ZU1hSanRqbk5TWHNUT1VOSzhtb1RONjVLVTVkWmk3RkhhUQ?oc=5",
+      "locations": [],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "d608750646b038255fbd",
+      "title": "Council spent €1.2m trying to save four derelict buildings on North Main Street now facing demolition",
+      "publisher": "echo live",
+      "published": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EZEJsSXZXTGdaUEM2XzI2Y1FjbUJTSUFwRnRqazA2aFA3bFY5UThfVkNvRUFwelhXQmVsLUZVSGE5bV9WVDc2SW5tS1pwdkk5dHdlZURTYUdrYWtpOUdsNQ?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "c2c2b27b38b4c46f4e6e",
+      "title": "Dublin City Council give go-ahead for redevelopment of Citigroup’s offices",
+      "publisher": "The Irish Times",
+      "published": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUERVN2NLUnlSNnd4MmhBbUlWZk1CS1RUa0VCOU0wMTFoQllOVkJKZ2RibFAwM0VoajhKdWRNQnhZVHByNVlfelVBaXg3c2RJaUtSd2lIeXRhbXE1cFM2dy16cXZ5SXI2NC03RHpzMU1KMGUtWVJJWkpwd1JVQ2JoRFJtcEsyd21fU1FwNWlTZk5EaDEyUlBVamJaZFYxczE5azdHU1RMaWZEcU9Wd1d5MDhzSkNXTnhhNmQ0UFhB?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "c0be75930477d086a871",
+      "title": "Decision made on proposed expansion of Longford town centre courier premises",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQTJEak5SVm5LTmJ6YTI1SWFVY25SeUVpMkNsQlpFVUtjNFdVVzRGdnY4ZG1lMmR3bW9wUFBQcFNCclhJX1l3X1paRXVkNzVGd1ZiSUFMQ2dnVnU3VVByWU4xdkhXOEUwY0RfX0wyZUY2T2dLZ2xvaEVxaXQtUGxpNkU2SXN0UEQ5ZmNzRmhkMHIxR0pkdkRUTjJ1M1ZZU1ZYcVc4RmpWanU4T3lZSng3a1JrblVMZ0d1eU1pclgxeHRjRjh4Y1ZvUEE1ZXRvNVFl?oc=5",
+      "locations": [
+        "Longford"
+      ],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "b9bfaa05905e5616da16",
+      "title": "O’Flynn Group hits out at refusal of planning permission for 1,141 homes in Cork",
+      "publisher": "Irish Independent",
+      "published": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcUdtZ18yVU4zQU5BTVlnZkNQOUhfXzlHY1dQWmZyc2xteExGTjVuUFRtYXBRWk1mSG1ybXRqQ0NlQV9ENVIxNEJuQlRfWl9LOGdHWU52Wi1zcXdnQ2gyOTF3Q2llNFhjVmZTYU9Xdm9odW9YWDFGaWo5NUs2OE1zQmZKT24yaENwR2NJbGtMUzdnUGpJWGRNSUtfMzZtM1JBbnpDNDR4NzkzZ0xXbWRuZUp0SHlqQWhLRDJCbWhMQ2k5VEl5cjh6UkRUVlFhaVA0Wm02SV9EOEZhUUFMMFhv?oc=5",
+      "locations": [
+        "Cork"
+      ],
+      "topics": [
+        "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "b2dc068ec6f4c9397d27",
+      "title": "Planning permission granted for €290k Kildare supermarket extension",
+      "publisher": "Buttondown",
+      "published": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMENtTXZ1VDJkTWxIWU5VQ21Va0JPajVoUzVhcU1lVkFYdjVyb3FPYVl1NHFURXZ3elVIVkVockhUYUVPSS1TNUU3MUFmbVpIdVV2YVE0NVpIcVdSb1BLSGxqc2VvUVNjZklzYmdWX2lGTVd3bDRsZE9YTy1wT21jYmp0bUNpX0gwenZvRWhVdVdOTUxuQzM2am1lZEFtbFNidzdDLXIzN0Z3UU0?oc=5",
+      "locations": [
+        "Kildare"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "a7b7eac4f7b9eb1120a9",
+      "title": "Over €9.15m spent on Carlow IDA building that remains vacant three years after receiving completion certification",
+      "publisher": "Irish Independent",
+      "published": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNejZnV0FBMGdydTJBUGtQUjJwZ1JaTU1HbUs4MlJYZDQxSnRqNUMyLXVBZXMtcHVNX29Bd1hibXhBUTV3RHhPamJVZ21XWmVaMHgwMXd6Qy1tTDVWdDdVX3UycW8yUDNmeUFLX01IZ2lXYnNnblkzSXFnT2NsTFRxUHQ5RnNReHBfY3k0MVlCT000Z1VEV1RWUG44bEJBcWdMdUxqX01id0puNkphcWtpVHhRMXlqVFRHTDJxVHYyLWxPbVJzNnN0VTJ0c0dTZjh0alJhUDJlQ2RJUld4RjZjTVVsUENPZ0Y0SVhtQU5Jdm5oNmxWS3BESGhiWDVDdDQ?oc=5",
+      "locations": [
+        "Carlow"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "96b956ccfd9525f22462",
+      "title": "Plans for 18 new homes in County Roscommon",
+      "publisher": "roscommonherald.ie",
+      "published": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNzRia2RPMFNQYzhZa3dUeXFobUpHTDBMTk5LMWRId0R6WXg4Q3lCZzlnUS00U3Vpd1UzaTNGN09nakpvcWFScHo0b3E3Qlpkc052OWVIcVJDellfWDNlV2lUSXhyWXprSnVaUnpmODJEcWdBbl9pNU5fd2tENklvaXlfUWU2MV9MRk11QzVsWVRQWHJWSDJkN01Ic2JOdw?oc=5",
+      "locations": [
+        "Roscommon"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "6a7ef8b621cbbcd52fec",
+      "title": "Over €9.15m spent on Carlow IDA building that remains vacant nearly three years after receiving completion certification",
+      "publisher": "Irish Independent",
+      "published": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVnRuUzNmMldPN3hob2VCLTdoRkoxdl93VjRXRGpxTUJ5ejltN196T1llcFhUYnE0RmNlV3d4QlBSSXFWUDhFVlpsQ1R2YlZXcUxSc1duQzVTUWp3MEhQUTN4X2s2aFlwZTdpZHlwcXdNTWJGMUV0dzVsNGZ3ZXgwMkYyWTFvX1dtWkVqREs1amdEWmdONHFCUnpPS1p1UldDSVlDV2xiSHNwa0gyR1NsVkQxc3czX21EYWlrNFpxQWk3a2NXODRGZlQyNDFFQUVxbHY3bldZYWhQT25mWVR1aTVMMi1pOVVwaDRxVUdiOUU2SXVHR0RQTlpjQVAtSUE?oc=5",
+      "locations": [
+        "Carlow"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "63c6a1575b871a7e965e",
+      "title": "Major redevelopment unveiled for iconic Waterford Ard Rí Hotel",
+      "publisher": "Irish Independent",
+      "published": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQnpCSlV1emYyeEZfMFVFenpUYUZ3VHFad216WHNxVjJkMERmUXFVaVVqRHQzSHRNeFZ5WUEyX3dMN2F3d2h2OWpYUmxSeUJaZ2U1UXEwZENCSG1TVW84RHJMdkxuc25RM1l6eHR2a1lBRTI5RUF5ZlhRVkdmRjZsR2hYMjA2ZFNyNWtBZkZ4SDhBcEh0Zm9tcmVjZE9wQTZXaW5Uc2dYUnNjR2FzanRKNV9iRm9aV0MxNmp6cHRNVHc?oc=5",
+      "locations": [
+        "Waterford"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "277b041763b22de45326",
+      "title": "Calls for safer walking routes in Tipperary as new homes bring more people onto busy road",
+      "publisher": "Irish Independent",
+      "published": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMzB2ZlkzaDd0cHdlRUR6NjhBVDRXZ01ENWhhc3NzUDZLdjVkVG5TTDZ6Sk5QNHZsb3c1emJ0cmhJZGhHd0tpSkI0a3gzVGxxQnRGTmNtWGtjNC1HbzJyaE5lQlNBaGl6R0NfREZ0S2NKTXBrc2dYSlppWk1iTTVacU1nSzhjNkxxWXp0eGVXZFN0VkZvQUh5eTBxN1oyX1NKOFdBVzlsZkwtalFtTzFhVVpSVDk5aXN0WUg5SjJrZFhZR0V4NzhGYTNjWkZlSDFmcUZsOFpSd194WlBkdFlsSWVoX2I?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "cfda508c47d3d83ed9ce",
+      "title": "Archie Self, 17, crashes OUT of World Darts Championship as he fails to achieve Luke Littler’s 2023 feat",
+      "publisher": "The Irish Sun",
+      "published": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd005VlFudHNic0JNX1dneHowc1ZjdTFkZWh3b2lPaThhaTBRVnhLb1hROGU3QnJWYk5JVi1UUEp3MU5sUUpYb3RQM3NtS0d5Q0dfeTQ3OEhBcUgxSnVmNkkySm4wSVg2ekdpRGtCNnZidTlpRkRwOWI3TnZ2ZGtKN3JZeHFRNEV2SEFHZGZzdmtzOFJJMjA4?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "a4ab67a5975cff790dc7",
       "title": "Mixed-use Ballagh property described as an ideal investment",
       "publisher": "roscommonherald.ie",
       "published": "2026-12-28",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZUg3SWdVbnUwMWRMREFrdHZtdXFsSnNKRU1SV29mU0RMWWdMaS1RMTBVSWpQc21HX3VtN3FrWGR1WU5ic2M4M3VTQnZDTGRZNVFwSk1RdU9WMXdFMFQ2THhHRGlsbmJTdmZWcFVSZTNESWY2OUJMWkI4ampDMXBYOXV6ZEQtajdHOU1ZeDJydUdCRnN6a29NZkZMSmozdVRGOTAybnJlVHgzRjhnSkdQNzNDSDc?oc=5",
       "locations": [],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "97c4b42c0f64ecfdc132",
+      "title": "Over 150 homes and crèche proposed in major Leitrim development",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSF8yaV9TaHpqV1dOTnc5NUJLcjRUcDhOdTh6NzJYeU1BOTZScGM2SWpLUnZ6NXc1c1hKdWdodExpLTJaYUUzRXNxWlkyV0NoQUdaRFhoQS0tMHdZSXJUMVBoSE9JdGExdjMxVE1oT2gyZTJMUzF5S0FRa2ZJSzQ2eTVyc0Fzd0tDeDhpRjUtNG9ISTAxZlo4WjM3Sl9MeUVrMTZzT0RqNFpFeVZhdEdXRFlSN3I3OGhLNjRHNDVNUlI?oc=5",
+      "locations": [
+        "Leitrim"
+      ],
       "topics": [
         "Housing & mixed use"
       ],
@@ -297,6 +474,18 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "95f0a4672149149f5f99",
+      "title": "Beau Greaves makes history, Luke Littler marches on and Martin Schindler hits first nine-dart finish in World Championship",
+      "publisher": "Irish Independent",
+      "published": "2026-12-27",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPamlMMzNZRUh4QUFabF93dFJRcjAtTjI3R1pnREI3OWs4XzBsaFJQZUk0VEVWaDlqa3prQkRENFJheFdpRm51bG1RT21fSFZHTC1mTWh1ZDhJN2hEVVVDWDQ1eWZ1ZWEteDM4V1UtWjJMVzZjcExQN25ESGFwM3Bva1A0djdDanBzUU5teUw2U3pTZ050QUxOaDdsXy1DeXd1T0dlUXJEbXJLWVNaMTJvcUU4T2NQLWlUUmRiRVZLVmJDT3Z0MmZETE9wZ1FKNnE3M1RvSUE0eF9kSEUySjZTYUVsaWhlbTNodFF1NW5yVVkxa0IyUlhHOHFPaXJCTGRD?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "581c2c231c459793c4f4",
       "title": "£20,000 towards Armagh Gaol regeneration as city awaits March outcome on ambitious hotel plans",
       "publisher": "Armagh I",
@@ -365,6 +554,20 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "65017bb15e33d8f5bd6f",
+      "title": "‘Heartless’ rival nearly scuppered my marriage proposal, jokes Derry darts player Gurney",
+      "publisher": "Belfast Telegraph",
+      "published": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQWh4bTY2NENlRGVBY1dhREhLcVhWTUtqM0ZaX1RjQS1Oa2RpTU9SN0JibHVLdFdycHNKRTVhMk1aVWtnNXEyUENRSFlaZjluRVhmT0VTcEJ6ZE1xT0pGdm9ya0dtZWpfVUxOaDE1cTVac2JDZXJYNWdFenJ0WGdEdTFtNW1LRFpQTGRFMDN5SHFhUmRPc3pMalRPOGc5eXZsbjlubWxwemh5SzljRUNyZEYxLXRmMnVQc2pUTmxzaVJpSGNab2Q1QURDM3N5Z2JYblVVOFlMVURhMzJjM2hvRTBGbkpNYlVzc0ZYTU96Z2U?oc=5",
+      "locations": [
+        "Derry"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "3e66dafa851752b5eb2c",
       "title": "Kerry town sees vacant land acquired for new car park",
       "publisher": "Irish Independent",
@@ -388,6 +591,19 @@
         "Kildare"
       ],
       "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "96d5c6b338f1a5737cf5",
+      "title": "Here are the derelict buildings that councils asked An Coimisiún Pleanála to CPO in November",
+      "publisher": "The Journal",
+      "published": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN3FJMTZiak00bEp2Ym94Rm5Tb2d2UzNnOVlrbGthUDNiUFRhVkJQc3RGaGFkT2g1U3JycW5jSGw2VmlfM0htWDRwdmdGX0lWcUdDWmJIQllWUzZuczZWMWhnZ3hISkJ1bzZKYU9aOWd1emg4RTZKZC01UjN6QmRWUS1VTFNYVDU0Y1BuNFVBZDRHQ253SlE?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse",
         "Planning & development"
       ],
       "kind": "Headline research lead"
@@ -1025,6 +1241,18 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "74bebf37ebb06ea5334d",
+      "title": "Seventeen-year-old sensation dubbed the next Luke Littler stuns Joe Hunt in World Darts Championship",
+      "publisher": "Irish Independent",
+      "published": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaG9fLVlXei12Rmx2WVFtaEs0THNLSENVTWk5aUx2ZnZJbVRJaDQyWm9CRFdMcEJPX041eWsyNVdwTm1hRkptbzNwQzl6OGlVZnQ5a3E0aVRhT3FtVHE5a29Jdm1PY3QxZEFDcTA0MTZtTG85VFRGTWpuOHNmeGdzRHQ3ZjIyZGFvalVpalA1c0hjVVRJMXdOX3JfOVZBRzNYancyakJjZmtiS3lva2xRdWVfOHcxOHBKVXVTQ2JvVWgwTld5RWYxN3RacmlfcTZIOURORjh3d0Zja0ZZODBBSlhoSmhaTndkSlhRZVpEV3dIQzlCMmU5ZkVxT244UQ?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "737034021ed9f28a99f3",
       "title": "LDA seeks planning permission for 758 new homes in Tallaght",
       "publisher": "Irish Independent",
@@ -1299,6 +1527,20 @@
       "locations": [],
       "topics": [
         "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "dbd4df3ec7fa4fce5347",
+      "title": "Company lodges plans for 186 new homes outside Galway city",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pbEd0X3M5ZTRlR3NJSlM1SnZZV0l2RkRCazRXNDAyUXNSVVVvbjJyZ2Jod3NxSlp4R2tGR2hjV1JuXy1fbjFkYmxucGZSZmlxSkV4dGJrSUVyYWhfX2R6cUs2dkxNbUNkbE10ZVZMUzB4SEViNkdBTA?oc=5",
+      "locations": [
+        "Galway"
+      ],
+      "topics": [
+        "Housing & mixed use"
       ],
       "kind": "Headline research lead"
     },
@@ -2856,6 +3098,21 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "208664f503ce0e0a6d44",
+      "title": "Decision made on high-rise student accommodation in Limerick",
+      "publisher": "Limerick Leader",
+      "published": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU1NWblFRT3p4aVhDVUV1dFU0Y0hVUXNUSmJpU0hud0kyV3pDLW5NX2hEMC1ua1lLc1gtQ0dwYTNzd0otWXpfVC1xRkduRHhIR2ZXY05aX1ktOWt6STAwbXpPcG15Qk0xdVNsWUJ3UVhhUmVob0xZMnF1a1hmcnpoQ2d0T2wtSWx3alFYMmY1RVllS1BLalNrTXJ4aEI3WGtDVWg1R3QxYTZXakU?oc=5",
+      "locations": [
+        "Limerick"
+      ],
+      "topics": [
+        "Planning & development",
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "0f882d865dbf3609e6f5",
       "title": "Disruption to Luas Red Line services after road crash at James’s stop in Dublin 8",
       "publisher": "Irish Independent",
@@ -3220,6 +3477,20 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "0cad49e4a9b107ab5375",
+      "title": "Twenty-four homes at St Fursey’s Park in Dundalk",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTXNZN0I0UWFMeTI0MGRFX2xGc3lOWW80WFZGMEtDWUR5TWdfUmtsdFBSa3plbE5NejVQOFVQcDlvR0E2c25NNWhhOUREUEZ6b3VaaFFMM09iZnpwdjVIdjdUSlBTbFl0aXpvQlYyNk5vRThaampxUmlDUlFueW5ORUZjSmtEejJzQWJLOWxPbDJzazduS3d0N2hXZW5HeVdv?oc=5",
+      "locations": [
+        "Louth"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "059ea1012b1d52a49df4",
       "title": "LDA to deliver 412 ‘cost rental’ homes at Swords development",
       "publisher": "Irish Independent",
@@ -3244,6 +3515,18 @@
       ],
       "topics": [
         "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "d86a726394e934d08ce5",
+      "title": "Irish language commissioner drafts proposals to give Irish a 'greater presence' in public realm",
+      "publisher": "AOL.com",
+      "published": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONjh1RlNEWGRMeVZRVXI2ZFpYaGdmcjNxaVRxUWpPSnl3N0xCOGFNdXdWRWN1NWJFZDVyUWhCak82Z0ZxYVJ5UzZHUzFNNGtWNmwxdmxFR3hUdDlBV1MwQVpnUVFqT1A5QnBZdERjOEpfYUxSS2dzZG5tVklUNmZuTjhHVExPY0xtQ2pxUDBvZzh3dw?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
       ],
       "kind": "Headline research lead"
     },
