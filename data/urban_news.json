@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "last_attempt": "2026-12-30T16:47:01+00:00",
-  "last_success": "2026-12-30T16:47:01+00:00",
+  "last_attempt": "2026-12-31T16:21:49+00:00",
+  "last_success": "2026-12-31T16:21:49+00:00",
   "sources": [
     {
       "source": "National vacancy & reuse",
       "status": "Retrieved",
-      "matches": 29
+      "matches": 21
     },
     {
       "source": "National planning",
@@ -16,7 +16,7 @@
     {
       "source": "National housing & commercial",
       "status": "Retrieved",
-      "matches": 24
+      "matches": 26
     },
     {
       "source": "National transport & streets",
@@ -26,22 +26,22 @@
     {
       "source": "Dublin & eastern counties",
       "status": "Retrieved",
-      "matches": 29
+      "matches": 28
     },
     {
       "source": "Southern counties",
       "status": "Retrieved",
-      "matches": 30
+      "matches": 26
     },
     {
       "source": "Western & midland counties",
       "status": "Retrieved",
-      "matches": 26
+      "matches": 24
     },
     {
       "source": "Northern counties",
       "status": "Retrieved",
-      "matches": 21
+      "matches": 19
     },
     {
       "source": "Irish Examiner Ireland",
@@ -57,6 +57,181 @@
     }
   ],
   "items": [
+    {
+      "id": "f07b3e94e79f4aea2580",
+      "title": "Green light for reconstruction of north Tipperary supermarket following devastating fire",
+      "publisher": "Tipperary Live",
+      "published": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNThfQ2FsRU5UTllNWnVsa19wS0QwbE5aMmFfd0ZtS0FmOTBXd0tUOHdrTkd6MG92M05oWnY3bGgwRWZJR25BRVRWeFloeGlrd3JTdHVpdHBHUXZPN1g2QWE4Ym9EX01JQUFJZmhBWHVaMk5Lc0wtcHgyc3hmNVZuc2p4V0hnZ0I3WUYwekFjSVQ5dEJZM0FnLXp6aHdBNTlxeUlUNndYSElZX0JNcklnOVlocjBTYTZyMlA2ZkFwQTVGaWxrXzFzUzZR?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "e20a838787c221b651b3",
+      "title": "Funding of €280m approved to deliver over 1,200 cost rental homes in Dublin and Meath",
+      "publisher": "The Journal",
+      "published": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWNSZExSZGk0YUxtcW5fUmJPanZ6dDRZRTYzSm5oQmNucEVhRTMySnBqLWxaWFRzVWRZUWV6WkFkaFZBRHNaaWJwakRHRVlNUEFNZm4tb2hZUzJUWDRIS2VGR1R1Rm96bzBaTlk4TXNPOGVoUEEzU1ZfT3NEcVR3MVNlSkhid1lIak9FMDgwTkNfQmVidDNaUWgzcXVicGIxUFNBRzZtNndWUXpmMVNjSGV3?oc=5",
+      "locations": [
+        "Dublin",
+        "Meath"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "d1c21b5a06082523eb1d",
+      "title": "Luke Littler desperate for nine-dart finish as he eyes third World title",
+      "publisher": "Irish Mirror",
+      "published": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yRFYxaXM0S2FFUE5ZVWg1dUVoNHdtS3BzZjhLTDBxZ2FnMEg1QWRqcVlUbVdRdy1WZ0J2NDEtTlNERTE2Y0hDVkkydDZaamY1U01KTmU2UUdjbVQ0bE92WVJEeExGcGQxQWRLNXZyb21VcXRUbnlONUZINkJMUjA?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "cc9a57d5bd8127bedb4c",
+      "title": "24 derelict houses taken over by Tipperary County Council",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb3dYU0h3eHQwOWRmRTFtVTZ2aENDX1FpMngyNFJvUEYzV3RtT2RHVUxId0RXZFh4N2swT1NDbWprbVRXS29SaUs2RHVGTXhPMWhaUk52US1Ud3duSlRFaGJwZlBabmJMQmxmUWtVbDByRFJ0T3p6cUR5UXJWWjVXSExqVGxmQjNsVGFJeFJJa3RLSjB5LW1nX1hVVXhCQjlaMXVYdTM1b1VhX2lCOXFkdXgzSDVzajVf?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "b8ac65061ceb805f9aea",
+      "title": "Planning permission granted for massive 750-home development in Meath",
+      "publisher": "Irish Independent",
+      "published": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbE1UaldWRTZxM3I2OWVYUjNfRGJLRmNOVW5HanJzdzYtRFFlZlk5NDZZUTE1MmNpWXJPTDNwQV9DMFkzRHBwSnJQZVBYVnhLY2QzY0x3LUtDTWlELWdrMzFQZ1JlZFp5ckhvaHVMMExzNk8taTdPcS1yajlPT0tKS0l3UXVDaVRTTGZ5TTB6V09rZEdJYVpmR1FNb3V6Q1M5TXo2bEl5RFFpRjlpLTh1MUc5eFhSX1g1c0pwbFk3TXYtRkgx?oc=5",
+      "locations": [
+        "Meath"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "888b65a40b21027e8520",
+      "title": "‘We’re no further on’ — Frustration over delays to north Tipperary town regeneration team",
+      "publisher": "Irish Independent",
+      "published": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWWlFUjRMdm84U3VkcmVvMS0tNFRSanVfN1k3djRvNU1hZ0NsVUg5MkNNWUIzY3hSUGg1cDh5c2pza3JyWWtzQWJKeElfRWkzV0hXa3RCbF9YdlN1RGx6U3M1MHdHckhMaHJsTVBTdnRUZ0VRVDVPSVpvUnJkbWp4djRZSkQtbEppUm4xS3JkWS1yRUpVaVY5aG43dHgtQk5jUzlHa1J1dzJURmhDcGVNZTU2b1BFaVYtRXFDdk9uQlViaXk3SXBJSmJEYUYxMzhoWkpYRzBZWm41S3AtQWc?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "7a0fab20ef2af01f16bf",
+      "title": "New housing development will see 44 new homes built in Cootehill",
+      "publisher": "Irish Independent",
+      "published": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc2ttbVB2V2FNLW1vMENFZEhreFdzbWhnVU5SdWliejRtaTZRUGRtZktOQ3k1d3plLXRzMVZVNlJrb1ZxTEh5U1Z5Y2dfZVBHTW5nbldyUndsWHJoUmNUUW8wa2hPZVZBTzhSajIxWHphRXlKMXRKZTR0Y3o3Tmp1UmkyLUhPeEVHRzVNVmVJS0ZmWlBHR0dVLWc1X1dZQ2NBV3VLTnh2OTJuazlzVHZHc1MxT1BKOVp6RmxFRVdB?oc=5",
+      "locations": [],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "67d714b6c5440f60bd49",
+      "title": "Man, 30s, found with 'realistic imitation firearm' arrested by Gardai on Dart",
+      "publisher": "Irish Mirror",
+      "published": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRDFyTUVkLWkwckYwaklCbF9ZcENlQ0VUeWFid0FjQ1VONTlId0syYXlZRC0wWW9qWms4MTFhYXVONDVmNENqMXF4VE1iRU05clhwM1pCa2FWNk1XZ2hiNy1xc28taVV0dzBDTjAxV1VSUEh2TjVQaV9rUTdWd2dtVEYzbVg0aW80MWZ6OTB30gGTAUFVX3lxTFA4QVd0Y280ZElyc3BELUt0Q3Z4alliYmdTVWYxR3RxS1hWOEdVRV9nYlRZSHVqTEJNRUx6YUF3TFl0c3ByVDRrSHhlUE1fXzB6LTNybjZRcUxxcUVYVy1jR1hOeEZhVDZNaUFOZF9SdzFpVkdsS2JmaENzZ3h5LXc5X1VqTnpteEVqVEZOUTBadGVldw?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "3c13d78ea49e95fc2a30",
+      "title": "Arrest made after ‘realistic imitation firearm’ seized on DART service in Wicklow",
+      "publisher": "Extra.ie",
+      "published": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fSTJpWmVKMmV2OTBTczdjTHVnY3hzT2xYUkptU2VlWHd5N1g4R3ZnNTRvSk94cmhNNi1DUFBFQ1A1b01xLURSZ0RWcUpJUW1RaG1PTDQtejhoTm9EcmZadUtLWEM5SWkzc21j?oc=5",
+      "locations": [
+        "Wicklow"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "3809519d4379b94f8eab",
+      "title": "All the late night Dublin Bus, Luas and Dart services that will be in place over New Year’s weekend",
+      "publisher": "Irish Independent",
+      "published": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPenJ5RGFpZHRzVXB5R2dxeXV3Nkk3Z2VfY1h1NV9EblRqUlpkSVRVdkdnWURNQTU0TTd3RFA4ZXRRMEdpTUFoMmNqUm1EdEV1TUxMYmc0ZS13T18xd3pRcFktS2NUN1hzNGNmbUpTUUJfb0RyRVlSU0pzMkk1WHRCeEd6b0YwRzlFMkx2NTVHbmliY3BDRVA2b0p4OUotV01vai1yZ1ktOThVMWhnc0ZUYUkxZUMwV3FOZzBnZlB5VHhMMTk4RnA5ZnZlTEFCS0Q2WlFhVmp1RzBOLUhLOXc0ZmtUalFuaFhJcEpN?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "34f1de2d3efc7a5e7639",
+      "title": "24 derelict houses taken over by Tipperary County Council",
+      "publisher": "Tipperary Live",
+      "published": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTVE4c1dRTzVFc180SlZtRUhkOGo1LXB6TVBndHF2SUdGb3ZpbVRndld6VFMweVRUTVhyVzJkdXF1cXN0bUx4Q1ZRSkdHZkFTeG56aEdqM0c3bTBHV3pDTXV1UmUtYkFnSktXV2I4U0ZjS25JQmhkdmIweHFVNEt1Tmk1NjBreFJOTUJBM0U0MDNIVlVoQXRSVk9yV0FKZ2VEeXVkS2V0eGEtcnRnajZXWHdKVGc?oc=5",
+      "locations": [
+        "Tipperary"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "2161ec6088ca7fc7549c",
+      "title": "Galway restaurant faces demolition under new planning application",
+      "publisher": "Irish Independent",
+      "published": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa3cxYV9ISUlTZjVxaXBIdGtUQU1FcHRMWlNLM1lYa1Q1QzNmU0IteUtKUjd4bE00VzRKaXhWbWsyMmFsakx0T1Q4R296YTJJVTREUGFFRENabVdQU2NDX0hTRnhkeGlnY1Z2UTZpWGQ1d083Y3pQRElwTVJiRU1lbi1NWGtPTTlleGthcER1RTRZQldBUno1NXBMUy1hbEdxbklPZGVFRURXZkZycUc2Z1d2ZjRCbUVCVEVBMFFaZVU?oc=5",
+      "locations": [
+        "Galway"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "2042c2ce40e6a6b5605f",
+      "title": "Between €3bn and €4bn of Irish property investment deals expected in 2027",
+      "publisher": "Irish Independent",
+      "published": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUDJsUXV2Rm0teVI2N1gydVI2cnpjdVNIUXRaMWlFNGpaMmExazFEamViYVdDSXgyLXFMOFpJMk9Jc3phbkJEOEtsaVRDZVo1bzVGY1hwVkJwVjlUNVlIOTJLSlRzSUx6UEI2SzJ3VzhoNFo4T3VIZDJJRFhTMWFnUVgzZ0V4WEdmSV9LeDZDRWZzaXVtb1RrbXloQmpMcnhkYWhsOUxsc1FibDdCVTYzcjhEM2gzMEFvNnBySVoxV0tpdzVna3Y2TWRoNHFubFVEZ3hzQS03UWF2Z3Zu?oc=5",
+      "locations": [],
+      "topics": [
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
     {
       "id": "dabba0c0d205c9911a67",
       "title": "Developer behind major Wicklow town centre redevelopment lodges plans for 80 more homes",
@@ -141,6 +316,20 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "68c30c3e80af8ef0f386",
+      "title": "Cork council to undertake a city-wide survey to identify derelict properties",
+      "publisher": "echo live",
+      "published": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zOF9ZNkN1MHE5aTQyekNsdUFwbUk3dWFqUWh5aW9td2IzMFBELWlKYjRaVllSR3dxaTNnaG5qT0RfeEtoZjk0TTdRUzZLSFlzRDl5Mi1pTTBWR1A4NFZLTg?oc=5",
+      "locations": [
+        "Cork"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "61d46fc32d8c726108ad",
       "title": "Why was one of Cork city's largest housing developments refused planning?",
       "publisher": "Cork Beo",
@@ -151,6 +340,32 @@
       ],
       "topics": [
         "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "42412e5f24e2ba3e1775",
+      "title": "Johnny Ronan’s North Wall Quay redevelopment gets green light",
+      "publisher": "Business Post",
+      "published": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOamxGVlVGM185djA3RnlSRWI2OWxYeXgtd1pWczZfalVEN1BxZlBQM3M0Y2VvMEtZODk0cm5taDBuSlQxem9YQlFKV3VMbVFMR2dZdk5NNXVJVVFsb3JxVFdzbWZHaGVXSndDSWdjOC1oNGNibDNTQ0hfR01Hbmw0czRIYUdrYTBmZ1dlaWNzZkhKNjJRaWVKaTZIOVdCMFBvblM0ekswUy05ckExdWlBckpB?oc=5",
+      "locations": [],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "070be47c54b6321e1f6f",
+      "title": "Major development plans outlined for Tyrone GAA Centre",
+      "publisher": "We Are Tyrone",
+      "published": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdmhmXzRZU0VoMzRES09SRU8tbGdzZ0w2QnEzNGsxeFNqUllLWENad0hRcmNibnlhb1lQMTNrYlpnel9ldTNaYTBtdmN0MU1lMEFzVlJDbWlBWUhLTkJnRlBDQ3Q1bC05dnlVTXljSnN1TWVRd1d4WFhGZ3FYVzNtcjJ6ZWVmT1JZUmNV?oc=5",
+      "locations": [
+        "Tyrone"
+      ],
+      "topics": [
+        "Planning & development"
       ],
       "kind": "Headline research lead"
     },
@@ -276,6 +491,20 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "98e32156dc0602794821",
+      "title": "Go ahead given for Simon apartments in Dundalk despite local opposition",
+      "publisher": "Louth Live",
+      "published": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUzgxYjdoX0pGdjBqdk1CejdtQVNtRnJKSWxSeU53WGdwbmNzSzM1T1NhMjJoRWJyMTM5NExsMU5GTVdqb2JzWnVGUDNSbXZ6THpfcEsyUVpWUXZwVEZiaEh2T09PRXZoVEo4cVdaaGd5NFVKNm9VcjRwOGRkUkpVQkhzbHY0dGticGpUUFdNX0hfVHM2OFJIRFdkY1p2UXpfN2lTa0dVdDJuZXZCOUtJTnFOYnpEQQ?oc=5",
+      "locations": [
+        "Louth"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "96b956ccfd9525f22462",
       "title": "Plans for 18 new homes in County Roscommon",
       "publisher": "roscommonherald.ie",
@@ -394,6 +623,18 @@
       ],
       "topics": [
         "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "e60fe1293287ca282238",
+      "title": "Beau Greaves makes history as World Darts Championship run goes on",
+      "publisher": "Irish Independent",
+      "published": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSGg3TnQxNGt2V0h3VXNWYnlkY3FNLWpOdjc2MEs3aFY4YWRnakF6RXN6N3BpSTd4X1JMSTRXYVRhYl9IWXFQNGZYZG1vN2drMVlGaHVfNGRMV1Q5a0JCNy12V3BQQnlzUE5hWUU2OTBSSnNBSnh0Zzc3VmcxUV94ZEVjSzZFQ1RWakZET2dkN1Y1RmZaaTQxdDJpSXlmdmZzMlN0d09WNGVVaFJiMHhSc2JxLTJTcmdv?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
       ],
       "kind": "Headline research lead"
     },
@@ -2151,6 +2392,20 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "0da9792ff35f9be5b273",
+      "title": "Planning Permission Granted for 20MW Solar Farm in Antrim",
+      "publisher": "Belfast News Letter",
+      "published": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLWZXcTR0SVQ2dkVuZ1dHbjcySTVFSUtsRDViUTZ6dEJYT3lFUjQwYWdiRlcwWXpmbE9tWDBRUUVjeTl3MVFiQWdNVVJ5X2tyOTd6TUM2Yngyak9jd1JZbk9NRXJZZDFHcmt5NEFRa2VWUDFkWTdpUDBUaF8tT2JFQnZqclB1bGhtb2w1cXdpbHRmMHN0WlVvLVF0cmV1OTFpcWt0Qk5tamg?oc=5",
+      "locations": [
+        "Antrim"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "0abc7f8541f72805bb41",
       "title": "Planning application to be lodged for new elective hospital in Galway",
       "publisher": "Ireland Live News",
@@ -2769,6 +3024,20 @@
       "locations": [],
       "topics": [
         "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "4abcbf132bb6f22e8b2f",
+      "title": "New Year Start for Newry Canal Repair and Refurbishment Work",
+      "publisher": "Newry, Mourne and Down District Council",
+      "published": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0p5R0Zvc01xTlplbWVMLWMxRHN0dUtPMTFPM1YtejBHWUdRQWg1dFdmdTQtRzMyM25MZW5zQjk1dFViMDN3UTZQdHNfUkRfaFB2NEs0c1l3bjh2U1BsczRweVRlcnBKVXNfSnpnenpGdlBQODJXZWVmX1BHVVpIT3JLR0tuTTRBTU1iemtqZDBSN0hjUU1Z?oc=5",
+      "locations": [
+        "Down"
+      ],
+      "topics": [
+        "Dereliction & reuse"
       ],
       "kind": "Headline research lead"
     },
