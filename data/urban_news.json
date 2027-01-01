@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "last_attempt": "2026-12-31T16:21:49+00:00",
-  "last_success": "2026-12-31T16:21:49+00:00",
+  "last_attempt": "2027-01-01T16:38:30+00:00",
+  "last_success": "2027-01-01T16:38:30+00:00",
   "sources": [
     {
       "source": "National vacancy & reuse",
       "status": "Retrieved",
-      "matches": 21
+      "matches": 30
     },
     {
       "source": "National planning",
       "status": "Retrieved",
-      "matches": 29
+      "matches": 28
     },
     {
       "source": "National housing & commercial",
@@ -21,27 +21,27 @@
     {
       "source": "National transport & streets",
       "status": "Retrieved",
-      "matches": 26
+      "matches": 22
     },
     {
       "source": "Dublin & eastern counties",
       "status": "Retrieved",
-      "matches": 28
+      "matches": 31
     },
     {
       "source": "Southern counties",
       "status": "Retrieved",
-      "matches": 26
+      "matches": 24
     },
     {
       "source": "Western & midland counties",
       "status": "Retrieved",
-      "matches": 24
+      "matches": 20
     },
     {
       "source": "Northern counties",
       "status": "Retrieved",
-      "matches": 19
+      "matches": 17
     },
     {
       "source": "Irish Examiner Ireland",
@@ -58,6 +58,129 @@
   ],
   "items": [
     {
+      "id": "c993465f88d28ad856ad",
+      "title": "Gráinne Walsh, founder of Grey Area studio: ‘I bought a derelict factory building with no real plan’",
+      "publisher": "IMAGE Magazine",
+      "published": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOWw1TGdpWnd2UllDdG5vT0psX2pGTFJueEhSU1F5LUdXaUJHTFRkM2tEYXc1a2hUbjRMNWNfampLQng1b25tZXBvRHo1S2Vwb1hvYnl4ZGo3Z0pkcTZzdWVJVmN4ei15aVRLcXpkeFgwdmVqQktXYTNaWmhCUG1RUFl4R3hvTU9jbURuWF84dnVPLUwyZWF0ZTFLUFUxbGV0VXdkM2NGOV94TVJyVm5qTXdDdTdtcGhyWVktVUU1QWJFSTlrQzVpZGdPcw?oc=5",
+      "locations": [],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "c789df0514843d681ac6",
+      "title": "Renovating a vacant home in Leitrim? Why you shouldn’t rush to insulate",
+      "publisher": "Ireland Live News",
+      "published": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbHk4X1dxNzdSQ2RyZ1JDdzdteG9mUmZ0cVh3QUZ1TDVoYnJ6RWZLYWNLUG1WN0hHcW9fMGJhNmxIV1VtRVFYOVdJMHlDd1p5b3dQdDRHY1VBVHBLd05VWUhXczlnT3FxV1F6d0pObmU2S3ktU2t1QmpBcE9zUnd1RGJRUnNGeVh3dDlhUkVKVElURzZpNlkzZjdBdUJ5ZEt5RjRzV20xYUdOYzYyRWtxQWRyNkRkVWlleHZ1Z0h1TUJfRG5mSTN6MQ?oc=5",
+      "locations": [
+        "Leitrim"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "8c02eb9761fec38240fa",
+      "title": "Plans approved for massive €74.2m residential development in Kildare",
+      "publisher": "Kildare Live",
+      "published": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZlVFa2diYjJvaHEyZXliMUFXcW9CZUlFSDVzbm0tTjNrblVmMVpXbXZiMEdVZkxrenktVUJOUENKa0h1eHcycnZrbzljYTE5TjVqR2FKbjlCbWNRNW11REY2ek4tenFTMnpGLTI4Z0pvbm00NEw0VWk3dXFhTHJzM3Ayc2F1X0xtUlVCd3BYUU9SbkRXLVlfck03a0h4NTNvMDBxbFMzZW95aEtZc0hHZWFR?oc=5",
+      "locations": [
+        "Kildare"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "888bbb9438851f8e83ad",
+      "title": "Vacant Wicklow public building racked up €4,000 in bills for 2026 as revamp plans still on hold",
+      "publisher": "Irish Independent",
+      "published": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcHdLMDFWVVJZRjdkbUtjS3J1NHlKbzVGZ0FqUUh3a0czY0pDZkJPVWxHOTVoUmZYTFk0NUtzUWhwWlptckxTY0Y4M0NRNkVEYkhXM3ZmMTB0WllHbFRLZnhwTlhBS0JlOU84bUwzTnFTSTFtTUg5NWtfR0xTeXN1OWFnSkwwV094MWFEZnY5eUZaQ2VhTlNUdzRnX215Tk4ydFFldEpJZVlxT0FGOFJtMldrM3VNb2xKRmVYYVlCN2RIY2l3Y3E4MnNnS1A1VWZud3RyLWFST1c4ZlFET1lzNkhNUmh4REU?oc=5",
+      "locations": [
+        "Wicklow"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "8660926794925644b1ed",
+      "title": "Alan Healy: Cork Luas, housing and event centre among major projects to watch in 2027",
+      "publisher": "Irish Examiner",
+      "published": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LYlNnZU4tV2ZMci0xQ3pTWTdYWkRNRUxyNWF6V0NxMGtRS1lYcGJzMFdCNVQ3Zk54amhsRG9PLTZWZXM0c0FkTnhweU9SMDZoWWZGeHhxbjBudElIcE1kUWlLUGNnU3RrQkJmb2pXTG1TQkU?oc=5",
+      "locations": [
+        "Cork"
+      ],
+      "topics": [
+        "Housing & mixed use",
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "85ee2d8a2fa738a74669",
+      "title": "Kildare home declared derelict on December 15",
+      "publisher": "Kildare Live",
+      "published": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMXRFbEpPS3YzbFBkMEpXWDRHaEdSM3A3UXlCLU5MTXA1SGtOUDZJRk1weWhyV3haWU1ia1k0OFJPeVFyM01mTzVpeVpRVGpSNTBsNkJGYU9PcGNHREx5djY4a0FwQTdwT1VKR3NnTHhmOGc4MDFWUHNZYUt6V01MZlM1TFpydlBhUlJzZ2dNa08yUQ?oc=5",
+      "locations": [
+        "Kildare"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "839ec5023dc53dedde7b",
+      "title": "Kildare home declared derelict on December 15",
+      "publisher": "Ireland Live News",
+      "published": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYVZoemp5TU5IWVpicU55RHF4RElyTkotYm1pQ21EcWt6NW9zNzRsOUJXU1ZXTmt3MFhkcW1YX1M0cUVDZ0MxN1VzX0xKeWo4eVhBMlJfb3NWYVZsZ2h1Mm9qajhKT1hacjBpV2d4TU1NYW9YM3JaMDJTTlZiRjI0dktsQXIyZFdfc1YzVVdaTzZnVk1fYTBPNDE5eVRMb0laM3cyX2Z3?oc=5",
+      "locations": [
+        "Kildare"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "31572859257b89dc09b3",
+      "title": "Moment fire rips through Benidorm apartments as smoke pours from building",
+      "publisher": "The Irish Sun",
+      "published": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FbUg4RnpDMWNSdGtXdUE1M285QzdNUUhHRTBqYW80SXhWS2JIdkdLZXg1SzlfU3Jxc3NxWFdmOW9qX0N0Y0x3QWV1ZFB5b2U3cWVUUURGMVhxTkNwb2Q5MkJpRFFzTTVocWZwdEw0TWJzdms?oc=5",
+      "locations": [],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "2c2de27710f6450a7de2",
+      "title": "Development opposed by Michael D Higgins ‘beside his Galway home’ appealed to An Coimisiún Pleanála",
+      "publisher": "Ireland Live News",
+      "published": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNkdKZTVfZDBOOHE2a0RoeUZiWHZXX3VDeDdvSFBVNWxqaTVqb2VXWVRxZ3hTVVhvZTA3QXhuM2hCa2dFVl9XYkRWUERZNU5SN05nQjdwakJoODFwOXUtRTNEc1JueUhHT2U5SlM3b0JkclVTbXNlcUlXYlZzdl9vVVZzR3hqZVF4blhsUF9MOFFQU0E?oc=5",
+      "locations": [
+        "Galway"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "f07b3e94e79f4aea2580",
       "title": "Green light for reconstruction of north Tipperary supermarket following devastating fire",
       "publisher": "Tipperary Live",
@@ -68,6 +191,22 @@
       ],
       "topics": [
         "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "e9894d16c4c1731af680",
+      "title": "Fall in Vacant Homes Tax across Cavan and Monaghan",
+      "publisher": "Anglo Celt",
+      "published": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVVIwUWZTR2tfbWF6dWVxLUlPajBkZUhCUU82bV9oY3NMOVZGV3RZQXIyTTR2YmVzSGdKc0hBaG9WTWRkaUR6Um83dzhBWS1PMUpUYTBnMXI3Q1NSSWJXbXZIVzNCbVl6TU5DRXl2WkhVTjczYTlnWU1WWm9wRmtkYTM1VVpPZHdFb2xKUTJVYjQ?oc=5",
+      "locations": [
+        "Cavan",
+        "Monaghan"
+      ],
+      "topics": [
+        "Dereliction & reuse",
+        "Housing & mixed use"
       ],
       "kind": "Headline research lead"
     },
@@ -233,6 +372,32 @@
       "kind": "Headline research lead"
     },
     {
+      "id": "02edc5e072804961f89c",
+      "title": "More than 200 homes in Midleton among developments being considered by Cork council",
+      "publisher": "Irish Examiner",
+      "published": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRm9UMkNWU3FQTkd3Q1gwdGFHSGN3cFloS0l1LUl3NVVBNC1jRTRzSWp5ZUp2QVZKdllSYk80OWRWX3l4UDFsMGo3VlJIMzNYTmYtTDNfbzQyRk90bkZaZXNfOURhUnlPQzlMWVRBNXppQWg0ZXBIcnM1R1B2SFNIOXpPcVVhekNp?oc=5",
+      "locations": [
+        "Cork"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "f9d536c296c2c218881b",
+      "title": "Builder sought for €5.6m Lanesboro housing scheme",
+      "publisher": "Ireland Live News",
+      "published": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaTgyNFhFOXBLUEh6dFVBenV4MUZnaFZxcGptOHFYbjgtZ1l2clFvTVhtTjkwWThIeHJrV2xlMnhXcnA2RE9DUGhjVjNlS1VYU2tBQVRGRE5uaHEzRlh5cFZWY2k5M3FxVWtZcXc0QXpNOTNiRmRsR2hENmJrZ1FSUTgyR0I2aEp0WE5Hcml1VFpzYlZ2TVM0eGFLaHdQMWJ1R0RRT01BVXJNcjhvWUE?oc=5",
+      "locations": [],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
       "id": "dabba0c0d205c9911a67",
       "title": "Developer behind major Wicklow town centre redevelopment lodges plans for 80 more homes",
       "publisher": "Irish Independent",
@@ -257,6 +422,20 @@
       "locations": [],
       "topics": [
         "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "b2508878878d34dec24d",
+      "title": "48-home development planned for coastal Clare town",
+      "publisher": "Irish Independent",
+      "published": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONkFkdzRza21UUkNYem1WUlFDUUNPMzR6YWIzd2JqQ3U3SkNBUHRHRW51TFJNVnhoTE1nMHU2VGJYX05hUC15LUt6RnZsZTJHZDluaFNvdnVBcmQwVHI5U1NqWUFJeG81RjBXaDJfcVM1WnlIckZxOEQ4R3ppbXpTblFJUjhBYWM3ZFBIdnlwQ1dWUTFCRXdqNFVlVlg0ZzUteGRaNGtaUXNfMHc?oc=5",
+      "locations": [
+        "Clare"
+      ],
+      "topics": [
+        "Planning & development"
       ],
       "kind": "Headline research lead"
     },
@@ -1759,6 +1938,18 @@
       "topics": [
         "Dereliction & reuse",
         "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "6980d7cec6091dd0a7cd",
+      "title": "Court rejects farmer’s bid for legal costs protection in Connemara Greenway case",
+      "publisher": "Irish Independent",
+      "published": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNazJlRVM3LWNpZ2NlTVBUajAtS0RtMnVjRHlyVWRvdzRQcG9tS2VQcV9qLUwtZjJLVkpVSW1NcnhZalIzRE1rbnVWdU5pVTlLOXBWdG1BV0tYYkNJYUJmRlhWbzdTZksxMnNhbXFqWHNYSzNORHhrUlRvVU51bGgzLVJMM1gyN194Ym8zUUJXVE1RakZpQ1R6aEE5bFlZWTFwWWxBdEdMOERqVVhTTUpRRUR4Y2JVYy1aRHdRLXlvQW1uUDFMY0FQRVdVMA?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
       ],
       "kind": "Headline research lead"
     },
