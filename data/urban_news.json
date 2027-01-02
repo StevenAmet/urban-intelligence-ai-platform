@@ -1,47 +1,48 @@
 {
   "version": 1,
-  "last_attempt": "2027-01-01T16:38:30+00:00",
-  "last_success": "2027-01-01T16:38:30+00:00",
+  "last_attempt": "2027-01-02T15:17:02+00:00",
+  "last_success": "2027-01-02T15:17:02+00:00",
   "sources": [
     {
       "source": "National vacancy & reuse",
       "status": "Retrieved",
-      "matches": 30
+      "matches": 28
     },
     {
       "source": "National planning",
       "status": "Retrieved",
-      "matches": 28
+      "matches": 26
     },
     {
       "source": "National housing & commercial",
       "status": "Retrieved",
-      "matches": 26
+      "matches": 22
     },
     {
       "source": "National transport & streets",
       "status": "Retrieved",
-      "matches": 22
+      "matches": 23
     },
     {
       "source": "Dublin & eastern counties",
       "status": "Retrieved",
-      "matches": 31
+      "matches": 33
     },
     {
       "source": "Southern counties",
       "status": "Retrieved",
-      "matches": 24
+      "matches": 23
     },
     {
       "source": "Western & midland counties",
       "status": "Retrieved",
-      "matches": 20
+      "matches": 21
     },
     {
       "source": "Northern counties",
-      "status": "Retrieved",
-      "matches": 17
+      "status": "Unavailable",
+      "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28Donegal+OR+Cavan+OR+Monaghan+OR+Belfast+OR+Antrim+OR+Derry+OR+Armagh+OR+Fer",
+      "matches": 0
     },
     {
       "source": "Irish Examiner Ireland",
@@ -57,6 +58,104 @@
     }
   ],
   "items": [
+    {
+      "id": "be3865952d38acaf3ecc",
+      "title": "MetroLink planners request housing scheme details be submitted for review",
+      "publisher": "The Irish Times",
+      "published": "2027-01-02",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ05YWi1BYUpUVkdnNmljUUl3by1VU3ZpaGNGWDRTWVU0aFZHc19ER21ZVHZ0LVZsenpCOEkwT3NQclRvUGthRk1tSXU2YXE3ZWlTVFhaVUlaNkxqV25TLUlmcnkydnJmZHdvZmdYWktVSXZNeDVRRUhWRWdYSTN6YWtTbDJPUzR1Y1VqRXVkNnJsVlFGZDZST0g2bmNxVVJTN04yeHJlRmo4Qk9weHdrWG9ZNGd5RVhIRXNuX2t3?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Housing & mixed use",
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "b57a6ba1c4ad31e69b4b",
+      "title": "Planning decision issued on appeal concerning Mayo town centre casino’s opening hours",
+      "publisher": "Connaught Telegraph",
+      "published": "2027-01-02",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSmQwbzZvRWxXdXpzN2swejFmNXFXTURxYXk1aTR2UUsyWkNheEhRcWpQOFFFRVFlQWViemotc2lSdGVJOXl1eHBvb05DLWZrRkYxZDlfX1dGY0FwTnYxM0VXejkxX2FhenRHbWdORTBjeU5BaHktdHlSbUl3ZHVRUndsdnVnbUcybmM3MlJNdF9FN2w3dm0tZFcwXzFwUVFoSzdmS3FlWDh5S0xiVkJMcFFHWDl1N0Y4aVNOdDNHcE9KM1U?oc=5",
+      "locations": [
+        "Mayo"
+      ],
+      "topics": [
+        "Planning & development",
+        "Property & regeneration"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "a3de0a472979b2b6eb40",
+      "title": "Cork Luas and BusConnects will transform city but 'not everybody will be happy', minister says",
+      "publisher": "Irish Examiner",
+      "published": "2027-01-02",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GNFFoYzcxdkF1MV9CSl9McENUajh4UGVHM0hKUWFpbDdsNXVwTC13WVF3cEJjTm4yM2pYcTJGVXVFbXlfdnZqOHFILUxRVG9OWTZjU1o5VDNmZkdlWU5teDlXX2stUE5rSC1VSFdn?oc=5",
+      "locations": [
+        "Cork"
+      ],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "89ed582526893cdc40f7",
+      "title": "Naas redevelopment plan progressing but claim that local 'business culture' is being destroyed",
+      "publisher": "kildare-nationalist.ie",
+      "published": "2027-01-02",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbmllekpjMXlKR1FQN2dlNHpIUzVtSFByTXNBU1ZuQU9fTWJqdTZzTVZnRTdkRlR5clJMa1g2ckpXUTlIMlpzem5LRUs2RHdIWHU1RDZPVVVOai1lTjkta0Q1eUdzdjh6UHNjY2c0VEFxZzBNaGFfeHRlendodW1FQXBqRzkyNnEwcHNGOGl5MnEyTzBXaWRPaGhyZWhqTU51Wjd3VWwwMTV1ZFBzSnA0U0VYczlWN1B5eVh6UkRqc191aDV0bnN5clFGZDZYNVdmWUNxYWs5WlZ6U1dYMWNMSnY5TnhXUQ?oc=5",
+      "locations": [
+        "Kildare"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "4aaee25e2e7a83c96447",
+      "title": "Luke Littler sets up heavyweight PDC world darts semi-final against Luke Humphries",
+      "publisher": "The Irish Times",
+      "published": "2027-01-02",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORDVFRjB6X1cxdV9qc01NdWpudDNjZHAwLVVxM29TbTIwNjRFUmZ2X2dfc0dEbUZUTVNWVE1RQnlrVnprOUxxNWh2Z3dteXZPQTU5cEx3Vk4yNmx5WEVPTUZ3MXk0VkpwbnoyN0RPcUZ4dEFTNW4zR3JLWkNxYU9kdVdIUjM1dzJmcWtNWjJONGk3bWRTYW5OeTdDWE5kSnJuZnVGTkxGbU82ZGdkakdfVkZnTV8xZzFzczBaREtKbVJQM0FsREE?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "342023c278ee9f61d39c",
+      "title": "Scaled back Timberview redevelopment plan on tap | JA board rejects Dublin Green TIF extension | Animal cruelty case bound over to Grand Jury",
+      "publisher": "Marysville Matters",
+      "published": "2027-01-02",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZUtzZEpUS1J5ZEFBLXA1R0JWWTRMUUZtTF9KUFdXcVhkWTRubWR0MzFaWFN0RTNDbnhlMFlnNVBDWUU3TUI2OF94Vk5LYkxFclZUbFA3OWhqbHdnWklBSUdqTXRGY0o4Tzg2N0d0akRDX2x2aFl3U0hxTlFfbm9DSm4yaw?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Planning & development"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "dba1c6fcfef07df89345",
+      "title": "Ardstone closes forward-funding deal for 351 Dublin homes",
+      "publisher": "BE News",
+      "published": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zTm5pSlZlS3o5WEFkUTkwWkE5bm11cDBGVHJvUW55Tzl4ODYwWXBkNlEyZkdYSVdiaS1VWjh6eHljbDdUVHBsazhaWTR2eUFXSUJESnlVdDJsZU5sZkdGWWt4bjZFaVU?oc=5",
+      "locations": [
+        "Dublin"
+      ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
     {
       "id": "c993465f88d28ad856ad",
       "title": "Gráinne Walsh, founder of Grey Area studio: ‘I bought a derelict factory building with no real plan’",
@@ -80,6 +179,18 @@
       ],
       "topics": [
         "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "9cd1b84dd3725709fba2",
+      "title": "Getting the bus, train or Luas is going to cost you more from next month",
+      "publisher": "The Journal",
+      "published": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQakN0Nm5mdVJhMUlUbW92MXQwWjZKUTZEclFyUkp6LWZmNk5ZYnM1SkZvWThqRGUzMVlnZkxaTWx5ZERSRXUxaTBmUDlyUlNzakdxMDNabU4tZUI1QTQ1aEZMU2kxUnZUWUk3Y2NkYmFhZUFDRmJrTFc3UXM5M2w2dzZGeHhMdWk4dmR1dklnYjNoQQ?oc=5",
+      "locations": [],
+      "topics": [
+        "Transport & public spaces"
       ],
       "kind": "Headline research lead"
     },
@@ -148,6 +259,20 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYVZoemp5TU5IWVpicU55RHF4RElyTkotYm1pQ21EcWt6NW9zNzRsOUJXU1ZXTmt3MFhkcW1YX1M0cUVDZ0MxN1VzX0xKeWo4eVhBMlJfb3NWYVZsZ2h1Mm9qajhKT1hacjBpV2d4TU1NYW9YM3JaMDJTTlZiRjI0dktsQXIyZFdfc1YzVVdaTzZnVk1fYTBPNDE5eVRMb0laM3cyX2Z3?oc=5",
       "locations": [
         "Kildare"
+      ],
+      "topics": [
+        "Dereliction & reuse"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "7be5fa1e1d27dffd979d",
+      "title": "Roscommon farmers fear fines over derelict houses in working farmyards",
+      "publisher": "roscommonherald.ie",
+      "published": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSE9OVnBZZ2pJMHNlQVp0UzZMcm1rdm16OU5OWHVmalVIdXZNbXFVbEtfdFBQUHNmVzdjWFo0LW1TMW0tMGlNYnowVXZVcmVSelprYk52M1YtbHVMM0NmdGg1dDNjOFl4dFg1VFlvYlNkcTZVNEx6X0ZaTnhPX1h0Y05iNlZPOEdPYk04LVYyNHFnbU5BWm9ac1lxVmlzdzdjNzZDV3dkaFRNbHU2V3JuTTAybktrSGFYX3B6TWN5dUd6dTA?oc=5",
+      "locations": [
+        "Roscommon"
       ],
       "topics": [
         "Dereliction & reuse"
@@ -380,6 +505,18 @@
       "locations": [
         "Cork"
       ],
+      "topics": [
+        "Housing & mixed use"
+      ],
+      "kind": "Headline research lead"
+    },
+    {
+      "id": "fda5d2225fd328284a81",
+      "title": "Builder sought for €5.6m Lanesboro housing scheme",
+      "publisher": "Longford Leader",
+      "published": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLWdzTkltVjRPSzJlQW9QTTJEVXRuR1B3UnZtbUo0eWp6bFlIdzRBcjhHZjc3UVFLV3F6OXE1OWg5MGpzcDNmTVV1WDlRSjNmWk1vcjA3SXhJX2JrdVFqa244bkpkZWZQLXd0d3F5V3FZRkN0R3BzeE9mRElsYUE2YzhFMmEyMW1PQ3Z0R2FKOHNfTUZ6RXBkRkNxUkltaHc4ZWlLU0l3?oc=5",
+      "locations": [],
       "topics": [
         "Housing & mixed use"
       ],
